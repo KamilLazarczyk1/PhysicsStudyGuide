@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum: Light &amp; Atoms — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="qlight">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="duality" title="Mark as studied" type="checkbox"/><a href="#duality">1. What is light?</a></li>
+<li><input data-sec="blackbody" title="Mark as studied" type="checkbox"/><a href="#blackbody">2. Black-body radiation</a></li>
+<li><input data-sec="bohr" title="Mark as studied" type="checkbox"/><a href="#bohr">3. The Bohr atom</a></li>
+<li><input data-sec="spectra" title="Mark as studied" type="checkbox"/><a href="#spectra">4. Spectral lines</a></li>
+<li><input data-sec="debroglie" title="Mark as studied" type="checkbox"/><a href="#debroglie">5. Matter waves</a></li>
+<li><input data-sec="doubleslit" title="Mark as studied" type="checkbox"/><a href="#doubleslit">6. Double slit &amp; uncertainty</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 6</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 8 · Syllabus 9–10</span>
+<h1>Quantum: Light &amp; Atoms <span class="lecture-tag">Wave–particle duality</span></h1>
+<p class="lead">Classical physics ends here. A handful of stubborn experiments — glowing objects, atomic spectra,
+electrons that interfere — forced physics to accept that light and matter are <b>both</b> wave and particle. This
+page tells that story, ending at Heisenberg's uncertainty principle.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="duality">
+<h2><span class="nr">1</span> What is light?</h2>
+<p>The nature of light flipped back and forth for centuries:</p>
+<ul>
+<li><b>Newton:</b> light is a stream of tiny particles ("corpuscles") moving in straight lines — this explained
+reflection and refraction.</li>
+<li><b>Thomas Young:</b> light passing through two slits makes an <b>interference pattern</b> — the hallmark of a
+<i>wave</i> (recall the <a href="waves.html">Waves</a> page).</li>
+<li><b>Maxwell:</b> showed light <i>is</i> an electromagnetic wave, and the wave theory won the day.</li>
+</ul>
+<p>The wave picture seemed complete — until one glowing problem refused to fit: <b>black-body radiation</b>.</p>
+<div class="pending" id="photoelectric">
+<span class="pbadge">Notes pending</span>
+<h3>Photoelectric effect</h3>
+<p>The syllabus (topic 9) also lists the <b>external photoelectric effect</b> — Einstein's evidence that light
+arrives in particle-like packets (photons) — but it isn't in your transcribed notes yet. This section is reserved
+and will be filled in once you have those pages. Nothing has been invented here.</p>
+<p class="syl">Syllabus 9: "External photoelectric effect; wave–particle duality of light."</p>
+</div>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="blackbody">
+<h2><span class="nr">2</span> Black-body radiation &amp; Wien's law</h2>
+<p>A <span class="term">black body<span class="tip">An idealized object that absorbs all radiation falling on it,
+and (at any temperature) emits a characteristic spectrum of thermal radiation.</span></span> is an ideal object
+that absorbs <i>all</i> radiation hitting it. Every warm object glows with thermal radiation; at room temperature
+that glow is infrared (invisible), but heat it up and it shifts toward visible — dull red, then orange, then
+white-hot.</p>
+<figure class="fig">
+<img src="assets/diagrams/cavity.svg" alt="A cavity with a small hole acting as a black body, with light trapped inside bouncing around">
+<figcaption><b>Cavity as a black body.</b> A small hole into a cavity is an excellent black body: light that enters bounces around and almost never escapes. <span class="src-note">— from your notes, p.68</span></figcaption>
+</figure>
+<p>Measuring the emitted spectrum gives a characteristic humped curve. As the temperature rises, the whole curve
+grows and its <b>peak shifts to shorter wavelengths</b>:</p>
+<figure class="fig">
+<img src="assets/diagrams/blackbody-spectrum.svg" alt="Two black-body curves at 3000 K and 4000 K, the hotter one higher with its peak shifted left">
+<figcaption><b>Black-body spectrum.</b> Hotter = brighter and bluer. The dashed lines mark the peak wavelengths. <span class="src-note">— from your notes, p.69</span></figcaption>
+</figure>
+<p>That peak shift is captured by <span class="term">Wien's displacement law<span class="tip">The wavelength of
+peak emission is inversely proportional to temperature: hotter bodies peak at shorter wavelengths.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">\lambda_{max} = \frac{b}{T}, \qquad b = 2.898\times10^{-3}\,\text{m·K}</div>
+<ul class="vars"><li><b>λ_max</b> – peak wavelength</li><li><b>T</b> – absolute temperature (K)</li><li><b>b</b> – Wien's constant</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Why it broke physics</b> Classical wave theory predicted the curve should
+shoot up to infinity at short wavelengths (the "ultraviolet catastrophe"). Fixing it forced Planck to assume light
+energy comes in discrete chunks — the birth of the quantum.</div>
+<p class="ref">Your notes, pp. 67–69. Cross-checked with OpenStax, <i>University Physics Vol. 3</i> (Wien constant b = 2.898×10⁻³ m·K).</p>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="bohr">
+<h2><span class="nr">3</span> The Bohr model of the atom</h2>
+<p>Bohr proposed that an electron orbits the nucleus only at <b>certain allowed radii</b> — exactly the "only some
+values fit" idea from standing waves. The allowed radii grow as <span class="ktx">n^2</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">r_n = a_0\, n^2, \qquad a_0 \approx 0.0529\,\text{nm}</div>
+<ul class="vars"><li><b>n</b> – the quantum number 1, 2, 3, …</li><li><b>a₀</b> – the Bohr radius (smallest orbit)</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/bohr-model.svg" alt="A nucleus with electrons in discrete circular orbits labelled n=1, 2, 3 and a photon emitted on a jump down">
+<figcaption><b>The Bohr atom.</b> Only specific orbits are allowed; an electron jumping down emits a photon. <span class="src-note">— from your notes, pp. 69–70</span></figcaption>
+</figure>
+<p>Each orbit has a fixed energy. The energies are <b>negative</b> (the electron is bound) and climb toward zero
+as <span class="ktx">n</span> grows:</p>
+<div class="fbox">
+<div class="fml ktxd">E_n = -\frac{13.6\,\text{eV}}{n^2}</div>
+<ul class="vars"><li><b>E₁ = −13.6 eV</b> (ground state)</li><li><b>E₂ = −3.40 eV</b>, … <b>E∞ = 0</b></li></ul>
+</div>
+<p>Because <span class="ktx">E_\infty = 0</span>, freeing the electron from the ground state costs
+<span class="ktx">|E_1| = 13.6\,\text{eV}</span> — the <span class="term">ionization energy<span class="tip">The
+energy needed to remove the electron entirely from the atom (raise it to E = 0).</span></span>. Bohr's prediction
+of 13.6 eV matches experiment beautifully.</p>
+<div class="callout exam"><b class="tag">Exam focus</b> Know that energies are negative (bound), proportional to
+<span class="ktx">-1/n^2</span>, and that 13.6 eV is hydrogen's ionization energy. The "−" sign meaning "bound" is
+a favourite conceptual point.</div>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="spectra">
+<h2><span class="nr">4</span> Spectral lines</h2>
+<p>When an electron drops from a higher level <span class="ktx">n_i</span> to a lower one
+<span class="ktx">n_f</span>, the lost energy leaves as a photon of a precise frequency:</p>
+<div class="fbox">
+<div class="fml ktxd">hf = E_i - E_f</div>
+<ul class="vars"><li><b>h</b> – Planck's constant</li><li>Fixed energy gap ⇒ fixed colour.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/energy-levels.svg" alt="Hydrogen energy levels with downward arrows grouped into the Lyman and Balmer series">
+<figcaption><b>Energy levels &amp; series.</b> Jumps ending on n=1 give the (ultraviolet) Lyman series; jumps ending on n=2 give the (visible) Balmer series. <span class="src-note">— from your notes, pp. 70–73</span></figcaption>
+</figure>
+<p>Because only specific gaps exist, atoms emit only specific wavelengths — a <b>line spectrum</b>, a barcode unique
+to each element. Long before Bohr, Balmer found an empirical formula for hydrogen's lines, with the
+<span class="term">Rydberg constant<span class="tip">R_H ≈ 1.097×10⁷ m⁻¹; sets the scale of hydrogen's spectral
+lines. Bohr's model derives it from more basic constants.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">\frac{1}{\lambda} = R_H\!\left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right), \quad R_H = 1.097\times10^7\,\text{m}^{-1}</div>
+<ul class="vars"><li><b>n_f = 1</b> Lyman (UV)</li><li><b>n_f = 2</b> Balmer (visible)</li><li><b>n_f = 3, 4</b> Paschen, Brackett (IR)</li></ul>
+</div>
+<p>Bohr's great triumph: his model <b>derives</b> this formula and the value of
+<span class="ktx">R_H</span> from scratch, explaining a pattern that had been a mystery for decades.</p>
+</section>
+
+<!-- 5 -->
+<section class="topic" id="debroglie">
+<h2><span class="nr">5</span> Matter waves: de Broglie</h2>
+<p>If waves (light) can act like particles, de Broglie asked: can particles act like waves? He proposed that
+<b>any</b> particle has a wavelength, set by its momentum:</p>
+<div class="fbox">
+<div class="fml ktxd">\lambda = \frac{h}{m v} = \frac{h}{p}</div>
+<ul class="vars"><li><b>h</b> – Planck's constant</li><li><b>p = mv</b> – momentum</li><li>Faster/heavier ⇒ shorter wavelength</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/debroglie.svg" alt="A particle drawn as a localized wave packet, labelled with the de Broglie wavelength">
+<figcaption><b>The de Broglie wavelength.</b> Every particle has a wavelength; for everyday objects it's far too tiny to notice, but for electrons it's measurable. <span class="src-note">— from your notes, p.73</span></figcaption>
+</figure>
+<p>This was pure theory — until experiments proved it. The <b>Davisson–Germer experiment</b> and electron
+double-slit experiments showed electrons diffracting and interfering, exactly like waves. The modern view:</p>
+<div class="callout idea"><b class="tag">Wave–particle duality</b> Particles have both particle <i>and</i> wave
+properties; waves have both wave <i>and</i> particle properties. Which face you see depends on the experiment you
+do.</div>
+</section>
+
+<!-- 6 -->
+<section class="topic" id="doubleslit">
+<h2><span class="nr">6</span> The double slit &amp; uncertainty</h2>
+<p>Fire electrons one at a time at two slits. Each lands as a single dot (a particle), but over many electrons an
+<b>interference pattern</b> builds up (a wave). The bright fringes sit where waves arrive in step:</p>
+<div class="fbox">
+<div class="fml ktxd">d\sin\theta = m\lambda, \qquad m = 0, \pm1, \pm2, \dots</div>
+<ul class="vars"><li><b>d</b> – slit separation</li><li><b>θ</b> – angle to a bright fringe</li><li>Exactly the classical wave condition.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/double-slit.svg" alt="Electrons from a source passing through two slits and forming an interference pattern of bright and dark bands on a screen">
+<figcaption><b>The double slit.</b> Even one electron at a time builds an interference pattern — so each electron must pass through <i>both</i> slits and interfere with itself. <span class="src-note">— from your notes, pp. 74–76</span></figcaption>
+</figure>
+<p>The startling part: this happens <b>even with a single electron at a time</b>. The electron isn't localized — it
+goes through both slits and interferes with itself. We can't say which slit it took, and where any one lands is
+<b>probabilistic</b>.</p>
+<p>This isn't sloppy measurement; it's fundamental. <span class="term">Heisenberg's uncertainty
+principle<span class="tip">You cannot know a particle's position and momentum both exactly at once; the better you
+know one, the worse you know the other.</span></span> puts a hard limit on what can be known:</p>
+<div class="fbox">
+<div class="fml ktxd">\Delta x\,\Delta p_x \geq \frac{\hbar}{2}</div>
+<ul class="vars"><li><b>Δx</b> – uncertainty in position</li><li><b>Δp</b> – uncertainty in momentum</li><li><b>ℏ</b> = h/2π</li></ul>
+</div>
+<p>Pin down the position perfectly (<span class="ktx">\Delta x \to 0</span>) and the momentum becomes completely
+unknown (<span class="ktx">\Delta p \to \infty</span>). The same trade-off links energy and time:
+<span class="ktx">\Delta E\,\Delta t \geq \hbar/2</span>.</p>
+<div class="callout exam"><b class="tag">Exam focus</b> The uncertainty principle is a fundamental limit of nature,
+<b>not</b> a measurement flaw. That distinction is exactly what exam questions probe. The deeper "why" — that it
+comes from non-commuting operators — is on the <a href="quantum-mechanics.html">Quantum Mechanics</a> page.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Black body</dt><dd>Ideal absorber/emitter; its glow shifts bluer as it heats up.</dd>
+<dt>Wien's law</dt><dd>Peak wavelength λ_max = b/T; hotter → shorter wavelength.</dd>
+<dt>Bohr model</dt><dd>Electrons in discrete orbits rₙ = a₀n², energies Eₙ = −13.6/n² eV.</dd>
+<dt>Ionization energy</dt><dd>Energy to free the electron (13.6 eV for hydrogen's ground state).</dd>
+<dt>Spectral line / Rydberg</dt><dd>Discrete emitted wavelengths; 1/λ = R_H(1/n_f² − 1/n_i²).</dd>
+<dt>de Broglie wavelength</dt><dd>Every particle's wavelength, λ = h/mv.</dd>
+<dt>Wave–particle duality</dt><dd>Light and matter each show wave and particle behaviour.</dd>
+<dt>Uncertainty principle</dt><dd>Δx·Δp ≥ ℏ/2; a fundamental limit, not a measurement error.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="waves.html"><span class="sub">← Previous</span> 7 · Waves</a>
+  <a href="quantum-mechanics.html"><span class="sub">Next →</span> 9 · Quantum Mechanics</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Quantum: Light &amp; Atoms · Built from your notes (pp. 66–77), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

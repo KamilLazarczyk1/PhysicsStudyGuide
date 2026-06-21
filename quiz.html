@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Test Quiz — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="quiz">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout single">
+<main>
+  <div class="page-head">
+    <span class="crumb">Check yourself</span>
+    <h1>Self-Test Quiz</h1>
+    <p class="lead">A bank of <b id="bankcount">100+</b> exam-style questions across all nine topics — conceptual
+    and numerical. Pick a topic and set size, then click an answer to check it instantly; every question has an
+    explanation. Options are shuffled and written so the answer is <i>not</i> guessable by length — no "pick the
+    longest" shortcut here.</p>
+  </div>
+
+  <div class="quiz-controls">
+    <div class="qc-chips" id="catchips" role="group" aria-label="Filter by topic">
+      <button class="fchip on" data-cat="all">All topics</button>
+      <button class="fchip" data-cat="foundations">Foundations</button>
+      <button class="fchip" data-cat="dynamics">Dynamics</button>
+      <button class="fchip" data-cat="energy">Energy</button>
+      <button class="fchip" data-cat="momentum">Momentum</button>
+      <button class="fchip" data-cat="rotation">Rotation</button>
+      <button class="fchip" data-cat="oscillations">Oscillations</button>
+      <button class="fchip" data-cat="waves">Waves</button>
+      <button class="fchip" data-cat="qlight">Light &amp; Atoms</button>
+      <button class="fchip" data-cat="qm">Quantum Mech.</button>
+    </div>
+    <div class="qc-row">
+      <label class="qc-field">Difficulty
+        <select id="diffsel">
+          <option value="all">All</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <label class="qc-field">Questions
+        <select id="sizesel">
+          <option value="10">10</option>
+          <option value="20" selected>20</option>
+          <option value="30">30</option>
+          <option value="50">50</option>
+          <option value="all">All</option>
+        </select>
+      </label>
+      <label class="qc-field qc-check"><input type="checkbox" id="shufflechk" checked> Shuffle</label>
+      <button id="newset" class="qc-btn" type="button">↻ New practice set</button>
+      <span class="qc-count" id="poolcount"></span>
+    </div>
+  </div>
+
+  <div class="score-banner">
+    <span class="big" id="scoretext">Score: 0 / 0</span>
+    <span id="scoremsg" style="opacity:.85"></span>
+    <button id="resetquiz" style="margin-left:auto">↻ Reset answers</button>
+  </div>
+
+  <div id="quiz"></div>
+  <p id="emptymsg" class="qc-empty" hidden>No questions match these filters. Try "All topics" or a different difficulty.</p>
+
+  <div class="next-prev">
+    <a href="formulas.html"><span class="sub">← Back</span> Formula Cheat Sheet</a>
+    <a href="videos.html"><span class="sub">Next →</span> Video playlist</a>
+  </div>
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Self-Test Quiz · Questions written from your notes; edit them anytime in <code>js/questions.json</code>.
+</footer>
+
+<script src="js/questions.js"></script>
+<script src="js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+  var ALL = (window.QUIZ_QUESTIONS || []).slice();
+  var CAT_NAMES = { foundations: "Foundations", dynamics: "Dynamics", energy: "Work & Energy",
+    momentum: "Momentum & Collisions", rotation: "Rotation", oscillations: "Oscillations & Resonance",
+    waves: "Waves", qlight: "Light & Atoms", qm: "Quantum Mechanics" };
+  var PREFS_KEY = "pguide-quiz-prefs";
+
+  var quiz = document.getElementById("quiz");
+  var emptyMsg = document.getElementById("emptymsg");
+  var catchips = document.getElementById("catchips");
+  var diffSel = document.getElementById("diffsel");
+  var sizeSel = document.getElementById("sizesel");
+  var shuffleChk = document.getElementById("shufflechk");
+  var poolCount = document.getElementById("poolcount");
+
+  var state = { cat: "all", set: [], answered: 0, correct: 0 };
+  document.getElementById("bankcount").textContent = ALL.length;
+
+  function loadPrefs() { try { return JSON.parse(localStorage.getItem(PREFS_KEY)) || {}; } catch (e) { return {}; } }
+  function savePrefs() {
+    try { localStorage.setItem(PREFS_KEY, JSON.stringify({
+      cat: state.cat, diff: diffSel.value, size: sizeSel.value, shuffle: shuffleChk.checked })); } catch (e) {}
+  }
+  (function applyPrefs() {
+    var p = loadPrefs();
+    if (p.cat) state.cat = p.cat;
+    if (p.diff) diffSel.value = p.diff;
+    if (p.size) sizeSel.value = p.size;
+    if (typeof p.shuffle === "boolean") shuffleChk.checked = p.shuffle;
+    catchips.querySelectorAll(".fchip").forEach(function (c) { c.classList.toggle("on", c.dataset.cat === state.cat); });
+  })();
+
+  function esc(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+  function shuffle(arr) {
+    for (var i = arr.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
+    return arr;
+  }
+
+  function buildSet() {
+    var diff = diffSel.value;
+    var pool = ALL.filter(function (q) {
+      var catOk = state.cat === "all" ? true : (q.cat === state.cat);
+      return catOk && (diff === "all" || q.diff === diff);
+    });
+    poolCount.textContent = pool.length + " available";
+    if (shuffleChk.checked) shuffle(pool);
+    var size = sizeSel.value === "all" ? pool.length : Math.min(parseInt(sizeSel.value, 10), pool.length);
+    var chosen = pool.slice(0, size);
+    state.set = chosen.map(function (q) {
+      var order = q.o.map(function (_, i) { return i; });
+      if (shuffleChk.checked) shuffle(order);
+      return { q: q, opts: order.map(function (i) { return q.o[i]; }), a: order.indexOf(q.a) };
+    });
+    state.answered = 0; state.correct = 0;
+    render(); updateScore();
+  }
+
+  function render() {
+    quiz.innerHTML = "";
+    emptyMsg.hidden = state.set.length > 0;
+    state.set.forEach(function (inst, qi) {
+      var q = inst.q;
+      var card = document.createElement("div");
+      card.className = "qcard";
+      var h = "<div class='qmeta'><span class='qtopic'>" + esc(CAT_NAMES[q.cat] || "") + " · " + esc(q.topic) +
+              "</span><span class='qdiff " + q.diff + "'>" + q.diff + "</span></div>";
+      h += "<h3><span class='qno'>Q" + (qi + 1) + ".</span>" + esc(q.t) + "</h3><div class='opts'>";
+      inst.opts.forEach(function (opt, oi) {
+        h += "<button class='opt' data-q='" + qi + "' data-o='" + oi + "'>" + String.fromCharCode(65 + oi) + ".&nbsp; " + esc(opt) + "</button>";
+      });
+      h += "</div><div class='qexpl'>" + esc(q.e) + "</div>";
+      card.innerHTML = h;
+      quiz.appendChild(card);
+    });
+    quiz.querySelectorAll(".opt").forEach(function (btn) { btn.addEventListener("click", onAnswer); });
+  }
+
+  function onAnswer(ev) {
+    var btn = ev.currentTarget;
+    var qi = +btn.dataset.q, oi = +btn.dataset.o;
+    var inst = state.set[qi];
+    var card = btn.closest(".qcard");
+    if (card.dataset.done) return;
+    card.dataset.done = "1";
+    state.answered++;
+    var ok = oi === inst.a;
+    if (ok) state.correct++;
+    card.querySelectorAll(".opt").forEach(function (b) { b.disabled = true; if (+b.dataset.o === inst.a) b.classList.add("correct"); });
+    if (!ok) btn.classList.add("wrong");
+    card.querySelector(".qexpl").classList.add("show");
+    updateScore();
+  }
+
+  function updateScore() {
+    var total = state.set.length;
+    document.getElementById("scoretext").textContent = "Score: " + state.correct + " / " + state.answered;
+    var msg = "";
+    if (total && state.answered === total) {
+      var pct = state.correct / total;
+      msg = pct === 1 ? "Perfect — you're ready." :
+            pct >= 0.8 ? "Great — review the misses and you're set." :
+            pct >= 0.5 ? "Solid — revisit the linked sections for the gaps." :
+                         "Go back through the guide section by section, then retry.";
+      msg = "Finished " + total + ": " + state.correct + "/" + total + ". " + msg;
+    }
+    document.getElementById("scoremsg").textContent = msg;
+  }
+
+  catchips.querySelectorAll(".fchip").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      catchips.querySelectorAll(".fchip").forEach(function (c) { c.classList.remove("on"); });
+      chip.classList.add("on"); state.cat = chip.dataset.cat; savePrefs(); buildSet();
+    });
+  });
+  diffSel.addEventListener("change", function () { savePrefs(); buildSet(); });
+  sizeSel.addEventListener("change", function () { savePrefs(); buildSet(); });
+  shuffleChk.addEventListener("change", function () { savePrefs(); buildSet(); });
+  document.getElementById("newset").addEventListener("click", buildSet);
+  document.getElementById("resetquiz").addEventListener("click", function () { state.answered = 0; state.correct = 0; render(); updateScore(); });
+
+  buildSet();
+})();
+</script>
+</body>
+</html>

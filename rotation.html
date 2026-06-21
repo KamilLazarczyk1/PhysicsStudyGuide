@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotation — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="rotation">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="angular" title="Mark as studied" type="checkbox"/><a href="#angular">1. The angular analogy</a></li>
+<li><input data-sec="inertia" title="Mark as studied" type="checkbox"/><a href="#inertia">2. Inertia, torque, energy</a></li>
+<li><input data-sec="conservation" title="Mark as studied" type="checkbox"/><a href="#conservation">3. Angular momentum</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 3</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 5 · Syllabus 6</span>
+<h1>Rotation <span class="lecture-tag">Rigid bodies &amp; angular momentum</span></h1>
+<p class="lead">Spinning things obey the same logic as moving things — you just swap each straight-line quantity for
+its rotational twin. Learn the analogy once and all of rotational mechanics comes almost for free, ending in a
+third great conservation law: angular momentum.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="angular">
+<h2><span class="nr">1</span> The angular analogy</h2>
+<p>A <span class="term">rigid body<span class="tip">A solid object that does not deform (change shape) when forces
+act on it.</span></span> is a solid object that keeps its shape. To describe it spinning, we replace position by
+<b>angle</b>, and everything else follows the same pattern. This single table is the heart of the topic:</p>
+<table class="data">
+<tr><th>Straight-line (linear)</th><th>Rotational (angular)</th></tr>
+<tr><td>position <span class="ktx">\vec r</span></td><td>angle <span class="ktx">\theta</span></td></tr>
+<tr><td>velocity <span class="ktx">\vec v = d\vec r/dt</span></td><td>angular velocity <span class="ktx">\omega = d\theta/dt</span></td></tr>
+<tr><td>acceleration <span class="ktx">\vec a = d\vec v/dt</span></td><td>angular acceleration <span class="ktx">\alpha = d\omega/dt</span></td></tr>
+<tr><td>momentum <span class="ktx">\vec p = m\vec v</span></td><td>angular momentum <span class="ktx">\vec L = \vec r\times\vec p</span></td></tr>
+<tr><td>force <span class="ktx">\vec F = d\vec p/dt</span></td><td>torque <span class="ktx">\vec\tau = d\vec L/dt = \vec r\times\vec F</span></td></tr>
+<tr><td>kinetic energy <span class="ktx">\tfrac12 m v^2</span></td><td>rotational energy <span class="ktx">\tfrac12 I\omega^2</span></td></tr>
+</table>
+<figure class="fig">
+<img src="assets/diagrams/rigid-rotation.svg" alt="A disk rotating through angle theta, with radius r, tangential velocity v = omega r, and angular velocity omega">
+<figcaption><b>Rotational quantities.</b> A point at radius r sweeps through angle θ; its straight-line speed is v = ωr. <span class="src-note">— from your notes, pp. 40–41</span></figcaption>
+</figure>
+<p>The bridge between a point's rotation and its straight-line motion is one formula:</p>
+<div class="fbox">
+<div class="fml ktxd">|\vec v| = \omega\, r</div>
+<ul class="vars"><li><b>ω</b> – angular velocity (rad/s)</li><li><b>r</b> – distance from the axis</li><li>Points farther out move faster.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Intuition</b> On a merry-go-round everyone turns through the same angle
+each second (same ω), but someone near the edge travels much faster (large r) than someone near the centre. Same
+ω, different v = ωr.</div>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="inertia">
+<h2><span class="nr">2</span> Moment of inertia, torque &amp; rotational energy</h2>
+<p>The rotational stand-in for <i>mass</i> is the <span class="term">moment of inertia<span class="tip">Rotational
+"mass": how hard it is to change an object's spin. Depends on mass <i>and</i> how far it sits from the axis.</span></span>
+<span class="ktx">I</span>. It measures how hard it is to change a spin, and crucially depends on how far the mass
+sits from the axis. For a single point mass:</p>
+<div class="fbox">
+<div class="fml ktxd">I = m r^2</div>
+<ul class="vars"><li>Mass far from the axis ⇒ large I, hard to spin up.</li></ul>
+</div>
+<p><span class="term">Torque<span class="tip">The rotational version of force — a twist. τ = r × F: bigger with a
+longer lever arm.</span></span> is the rotational version of force (a twist), and rotational kinetic energy mirrors
+½mv². Using <span class="ktx">|\vec L| = I\omega</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{rot} = \tfrac{1}{2}I\omega^2 = \frac{|\vec L|^2}{2I}</div>
+<ul class="vars"><li>Exact analogue of <span class="ktx">E_{kin}=p^2/2m</span>.</li></ul>
+</div>
+<p>And just like straight-line motion, constant angular acceleration gives the same shaped equations:</p>
+<div class="fbox">
+<div class="fml ktxd">\omega(t) = \alpha t + \omega_0, \qquad \theta(t) = \tfrac{1}{2}\alpha t^2 + \omega_0 t + \theta_0</div>
+<ul class="vars"><li>Identical form to v(t) and x(t) — just rotational symbols.</li></ul>
+</div>
+<div class="callout analogy"><b class="tag">Everyday analogy</b> A figure skater pulling their arms in spins
+faster: they reduce r, which lowers I, and (as we'll see) angular momentum is conserved — so ω must rise.</div>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="conservation">
+<h2><span class="nr">3</span> Conservation of angular momentum</h2>
+<p>Here's the third conservation law, and it follows the exact same logic as momentum. Torque is the rate of
+change of angular momentum, so if there is <b>no net torque</b>, angular momentum is frozen:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec\tau = \frac{d\vec L}{dt} = 0 \;\Rightarrow\; \vec L = \text{constant}</div>
+<ul class="vars"><li><b>L⃗ = r⃗ × p⃗</b> – angular momentum</li><li>No twist ⇒ spin is conserved.</li></ul>
+</div>
+<table class="data">
+<tr><th>Conserved quantity</th><th>Requires</th></tr>
+<tr><td>Energy <span class="ktx">E_{tot}</span></td><td>only conservative forces</td></tr>
+<tr><td>Momentum <span class="ktx">\vec P</span></td><td>no external <b>force</b> (<span class="ktx">\vec F=0</span>)</td></tr>
+<tr><td>Angular momentum <span class="ktx">\vec L</span></td><td>no external <b>torque</b> (<span class="ktx">\vec\tau=0</span>)</td></tr>
+</table>
+<div class="callout exam"><b class="tag">Exam focus</b> Memorise the analogy table from §1 — examiners love "state
+the rotational equivalent of …". And know all three conservation laws with their exact conditions (force vs torque
+is the classic trap).</div>
+<div class="callout idea"><b class="tag">Where you've seen it</b> A spinning top stays upright, the Earth keeps
+spinning at a steady rate, and a skater speeds up by pulling in — all because, with no torque to stop them, L stays
+constant.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Rigid body</dt><dd>A solid that doesn't deform under force.</dd>
+<dt>Angular velocity (ω)</dt><dd>Rate of change of angle, dθ/dt (rad/s). Linked to speed by v = ωr.</dd>
+<dt>Moment of inertia (I)</dt><dd>Rotational "mass"; for a point mass I = mr².</dd>
+<dt>Torque (τ⃗)</dt><dd>Rotational force (a twist), τ⃗ = r⃗ × F⃗ = dL⃗/dt.</dd>
+<dt>Angular momentum (L⃗)</dt><dd>L⃗ = r⃗ × p⃗ = Iω; conserved when there is no net torque.</dd>
+<dt>Rotational energy</dt><dd>½Iω², the spin version of kinetic energy.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="momentum.html"><span class="sub">← Previous</span> 4 · Momentum</a>
+  <a href="oscillations.html"><span class="sub">Next →</span> 6 · Oscillations &amp; Resonance</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Rotation · Built from your notes (pp. 40–42), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

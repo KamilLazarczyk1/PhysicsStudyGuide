@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Exam Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="home">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout single">
+<main>
+
+  <div class="hero">
+    <div class="deco">⚛</div>
+    <h1>Physics Exam Study Guide</h1>
+    <p>Built straight from your own lecture notes for <b>General Physics</b> (Wrocław University of Science and
+    Technology, Faculty of Electronics, Photonics and Microsystems). Every topic here appears in your notes and on
+    the official syllabus — nothing is off-syllabus. Each idea is explained in plain language first, with the full
+    maths tucked into "show the derivation" panels, and cross-checked against the course textbooks.</p>
+    <div class="meta">
+      <span class="chip">📓 Topics 1–11 from your notes</span>
+      <span class="chip">🖼 35 custom diagrams</span>
+      <span class="chip">📐 Formula cheat sheet</span>
+      <span class="chip">✅ Self-test quiz</span>
+      <span class="chip">🎬 Video playlist</span>
+    </div>
+  </div>
+
+  <!-- ============ CONCEPT MAP ============ -->
+  <div class="panel map-panel">
+    <h2>How the course fits together</h2>
+    <p class="muted" style="margin-top:0">Each box is a study page. Follow the arrows: everything in physics here
+    grows out of <b>kinematics</b> (how things move) and <b>Newton's laws</b> (why they move).</p>
+    <svg class="conceptmap" viewBox="0 0 960 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Concept map of the course">
+      <defs>
+        <marker id="cm" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto">
+          <path d="M0,0 L7,3 L0,6 z" fill="var(--ink-soft)"/>
+        </marker>
+      </defs>
+      <style>
+        .cm-box rect { fill: var(--blue-soft); stroke: var(--blue); stroke-width: 2; }
+        .cm-box.cons rect { fill: var(--teal-soft); stroke: var(--teal); }
+        .cm-box.q rect { fill: #efe7fd; stroke: var(--violet); }
+        .cm-box text { fill: var(--navy); font-size: 15px; font-weight: 700; }
+        .cm-box.cons text { fill: var(--teal); }
+        .cm-box.q text { fill: var(--violet); }
+        .cm-line { stroke: var(--ink-soft); stroke-width: 2; fill: none; }
+        .cm-cap { fill: var(--ink-soft); font-size: 12px; font-style: italic; }
+        html[data-theme="dark"] .cm-box.q rect { fill: #241546; }
+      </style>
+      <!-- top spine arrows -->
+      <line class="cm-line" x1="148" y1="44" x2="168" y2="44" marker-end="url(#cm)"/>
+      <line class="cm-line" x1="303" y1="44" x2="323" y2="44" marker-end="url(#cm)"/>
+      <line class="cm-line" x1="458" y1="44" x2="478" y2="44" marker-end="url(#cm)"/>
+      <line class="cm-line" x1="613" y1="44" x2="633" y2="44" marker-end="url(#cm)"/>
+      <line class="cm-line" x1="768" y1="44" x2="788" y2="44" marker-end="url(#cm)"/>
+      <!-- branch down from Dynamics to conservation bus -->
+      <path class="cm-line" d="M235,66 L235,108 L155,108 L155,128" marker-end="url(#cm)"/>
+      <path class="cm-line" d="M235,108 L310,108 L310,128" marker-end="url(#cm)"/>
+      <path class="cm-line" d="M235,108 L465,108 L465,128" marker-end="url(#cm)"/>
+      <text class="cm-cap" x="500" y="112">conservation laws</text>
+
+      <!-- top spine boxes -->
+      <a href="foundations.html" class="cm-box"><rect x="18" y="22" width="130" height="44" rx="9"/><text x="83" y="49" text-anchor="middle">Foundations</text></a>
+      <a href="dynamics.html" class="cm-box"><rect x="173" y="22" width="130" height="44" rx="9"/><text x="238" y="49" text-anchor="middle">Dynamics</text></a>
+      <a href="oscillations.html" class="cm-box"><rect x="328" y="22" width="130" height="44" rx="9"/><text x="393" y="49" text-anchor="middle">Oscillations</text></a>
+      <a href="waves.html" class="cm-box"><rect x="483" y="22" width="130" height="44" rx="9"/><text x="548" y="49" text-anchor="middle">Waves</text></a>
+      <a href="quantum-light.html" class="cm-box q"><rect x="638" y="22" width="130" height="44" rx="9"/><text x="703" y="49" text-anchor="middle" font-size="13">Light &amp; Atoms</text></a>
+      <a href="quantum-mechanics.html" class="cm-box q"><rect x="793" y="22" width="130" height="44" rx="9"/><text x="858" y="49" text-anchor="middle">Quantum</text></a>
+
+      <!-- conservation row -->
+      <a href="energy.html" class="cm-box cons"><rect x="90" y="128" width="130" height="44" rx="9"/><text x="155" y="155" text-anchor="middle">Energy</text></a>
+      <a href="momentum.html" class="cm-box cons"><rect x="245" y="128" width="130" height="44" rx="9"/><text x="310" y="155" text-anchor="middle">Momentum</text></a>
+      <a href="rotation.html" class="cm-box cons"><rect x="400" y="128" width="130" height="44" rx="9"/><text x="465" y="155" text-anchor="middle">Rotation</text></a>
+
+      <text class="cm-cap" x="18" y="210">Mechanics (classical) ─────────────────────────▶ then the wave picture ─────▶ then the quantum world</text>
+    </svg>
+  </div>
+
+  <h2 style="margin:0 0 14px">Study pages</h2>
+  <div class="cardgrid">
+
+    <a class="navcard" href="foundations.html" data-progress-of="foundations|6">
+      <div class="icon">📏</div>
+      <h3>1 · Foundations</h3>
+      <p>What physics actually does (the scientific method), units and quantities, and <b>kinematics</b> —
+      describing motion with displacement, velocity and acceleration in 1D and 3D.</p>
+      <div class="tags"><span>Syllabus 1–2</span><span>6 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="dynamics.html" data-progress-of="dynamics|5">
+      <div class="icon">🍎</div>
+      <h3>2 · Dynamics</h3>
+      <p>Newton's three laws — the <i>causes</i> of motion. Worked equations of motion: free fall, motion with air
+      resistance, the spring oscillator, and switching between moving frames (Galilean relativity).</p>
+      <div class="tags"><span>Syllabus 3</span><span>5 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="energy.html" data-progress-of="energy|5">
+      <div class="icon">⚡</div>
+      <h3>3 · Work &amp; Energy</h3>
+      <p>Work as "force along a path", potential and kinetic energy, conservative forces, and the
+      <b>conservation of energy</b> — with the hill, firefighter and oscillator examples from your notes.</p>
+      <div class="tags"><span>Syllabus 4</span><span>5 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="momentum.html" data-progress-of="momentum|4">
+      <div class="icon">🎱</div>
+      <h3>4 · Momentum &amp; Collisions</h3>
+      <p>Momentum, why it is conserved when no outside force acts, and elastic vs inelastic collisions —
+      rifle recoil, coupling rail cars, and 1D &amp; 2D billiard-ball scattering.</p>
+      <div class="tags"><span>Syllabus 5</span><span>4 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="rotation.html" data-progress-of="rotation|3">
+      <div class="icon">🌀</div>
+      <h3>5 · Rotation</h3>
+      <p>Spinning rigid bodies: the angle/velocity/acceleration analogues, moment of inertia, torque, rotational
+      energy, and the <b>conservation of angular momentum</b>.</p>
+      <div class="tags"><span>Syllabus 6</span><span>3 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="oscillations.html" data-progress-of="oscillations|4">
+      <div class="icon">🔁</div>
+      <h3>6 · Oscillations &amp; Resonance</h3>
+      <p>The harmonic oscillator and its energy, what damping does, and how a periodic push leads to
+      <b>resonance</b> — where the amplitude can grow without limit.</p>
+      <div class="tags"><span>Syllabus 7</span><span>4 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="waves.html" data-progress-of="waves|6">
+      <div class="icon">〰️</div>
+      <h3>7 · Waves</h3>
+      <p>Transverse vs longitudinal waves, wavelength/frequency/speed, the wave equation, reflection and
+      interference, and <b>standing waves</b> on a string (musical harmonics).</p>
+      <div class="tags"><span>Syllabus 8</span><span>6 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="quantum-light.html" data-progress-of="qlight|6">
+      <div class="icon">💡</div>
+      <h3>8 · Quantum: Light &amp; Atoms</h3>
+      <p>Why light is both wave and particle: black-body radiation and Wien's law, the Bohr atom and spectral
+      lines, de Broglie's matter waves, the double slit, and Heisenberg's uncertainty principle.</p>
+      <div class="tags"><span>Syllabus 9–10</span><span>6 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard" href="quantum-mechanics.html" data-progress-of="qm|5">
+      <div class="icon">🌌</div>
+      <h3>9 · Quantum Mechanics</h3>
+      <p>The maths behind it: the wave function and probability, operators, linearity and Hermiticity, expectation
+      values, and commutators — where the uncertainty principle really comes from.</p>
+      <div class="tags"><span>Syllabus 11</span><span>5 topics</span></div>
+      <div class="pbar"><span></span></div><span class="pct"></span>
+    </a>
+
+    <a class="navcard pending-card" href="quantum-mechanics.html#pending">
+      <div class="icon">🚧</div>
+      <h3>Coming soon</h3>
+      <p>Syllabus topics 12–15 (potential well &amp; laser, band structure, semiconductors, the p–n junction and
+      devices) plus the photoelectric effect, Schrödinger equation and entanglement — placeholders are ready and
+      waiting for those notes.</p>
+      <div class="tags"><span>Syllabus 12–15</span><span>Notes pending</span></div>
+    </a>
+
+    <a class="navcard" href="formulas.html">
+      <div class="icon">📐</div>
+      <h3>Formula Cheat Sheet</h3>
+      <p>Every formula from your notes in one searchable, filterable place — each with its symbols and units
+      spelled out. Printable for last-minute revision.</p>
+      <div class="tags"><span>All topics</span><span>Searchable</span><span>Printable</span></div>
+    </a>
+
+    <a class="navcard" href="quiz.html">
+      <div class="icon">✅</div>
+      <h3>Self-Test Quiz</h3>
+      <p>A big bank of instant-feedback questions — conceptual and numerical — with topic and difficulty filters.
+      Answers are deliberately <i>not</i> easy to guess; every one comes with an explanation.</p>
+      <div class="tags"><span id="qcount">Many</span><span>Filters &amp; shuffle</span></div>
+    </a>
+
+    <a class="navcard" href="videos.html">
+      <div class="icon">🎬</div>
+      <h3>Video Playlist</h3>
+      <p>Hand-picked Organic Chemistry Tutor videos from your list, matched to each topic and grouped by study
+      page — for when you'd rather watch a worked explanation than read one.</p>
+      <div class="tags"><span>92 videos</span><span>By topic</span></div>
+    </a>
+
+  </div>
+
+  <!-- ============ SYLLABUS MAP ============ -->
+  <div class="panel">
+    <h2>Syllabus → page map</h2>
+    <p class="muted" style="margin-top:0">The 15 official lecture topics and where each lives here. Your notes
+    currently cover 1–11; the rest are marked <b>notes pending</b>.</p>
+    <table class="data">
+      <tr><th>#</th><th>Official lecture topic</th><th>Where it lives here</th></tr>
+      <tr><td><b>1</b></td><td>Methodology of physics; scientific method; quantities &amp; units</td><td><a href="foundations.html">Foundations §1</a></td></tr>
+      <tr><td><b>2</b></td><td>Kinematics — mathematical description of motion</td><td><a href="foundations.html">Foundations §2–5</a></td></tr>
+      <tr><td><b>3</b></td><td>Point-mass dynamics; equations of motion</td><td><a href="dynamics.html">Dynamics</a></td></tr>
+      <tr><td><b>4</b></td><td>Work &amp; mechanical energy; energy conservation</td><td><a href="energy.html">Work &amp; Energy</a></td></tr>
+      <tr><td><b>5</b></td><td>Systems of point masses; momentum conservation</td><td><a href="momentum.html">Momentum &amp; Collisions</a></td></tr>
+      <tr><td><b>6</b></td><td>Circular motion; rigid body; angular-momentum conservation</td><td><a href="rotation.html">Rotation</a></td></tr>
+      <tr><td><b>7</b></td><td>Oscillations; harmonic, damped &amp; forced; resonance</td><td><a href="oscillations.html">Oscillations</a></td></tr>
+      <tr><td><b>8</b></td><td>Wave physics; energy transport; interference; standing waves</td><td><a href="waves.html">Waves</a></td></tr>
+      <tr><td><b>9</b></td><td>Black-body radiation; wave–particle duality of light <span class="muted">(photoelectric effect: pending)</span></td><td><a href="quantum-light.html">Light &amp; Atoms §1–2</a></td></tr>
+      <tr><td><b>10</b></td><td>Line spectra; atom structure; de Broglie; electron diffraction</td><td><a href="quantum-light.html">Light &amp; Atoms §3–6</a></td></tr>
+      <tr><td><b>11</b></td><td>Quantum basics; probability; uncertainty <span class="muted">(Schrödinger, entanglement: pending)</span></td><td><a href="quantum-mechanics.html">Quantum Mechanics</a></td></tr>
+      <tr><td><b>12–13</b></td><td>Model quantum systems: 1D well; ground/excited states; laser</td><td><span class="no">Notes pending</span></td></tr>
+      <tr><td><b>14–15</b></td><td>Band structure; semiconductors; p–n junction; devices</td><td><span class="no">Notes pending</span></td></tr>
+    </table>
+  </div>
+
+  <div class="panel">
+    <h2>How to use this guide</h2>
+    <p><b>1. Follow the concept map.</b> The pages build on each other — energy and momentum assume Newton's laws,
+    waves assume oscillations, and the quantum pages assume waves. Tick the checkbox beside each topic in the
+    sidebar as you master it; your progress is saved in your browser and shown on the cards above.</p>
+    <p><b>2. Read for the idea first.</b> Every section starts in plain English with an everyday analogy. If you
+    just want the result, read the coloured formula box. If you want to see <i>why</i>, open the purple
+    "Show the full derivation" panel.</p>
+    <p><b>3. Watch for the badges.</b> <span style="color:var(--violet);font-weight:700">Exam focus</span> callouts
+    flag what's most likely to be tested; <b style="color:var(--teal)">dotted terms</b> show a definition when you
+    hover or tap them.</p>
+    <p><b>4. Finish with the cheat sheet and quiz.</b> Drill the formulas, then test yourself. Anything you miss
+    points back to the page that explains it.</p>
+    <p class="muted" style="font-size:.86rem">Accuracy note: explanations follow your transcribed notes and were
+    cross-checked against the course textbooks (Halliday/Resnick/Walker; Young &amp; Freedman; OpenStax
+    <i>University Physics</i>). Where your notes had a small slip, it is fixed and flagged on the relevant page.</p>
+  </div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Built from your transcribed lecture notes (topics 1–11) · Cross-checked with the
+  course textbooks · Diagrams drawn for this guide for personal study.
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

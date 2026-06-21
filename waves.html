@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waves — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="waves">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="types" title="Mark as studied" type="checkbox"/><a href="#types">1. Two kinds of wave</a></li>
+<li><input data-sec="periodic" title="Mark as studied" type="checkbox"/><a href="#periodic">2. Periodic waves</a></li>
+<li><input data-sec="waveeq" title="Mark as studied" type="checkbox"/><a href="#waveeq">3. The wave equation</a></li>
+<li><input data-sec="boundary" title="Mark as studied" type="checkbox"/><a href="#boundary">4. Reflection &amp; interference</a></li>
+<li><input data-sec="standing" title="Mark as studied" type="checkbox"/><a href="#standing">5. Standing waves</a></li>
+<li><input data-sec="energy" title="Mark as studied" type="checkbox"/><a href="#energy">6. Energy transport</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 6</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 7 · Syllabus 8</span>
+<h1>Waves <span class="lecture-tag">Wave physics</span></h1>
+<p class="lead">A wave is an oscillation that travels. The key idea — and the one to hold onto all the way into the
+quantum pages — is that <b>waves carry energy, not matter</b>. We'll meet the two wave types, the wave equation,
+interference, and standing waves (the physics of every musical instrument).</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="types">
+<h2><span class="nr">1</span> Two kinds of wave</h2>
+<p>Waves come in two flavours, told apart by how the medium moves relative to the wave's travel:</p>
+<table class="data">
+<tr><th>Type</th><th>Particle motion</th><th>Example</th></tr>
+<tr><td><b><span class="term">Transverse<span class="tip">The medium moves perpendicular (at 90°) to the wave's direction of travel.</span></span></b></td><td>⊥ (perpendicular) to travel</td><td>Wave on a string, light</td></tr>
+<tr><td><b><span class="term">Longitudinal<span class="tip">The medium moves back and forth along the same line the wave travels.</span></span></b></td><td>∥ (parallel) to travel</td><td>Sound (compressions in air)</td></tr>
+</table>
+<figure class="fig">
+<img src="assets/diagrams/waves-types.svg" alt="A transverse wave on a string and a longitudinal wave shown as compressions">
+<figcaption><b>Transverse vs longitudinal.</b> On a string the bits move up–down while the wave goes sideways; in sound the air squashes and stretches along the travel direction. <span class="src-note">— from your notes, p.55</span></figcaption>
+</figure>
+<div class="callout idea"><b class="tag">The big idea</b> The string itself, or the air itself, doesn't travel
+with the wave — each bit just oscillates in place. What moves across the room is <b>energy</b>.</div>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="periodic">
+<h2><span class="nr">2</span> Periodic waves: T, f, λ and v</h2>
+<p>Repeat a pulse over and over and you get a periodic wave — a regular train of crests and troughs. It has a
+rhythm in <i>time</i> and a pattern in <i>space</i>:</p>
+<div class="fbox">
+<div class="fml ktxd">T = \frac{1}{f} = \frac{2\pi}{\omega}</div>
+<ul class="vars">
+<li><b>T</b> – period: time for one full cycle (s)</li>
+<li><b>f</b> – frequency: cycles per second (Hz)</li>
+<li><b>λ</b> – wavelength: distance between crests (m)</li>
+</ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/wave-anatomy.svg" alt="A sine wave labelling wavelength lambda and amplitude A">
+<figcaption><b>Anatomy of a wave.</b> Wavelength λ is crest-to-crest in space; amplitude A is the height. <span class="src-note">— from your notes, pp. 55–56</span></figcaption>
+</figure>
+<p>One wavelength passes in one period, which gives the single most important wave formula:</p>
+<div class="fbox">
+<div class="fml ktxd">v = \lambda f = \frac{\lambda}{T}</div>
+<ul class="vars"><li>Light: <span class="ktx">c = 3\times10^8</span> m/s</li><li>Sound: ≈ 343 m/s (temperature-dependent)</li></ul>
+</div>
+<div class="callout exam"><b class="tag">Exam focus</b> <span class="ktx">v = \lambda f</span> is guaranteed to appear.
+The wave speed is fixed by the <i>medium</i>, so if frequency goes up, wavelength must come down to compensate.</div>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="waveeq">
+<h2><span class="nr">3</span> The wave equation</h2>
+<p>Apply Newton's second law to a tiny segment of a stretched string and you get the equation every wave obeys.
+It relates how the shape curves in <i>space</i> to how it accelerates in <i>time</i>:</p>
+<div class="fbox">
+<div class="fml ktxd">\frac{\partial^2 u}{\partial t^2} = v^2\,\frac{\partial^2 u}{\partial x^2}, \qquad v = \sqrt{\frac{F}{\mu}}</div>
+<ul class="vars">
+<li><b>u(x,t)</b> – the displacement of the string</li>
+<li><b>F</b> – tension, <b>μ</b> – mass per unit length</li>
+</ul>
+</div>
+<p>The speed formula <span class="ktx">v=\sqrt{F/\mu}</span> matches intuition: a <b>tighter</b> string carries
+waves faster, a <b>heavier</b> string slower (which is why thick guitar strings sound low).</p>
+<p>Travelling sine waves solve it. Writing them with the
+<span class="term">wave number<span class="tip">k = 2π/λ, the spatial analogue of angular frequency — radians of
+phase per metre.</span></span> <span class="ktx">k = 2\pi/\lambda</span> and angular frequency
+<span class="ktx">\omega = 2\pi/T</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">u_\pm = \sin(kx \pm \omega t + \varphi_0) \qquad\Rightarrow\qquad \omega = v k</div>
+<ul class="vars"><li><b>−</b> moves right, <b>+</b> moves left</li><li><span class="ktx">\omega = vk</span> is the <b>dispersion relation</b></li></ul>
+</div>
+<details class="deriv"><summary>Show why these are solutions (the dispersion relation)</summary>
+<div class="body">
+<p>Differentiate <span class="ktx">u_\pm</span> twice in time and twice in space:</p>
+<div class="fml ktxd">\frac{\partial^2 u_\pm}{\partial t^2} = -\omega^2 u_\pm, \qquad \frac{\partial^2 u_\pm}{\partial x^2} = -k^2 u_\pm</div>
+<p>Put these into the wave equation: <span class="ktx">-\omega^2 u_\pm = v^2(-k^2 u_\pm)</span>. Cancelling
+<span class="ktx">u_\pm</span> leaves <span class="ktx">\omega^2 = v^2 k^2</span>, i.e.
+<span class="ktx">\omega = vk</span>. So a sine wave is a valid wave exactly when its frequency and wavelength are
+tied together by the speed — which is just <span class="ktx">v=\lambda f</span> again.</p>
+</div>
+</details>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="boundary">
+<h2><span class="nr">4</span> Reflection &amp; interference</h2>
+<p>When a wave hits a boundary it <b>reflects</b>. How depends on the end:</p>
+<ul>
+<li><b>Fixed end</b> (string tied down): the pulse flips upside-down on reflection.</li>
+<li><b>Free end</b> (string loose): the pulse reflects the right way up.</li>
+</ul>
+<figure class="fig">
+<img src="assets/diagrams/reflection-ends.svg" alt="A pulse inverting at a fixed end and reflecting upright at a free end">
+<figcaption><b>Reflection.</b> Fixed ends invert the pulse; free ends keep it upright. <span class="src-note">— from your notes, p.59</span></figcaption>
+</figure>
+<p>When the incoming and reflected waves overlap, the string simply does <b>both at once</b> — this is
+<span class="term">superposition<span class="tip">When waves overlap, the total displacement is just the sum of the
+individual displacements. A consequence of the wave equation being linear.</span></span>, and the resulting
+pattern is <span class="term">interference<span class="tip">The reinforcing (constructive) or cancelling
+(destructive) pattern formed when waves overlap.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">u = u_{in} + u_{R}</div>
+<ul class="vars"><li>Displacements simply add (the equation is linear).</li><li>Add in step → bigger; out of step → cancel.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Why it matters later</b> Interference is the signature of waviness. When we
+see electrons interfere on the <a href="quantum-light.html">quantum page</a>, that's the proof they behave as
+waves.</div>
+</section>
+
+<!-- 5 -->
+<section class="topic" id="standing">
+<h2><span class="nr">5</span> Standing waves (the music of a string)</h2>
+<p>Fix a string at both ends (a guitar string) and only certain waves "fit". The left- and right-going waves
+combine into a <span class="term">standing wave<span class="tip">A wave pattern that doesn't travel: fixed points
+(nodes) stay still while the rest oscillates up and down in place.</span></span> that doesn't travel — it just
+oscillates in place:</p>
+<div class="fbox">
+<div class="fml ktxd">u = 2A\sin(k_n x)\cos(\omega t)</div>
+<ul class="vars"><li>Space part <span class="ktx">\sin(k_n x)</span> sets the shape.</li><li>Time part <span class="ktx">\cos(\omega t)</span> makes it pulse.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/standing-wave.svg" alt="A standing wave on a string fixed at both ends, showing nodes that stay still">
+<figcaption><b>Standing wave.</b> Fixed points (<b>nodes</b>) never move; between them the string oscillates. Only whole numbers of half-wavelengths fit between the ends. <span class="src-note">— from your notes, pp. 63–65</span></figcaption>
+</figure>
+<p>The "fits exactly" condition is <span class="ktx">k_n = n\pi/L</span>, which picks out a discrete ladder of
+allowed frequencies — the <span class="term">harmonics<span class="tip">The discrete set of allowed standing-wave
+frequencies on a fixed string: fₙ = n·v/2L.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">f_n = n\,\frac{v}{2L}, \qquad n = 1, 2, 3, \dots</div>
+<ul class="vars"><li><b>n = 1</b>: fundamental (lowest note)</li><li><b>n = 2, 3…</b>: overtones</li></ul>
+</div>
+<div class="callout analogy"><b class="tag">Everyday analogy</b> This is exactly how string and wind instruments
+make defined notes — only the fitting frequencies survive. Press a guitar string to shorten L and every
+<span class="ktx">f_n</span> rises: a higher note. The same "only certain values fit" idea returns as quantized
+energy levels in the atom.</div>
+</section>
+
+<!-- 6 -->
+<section class="topic" id="energy">
+<h2><span class="nr">6</span> Energy transport</h2>
+<p>Waves carry power. For a wave on a string the instantaneous power is:</p>
+<div class="fbox">
+<div class="fml ktxd">P = -F\,\frac{\partial u}{\partial x}\,\frac{\partial u}{\partial t} \;\propto\; A^2</div>
+<ul class="vars"><li><b>F</b> – string tension</li><li>Power scales with the <b>square of the amplitude</b>.</li></ul>
+</div>
+<p>The headline result: <b>the energy of a wave lives in its amplitude squared</b>. Double the amplitude and you
+carry four times the energy.</p>
+<div class="callout exam"><b class="tag">Exam focus</b> "Energy ∝ amplitude²" is a recurring theme — it's true for
+waves on strings, for sound and light intensity, and it becomes the <b>probability</b> rule in quantum mechanics
+(|Ψ|²). Remember the link.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Transverse wave</dt><dd>Medium moves perpendicular to travel (string, light).</dd>
+<dt>Longitudinal wave</dt><dd>Medium moves along the travel direction (sound).</dd>
+<dt>Wavelength (λ) / frequency (f)</dt><dd>Distance per cycle / cycles per second; linked by v = λf.</dd>
+<dt>Wave number (k)</dt><dd>k = 2π/λ; spatial rate of phase.</dd>
+<dt>Dispersion relation</dt><dd>ω = vk, tying frequency to wavelength for a travelling wave.</dd>
+<dt>Superposition / interference</dt><dd>Overlapping waves add; they reinforce or cancel.</dd>
+<dt>Standing wave / node</dt><dd>Non-travelling pattern; nodes are points that never move.</dd>
+<dt>Harmonics</dt><dd>The discrete allowed frequencies fₙ = n·v/2L on a fixed string.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="oscillations.html"><span class="sub">← Previous</span> 6 · Oscillations</a>
+  <a href="quantum-light.html"><span class="sub">Next →</span> 8 · Quantum: Light &amp; Atoms</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Waves · Built from your notes (pp. 55–66), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

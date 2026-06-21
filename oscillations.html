@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oscillations &amp; Resonance — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="oscillations">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="shm" title="Mark as studied" type="checkbox"/><a href="#shm">1. Harmonic oscillator</a></li>
+<li><input data-sec="damped" title="Mark as studied" type="checkbox"/><a href="#damped">2. Damped oscillator</a></li>
+<li><input data-sec="driven" title="Mark as studied" type="checkbox"/><a href="#driven">3. Driven oscillator</a></li>
+<li><input data-sec="resonance" title="Mark as studied" type="checkbox"/><a href="#resonance">4. Resonance</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 4</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 6 · Syllabus 7</span>
+<h1>Oscillations &amp; Resonance <span class="lecture-tag">Harmonic, damped &amp; driven</span></h1>
+<p class="lead">Anything that gets pushed back toward a resting point — a spring, a pendulum, an atom, a circuit —
+oscillates. We start with the perfect oscillator, add friction (damping), then add a periodic push, which leads to
+<b>resonance</b>: the dramatic effect behind both shattering wine glasses and collapsing bridges.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="shm">
+<h2><span class="nr">1</span> The harmonic oscillator &amp; its energy</h2>
+<p>From <a href="dynamics.html">Dynamics</a>, a mass on a spring obeys
+<span class="ktx">m\ddot z = -kz</span>, whose solution oscillates forever at
+<span class="ktx">\omega = \sqrt{k/m}</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">z(t) = \frac{v_0}{\omega}\sin(\omega t) + z_0\cos(\omega t), \qquad \omega = \sqrt{\frac{k}{m}}</div>
+<ul class="vars"><li><b>z₀, v₀</b> – initial position &amp; velocity</li><li><b>ω</b> – angular frequency (stiffer or lighter ⇒ faster)</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/shm.svg" alt="A cosine curve of position versus time for an undamped oscillator">
+<figcaption><b>Simple harmonic motion.</b> With no friction the amplitude never decays — the mass oscillates forever. <span class="src-note">— from your notes, pp. 30–31</span></figcaption>
+</figure>
+<p>The energy continuously sloshes between the spring (potential) and the motion (kinetic), but the <b>total stays
+constant</b>:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{tot} = \tfrac{1}{2}m v_0^2 + \tfrac{1}{2}k z_0^2</div>
+<ul class="vars"><li>All kinetic at the middle, all potential at the ends.</li></ul>
+</div>
+<details class="deriv"><summary>Show that E_kin + E_pot is constant</summary>
+<div class="body">
+<p>With <span class="ktx">z(t)</span> above and <span class="ktx">\dot z(t) = v_0\cos(\omega t) - z_0\omega\sin(\omega t)</span>,
+add the two energies. Using <span class="ktx">k = m\omega^2</span> and the identity
+<span class="ktx">\sin^2 + \cos^2 = 1</span>, every time-dependent term cancels:</p>
+<div class="fml ktxd">E_{kin} + E_{pot} = \tfrac{1}{2}m\big[v_0^2 + \omega^2 z_0^2\big] = \text{const}</div>
+<p>The cross-terms in the two squares are equal and opposite, so they vanish — leaving a constant. That <i>is</i>
+conservation of energy for the oscillator.</p>
+</div>
+</details>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="damped">
+<h2><span class="nr">2</span> Adding friction: the damped oscillator</h2>
+<p>Real oscillators lose energy to drag. Model the <span class="term">damping<span class="tip">A resistive force
+(like drag) proportional to velocity, F = −bv, that bleeds energy out of an oscillator over time.</span></span>
+force as <span class="ktx">F_d = -b\,\dot x</span>. The equation of motion becomes:</p>
+<div class="fbox">
+<div class="fml ktxd">\ddot x = -\frac{k}{m}x - \frac{b}{m}\dot x</div>
+<ul class="vars"><li><b>b</b> – damping coefficient</li><li>Spring pull + velocity-opposing drag.</li></ul>
+</div>
+<p>Trying a solution <span class="ktx">x \sim e^{\lambda t}</span> turns this into a quadratic for
+<span class="ktx">\lambda</span>, whose two roots decide the behaviour:</p>
+<div class="fbox">
+<div class="fml ktxd">\lambda_\pm = -\frac{b}{2m} \pm \sqrt{\frac{b^2}{4m^2} - \frac{k}{m}}</div>
+<ul class="vars"><li>Sign of the square root sets the regime.</li></ul>
+</div>
+<p>Whether what's under the root is positive or negative gives two completely different motions:</p>
+<table class="data">
+<tr><th>Regime</th><th>Condition</th><th>Behaviour</th></tr>
+<tr><td><b>Overdamped</b></td><td><span class="ktx">\tfrac{b^2}{4m^2} &gt; \tfrac{k}{m}</span></td><td>Real roots → creeps back, <b>no oscillation</b></td></tr>
+<tr><td><b>Underdamped</b></td><td><span class="ktx">\tfrac{b^2}{4m^2} &lt; \tfrac{k}{m}</span></td><td>Complex roots → <b>oscillates</b> with a shrinking amplitude</td></tr>
+</table>
+<figure class="fig">
+<img src="assets/diagrams/damping-regimes.svg" alt="Three curves: underdamped oscillation decaying, critically damped, and overdamped creeping return">
+<figcaption><b>Damping regimes.</b> Light damping still oscillates (just decaying); heavy damping returns without overshoot. The boundary is "critical" damping. <span class="src-note">— from your notes, pp. 44–45</span></figcaption>
+</figure>
+<p>In the underdamped case, the motion is an oscillation inside a shrinking exponential
+<span class="term">envelope<span class="tip">The exponential curve ±e^(−bt/2m) that bounds a decaying oscillation
+and traces how its amplitude shrinks.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">x(t) = x_0\!\left(\cos\omega' t + \frac{b}{2m\omega'}\sin\omega' t\right)e^{-\frac{b}{2m}t},\quad \omega' = \sqrt{\frac{k}{m} - \frac{b^2}{4m^2}}</div>
+<ul class="vars"><li><b>e^(−bt/2m)</b> – the decaying envelope</li><li><b>ω′</b> – shifted (slower) frequency</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/damped.svg" alt="An oscillation whose peaks shrink, bounded by a dashed exponential envelope">
+<figcaption><b>Underdamped decay.</b> The mass still oscillates at ω′, but each swing is smaller, hugging the exponential envelope. <span class="src-note">— from your notes, p.48</span></figcaption>
+</figure>
+<p class="muted" style="font-size:.84rem">(Your notes had a small slip in this line — a stray leading sign and
+an <span class="ktx">\omega'^2</span> where it should be <span class="ktx">\omega'</span>. The form above is the one
+the stated conditions <span class="ktx">x(0)=x_0,\ \dot x(0)=0</span> actually produce.)</p>
+<div class="callout analogy"><b class="tag">Everyday analogy</b> A car's <b>shock absorbers</b> are deliberately
+near critical damping: after a bump you want the body to settle quickly without bouncing (underdamped) or wallowing
+slowly (overdamped).</div>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="driven">
+<h2><span class="nr">3</span> Pushing it: the driven oscillator</h2>
+<p>Now apply an external periodic push <span class="ktx">a_0\cos(\omega t)</span> at our chosen
+<span class="term">driving frequency<span class="tip">The frequency ω of the external push, which can differ from
+the oscillator's own natural frequency ω₀.</span></span> <span class="ktx">\omega</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">\ddot x + \omega_0^2\, x = a_0\cos(\omega t), \qquad \omega_0 = \sqrt{\frac{k}{m}}</div>
+<ul class="vars"><li><b>ω₀</b> – the oscillator's <i>own</i> natural frequency</li><li><b>ω</b> – the frequency we drive it at</li></ul>
+</div>
+<p>The full solution is the natural oscillation plus a response to the drive. Starting stretched and at rest, it
+tidies up to:</p>
+<div class="fbox">
+<div class="fml ktxd">x(t) = x_0\cos(\omega_0 t) + \frac{a_0}{\omega_0^2 - \omega^2}\big[\cos(\omega t) - \cos(\omega_0 t)\big]</div>
+<ul class="vars"><li>1st term: the undriven oscillation.</li><li>2nd term: the response to the drive.</li></ul>
+</div>
+<p>Look at that denominator, <span class="ktx">\omega_0^2 - \omega^2</span>. If you drive far from the natural
+frequency it's large, so the response is tiny — the push barely matters. But as
+<span class="ktx">\omega \to \omega_0</span>, the denominator heads for <b>zero</b>, and the response blows up. That's
+resonance.</p>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="resonance">
+<h2><span class="nr">4</span> Resonance</h2>
+<p><span class="term">Resonance<span class="tip">When the driving frequency matches the natural frequency, the
+oscillator absorbs energy on every push and its amplitude grows without bound (in the undamped ideal).</span></span>
+happens when you push exactly in step with the oscillator's own rhythm
+(<span class="ktx">\omega = \omega_0</span>). Taking that limit carefully replaces the blow-up with a term that
+grows <b>linearly with time</b>:</p>
+<div class="fbox">
+<div class="fml ktxd">x(t) = x_0\cos(\omega_0 t) + \frac{a_0\, t}{2\omega_0}\sin(\omega_0 t)</div>
+<ul class="vars"><li>The <b>t</b> out front = amplitude grows forever.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/resonance.svg" alt="An oscillation whose amplitude grows steadily larger over time at resonance">
+<figcaption><b>Resonance growth.</b> Driven at its natural frequency, every push adds energy in step, so the swings keep getting bigger (∝ t). <span class="src-note">— from your notes, pp. 52–53</span></figcaption>
+</figure>
+<p>Plot the steady-state amplitude against driving frequency and you get the classic resonance peak — small
+response everywhere except a sharp spike at <span class="ktx">\omega_0</span>:</p>
+<figure class="fig">
+<img src="assets/diagrams/resonance-curve.svg" alt="Amplitude versus driving frequency, peaking sharply at the natural frequency omega-zero">
+<figcaption><b>Resonance curve.</b> The response is huge only when the drive frequency matches the natural frequency ω₀. <span class="src-note">— concept from your notes, pp. 51–53</span></figcaption>
+</figure>
+<p>Because the amplitude grows without limit, so does the energy — in the ideal (undamped) case the oscillator will
+eventually tear itself apart:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{pot},\, E_{kin} \xrightarrow{\;t\to\infty\;} \infty</div>
+<ul class="vars"><li>"The system self-destructs over time."</li><li>Real damping caps the peak at a finite height.</li></ul>
+</div>
+<div class="callout exam"><b class="tag">Exam focus</b> Be able to explain (i) why the response peaks at
+<span class="ktx">\omega = \omega_0</span> (denominator → 0), and (ii) why at exact resonance the amplitude grows
+<i>linearly in time</i> rather than just being large. These are favourite conceptual questions.</div>
+<div class="callout idea"><b class="tag">Where you've seen it</b> Pushing a swing in time with its natural
+rhythm, an opera singer shattering a glass, the Tacoma Narrows bridge, and tuning a radio — all are resonance:
+matching a drive to a natural frequency.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Natural frequency (ω₀)</dt><dd>The frequency an oscillator vibrates at on its own, √(k/m).</dd>
+<dt>Damping</dt><dd>A velocity-opposing force (−bv) that drains energy and shrinks the amplitude.</dd>
+<dt>Underdamped</dt><dd>Light damping: still oscillates, but the amplitude decays.</dd>
+<dt>Overdamped</dt><dd>Heavy damping: returns to rest without oscillating.</dd>
+<dt>Driving frequency (ω)</dt><dd>The frequency of an external periodic push.</dd>
+<dt>Resonance</dt><dd>Driving at ω = ω₀; amplitude (and energy) grows without bound in the ideal case.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="rotation.html"><span class="sub">← Previous</span> 5 · Rotation</a>
+  <a href="waves.html"><span class="sub">Next →</span> 7 · Waves</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Oscillations &amp; Resonance · Built from your notes (pp. 30–54), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

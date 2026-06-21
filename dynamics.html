@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamics — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="dynamics">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="newton" title="Mark as studied" type="checkbox"/><a href="#newton">1. Newton's three laws</a></li>
+<li><input data-sec="freefall" title="Mark as studied" type="checkbox"/><a href="#freefall">2. Example: free fall</a></li>
+<li><input data-sec="friction" title="Mark as studied" type="checkbox"/><a href="#friction">3. Example: air resistance</a></li>
+<li><input data-sec="oscillator" title="Mark as studied" type="checkbox"/><a href="#oscillator">4. Example: the spring</a></li>
+<li><input data-sec="galilean" title="Mark as studied" type="checkbox"/><a href="#galilean">5. Changing frames</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 5</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 2 · Syllabus 3</span>
+<h1>Dynamics <span class="lecture-tag">Newton's laws &amp; equations of motion</span></h1>
+<p class="lead">Kinematics described motion; dynamics explains its <b>cause</b>: force. Newton's three laws are the
+engine of all of classical mechanics. Once you have them, you can write down an "equation of motion" and solve
+for exactly how anything moves — falling, slowing in air, or bouncing on a spring.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="newton">
+<h2><span class="nr">1</span> Newton's three laws</h2>
+<p>A <span class="term">force<span class="tip">Anything that changes an object's state of motion (its
+velocity).</span></span> is, simply put, anything that changes an object's state of motion.</p>
+
+<h3>First law — inertia</h3>
+<p>An object keeps doing what it's doing — staying still, or moving in a straight line at constant speed — <b>unless
+a net force acts on it</b>. Motion doesn't need a cause; <i>changing</i> motion does.</p>
+
+<h3>Second law — the big one</h3>
+<p>The net force equals the rate of change of <span class="term">momentum<span class="tip">Momentum p⃗ = m·v⃗:
+mass times velocity. The "quantity of motion".</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec F = \frac{d\vec p}{dt}, \qquad \vec p = m\vec v</div>
+<ul class="vars">
+<li><b>p⃗</b> – momentum, units kg·m/s</li>
+<li><b>F⃗</b> – net force, units N = kg·m/s²</li>
+</ul>
+</div>
+<p>The net force is the sum of all forces acting:
+<span class="ktx">\vec F_{net} = \sum_i \vec F_i</span>. When the mass doesn't change, this simplifies to the
+form everyone knows:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec F = m\vec a</div>
+<ul class="vars"><li>Acceleration points the same way as the net force.</li><li>Heavier object ⇒ less acceleration for the same force.</li></ul>
+</div>
+<details class="deriv"><summary>Show why F = ma follows from F = dp/dt</summary>
+<div class="body">
+<p>Start from the real second law and substitute <span class="ktx">\vec p = m\vec v</span>. If the mass
+<span class="ktx">m</span> is constant in time, it can come outside the derivative:</p>
+<div class="fml ktxd">\vec F = \frac{d}{dt}(m\vec v) \overset{m=\text{const}}{=} m\,\frac{d\vec v}{dt} = m\vec a</div>
+<p>So <b>F = ma is the special case of F = dp/dt for constant mass.</b> (For things like rockets that lose mass,
+you must keep the full dp/dt form.)</p>
+</div>
+</details>
+
+<h3>Third law — action &amp; reaction</h3>
+<p>If object A pushes on B, then B pushes back on A with an <b>equal and opposite</b> force:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec F_{AB} = -\vec F_{BA}</div>
+<ul class="vars"><li>Same size, opposite direction.</li><li>They act on <i>different</i> objects.</li></ul>
+</div>
+<div class="callout warn"><b class="tag">Where Newton's laws fail</b> They break down (a) at speeds close to the
+speed of light — you need relativity — and (b) in accelerating frames, where "fictitious" forces like the
+centrifugal force appear. Your notes flag both.</div>
+<div class="callout exam"><b class="tag">Exam focus</b> State the laws precisely, and be able to derive F = ma
+from F = dp/dt. Knowing momentum is the <i>real</i> subject of the second law sets up the next page (momentum
+conservation).</div>
+<p class="ref">Your notes, pp. 10–11. Cross-checked with Young &amp; Freedman, <i>University Physics</i>, Ch. 4–5.</p>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="freefall">
+<h2><span class="nr">2</span> Example: free fall in 3D</h2>
+<p>Near the ground, gravity pulls everything straight down with the same acceleration <span class="ktx">g \approx
+9.81\,\tfrac{\text{m}}{\text{s}^2}</span>, regardless of mass. The force is:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec F_g = -mg\begin{pmatrix}0\\0\\1\end{pmatrix}</div>
+<ul class="vars"><li>Points down the z-axis.</li><li>Proportional to mass m.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/freefall.svg" alt="A parabolic trajectory under gravity with initial velocity and a downward g arrow">
+<figcaption><b>Free fall / projectile motion.</b> Gravity gives a constant downward acceleration; the path is a parabola. <span class="src-note">— from your notes, pp. 11–13</span></figcaption>
+</figure>
+<p>Put <span class="ktx">\vec F_g = m\vec a</span> together and the mass cancels, leaving
+<span class="ktx">\vec a = (0,0,-g)</span>. Because the acceleration is constant, we reuse the
+constant-acceleration result from Foundations — now as vectors:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec v(t) = \vec v_0 + t\,\vec a \qquad \vec r(t) = \vec r_0 + \vec v_0\, t + \tfrac{1}{2}\, t^2\, \vec a</div>
+<ul class="vars"><li><b>v⃗₀, r⃗₀</b> – initial velocity &amp; position</li><li>Horizontal motion is steady; only z accelerates.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Why a feather falls slower</b> The mass cancelling is why, in a vacuum, a
+hammer and a feather hit the ground together. In air it's the <i>drag</i> (next section), not gravity, that holds
+the feather back.</div>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="friction">
+<h2><span class="nr">3</span> Example: motion with air resistance</h2>
+<p>Now add drag. Air pushes back harder the faster you go, so we model the drag force as proportional to velocity,
+<span class="ktx">F_f = -c\, v_x</span> (the minus sign means it opposes motion). With an engine force
+<span class="ktx">F_\alpha</span>, the equation of motion is:</p>
+<div class="fbox">
+<div class="fml ktxd">m\,\dot v_x = F_\alpha - c\, v_x</div>
+<ul class="vars"><li><b>c</b> – drag coefficient (kg/s)</li><li><b>F<sub>α</sub></b> – constant driving force</li></ul>
+</div>
+<p>The solution builds up to a steady <span class="term">terminal velocity<span class="tip">The constant top
+speed where drag exactly balances the driving force, so acceleration is zero.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">v_x(t) = \frac{F_\alpha}{c}\left(1 - e^{-t/\tau}\right), \qquad \tau = \frac{m}{c}</div>
+<ul class="vars"><li><b>τ</b> – time constant (how quickly it levels off)</li><li>As t → ∞, v → F<sub>α</sub>/c.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/friction-saturation.svg" alt="Velocity rising and flattening to a terminal value as an exponential curve">
+<figcaption><b>Reaching terminal velocity.</b> Velocity climbs fast at first, then flattens as drag grows to match the driving force. <span class="src-note">— from your notes, pp. 13–14</span></figcaption>
+</figure>
+<details class="deriv"><summary>Show the check that this solution works</summary>
+<div class="body">
+<p>Differentiate the proposed <span class="ktx">v_x(t)</span> and plug both sides into the equation of motion.
+The left side:</p>
+<div class="fml ktxd">m\,\dot v_x = m\cdot\frac{F_\alpha}{c}\cdot\frac{1}{\tau}e^{-t/\tau} = F_\alpha\, e^{-t/\tau} \quad\left(\tfrac{m}{c\tau}=1\right)</div>
+<p>The right side:</p>
+<div class="fml ktxd">F_\alpha - c\,v_x = F_\alpha - F_\alpha\left(1 - e^{-t/\tau}\right) = F_\alpha\, e^{-t/\tau}</div>
+<p>Both sides match, so the equation is solved. The position is found by integrating once more:</p>
+<div class="fml ktxd">x(t) = \frac{F_\alpha}{c}\,t + \frac{F_\alpha \tau}{c}\left(e^{-t/\tau} - 1\right)</div>
+</div>
+</details>
+<div class="callout analogy"><b class="tag">Everyday analogy</b> A skydiver speeds up, but air drag grows until it
+balances gravity; from then on they fall at a steady terminal velocity — the same maths, with gravity as the
+driving force.</div>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="oscillator">
+<h2><span class="nr">4</span> Example: the harmonic oscillator</h2>
+<p>A mass on a spring is the third classic. The spring force follows <span class="term">Hooke's law<span
+class="tip">The spring force is proportional to how far it is stretched/compressed, and pulls back toward the
+rest position: F = −kz.</span></span> — proportional to the stretch and always pulling back:</p>
+<div class="fbox">
+<div class="fml ktxd">F_s = -k\, z \quad\Rightarrow\quad m\ddot z = -k\, z</div>
+<ul class="vars"><li><b>k</b> – spring constant (N/m)</li><li>The minus sign = a restoring force.</li></ul>
+</div>
+<p>This says "acceleration is proportional to minus the position" — the fingerprint of oscillation. The functions
+that do that are sine and cosine, oscillating at the <span class="term">angular frequency<span class="tip">ω,
+how fast the oscillation cycles, in radians per second. Linked to ordinary frequency by ω = 2πf.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">z(t) = \frac{v_0}{\omega}\sin(\omega t) + z_0\cos(\omega t), \qquad \omega = \sqrt{\frac{k}{m}}</div>
+<ul class="vars"><li><b>z₀, v₀</b> – starting position &amp; velocity</li><li><b>ω</b> – angular frequency (rad/s)</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/shm.svg" alt="A cosine curve of position versus time for a mass on a spring">
+<figcaption><b>Simple harmonic motion.</b> Released from z₀ at rest, the mass swings back and forth as a cosine forever (no friction yet). <span class="src-note">— from your notes, pp. 15–17</span></figcaption>
+</figure>
+<p class="muted">We pick this apart in detail — energy, damping and resonance — on the
+<a href="oscillations.html">Oscillations</a> page.</p>
+<div class="callout exam"><b class="tag">Exam focus</b> Recognise the pattern <span class="ktx">\ddot z = -\tfrac{k}{m}z</span>
+⇒ oscillation at <span class="ktx">\omega = \sqrt{k/m}</span>. This exact shape returns for pendulums, circuits,
+and atoms.</div>
+</section>
+
+<!-- 5 -->
+<section class="topic" id="galilean">
+<h2><span class="nr">5</span> Changing frames: Galilean relativity</h2>
+<p>Physics should give the same answers whether you measure from the platform or from a smoothly moving train.
+The <span class="term">Galilean transformation<span class="tip">The rule for converting positions and velocities
+between two frames moving at constant velocity relative to each other.</span></span> connects a frame
+<span class="ktx">S</span> to a frame <span class="ktx">S'</span> moving at constant velocity
+<span class="ktx">\vec V_0</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">t' = t, \qquad \vec r\,' = \vec r + \vec V_0\, t + \vec r_0</div>
+<ul class="vars"><li>Time is the same in both frames.</li><li>Positions differ by the relative motion.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/inertial-frames.svg" alt="Two coordinate frames S and S-prime offset by V0 t, both viewing an event P">
+<figcaption><b>Two observers, one event.</b> Frames S and S′ disagree on positions and velocities, but agree completely on accelerations — and therefore on the forces. <span class="src-note">— from your notes, pp. 18–19</span></figcaption>
+</figure>
+<p>Differentiate the position rule once and velocities simply add; differentiate again and the relative-velocity
+term vanishes, so accelerations are identical:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec u\,' = \vec u + \vec V_0 \qquad \vec a\,' = \vec a</div>
+<ul class="vars"><li>Velocities add (the train + your walking).</li><li>Accelerations — and forces — are the same in both.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Intuition</b> Walking at 5 km/h up a train moving at 80 km/h, the ground
+sees you at 85 km/h — velocities add. But if the train speeds up, everyone feels the same lurch: acceleration is
+absolute, velocity is relative. (If <span class="ktx">\vec V_0</span> itself changes in time, the frame
+accelerates and <b>fictitious forces</b> like the centrifugal force appear.)</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Force</dt><dd>Anything that changes an object's velocity; the cause of acceleration.</dd>
+<dt>Momentum (p⃗)</dt><dd>Mass × velocity, m·v⃗. The true subject of Newton's second law.</dd>
+<dt>Net force</dt><dd>The vector sum of all forces on an object.</dd>
+<dt>Terminal velocity</dt><dd>Steady top speed where drag balances the driving force.</dd>
+<dt>Time constant (τ)</dt><dd>Sets how fast an exponential approach levels off; here τ = m/c.</dd>
+<dt>Hooke's law</dt><dd>Spring force proportional to stretch and restoring: F = −kz.</dd>
+<dt>Inertial frame</dt><dd>A non-accelerating viewpoint; Newton's laws hold and forces are the same in all of them.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="foundations.html"><span class="sub">← Previous</span> 1 · Foundations</a>
+  <a href="energy.html"><span class="sub">Next →</span> 3 · Work &amp; Energy</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Dynamics · Built from your notes (pp. 10–19), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formula Cheat Sheet — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="formulas">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout single">
+<main>
+<div class="page-head">
+<span class="crumb">Quick reference</span>
+<h1>Formula Cheat Sheet</h1>
+<p class="lead">Every formula from your notes in one place, each with its symbols and units spelled out. Search by
+name or symbol, filter by topic, and use the print button for a paper copy before the exam.</p>
+</div>
+
+<div class="toolbar">
+  <input type="search" id="fsearch" placeholder="Search formulas, symbols, units… (e.g. &quot;momentum&quot;, &quot;ω&quot;, &quot;Wien&quot;)">
+  <button class="fchip on" data-tag="all">All</button>
+  <button class="fchip" data-tag="kinematics">Kinematics</button>
+  <button class="fchip" data-tag="dynamics">Dynamics</button>
+  <button class="fchip" data-tag="energy">Energy</button>
+  <button class="fchip" data-tag="momentum">Momentum</button>
+  <button class="fchip" data-tag="rotation">Rotation</button>
+  <button class="fchip" data-tag="oscillations">Oscillations</button>
+  <button class="fchip" data-tag="waves">Waves</button>
+  <button class="fchip" data-tag="quantum">Light &amp; Atoms</button>
+  <button class="fchip" data-tag="qm">Quantum Mech.</button>
+  <button class="printbtn" onclick="window.print()">🖨 Print</button>
+</div>
+<p class="count-note" id="fcount"></p>
+
+<!-- KINEMATICS -->
+<div class="fgroup">
+<h2 class="fgroup-title">Kinematics</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="kinematics"><h4>Displacement</h4><div class="fml ktx">\Delta x = x_f - x_i</div><ul class="vars"><li><b>Δx</b> – change in position (m), signed</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Distance</h4><div class="fml ktx">d = |\Delta x|</div><ul class="vars"><li><b>d</b> – path length (m), ≥ 0</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Average velocity</h4><div class="fml ktx">v_{avg} = \dfrac{\Delta x}{\Delta t}</div><ul class="vars"><li><b>Δt</b> – time taken (s)</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Instantaneous velocity</h4><div class="fml ktx">v = \dfrac{dx}{dt}</div><ul class="vars"><li>Slope of x(t)</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Speed</h4><div class="fml ktx">S = |v|</div><ul class="vars"><li><b>S</b> – non-negative scalar (m/s)</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Acceleration</h4><div class="fml ktx">a = \dfrac{dv}{dt} = \dfrac{d^2x}{dt^2}</div><ul class="vars"><li><b>a</b> – rate of change of velocity (m/s²)</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Constant velocity</h4><div class="fml ktx">x(t) = v_0 t + x_0</div><ul class="vars"><li><b>v₀</b> const velocity, <b>x₀</b> start position</li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>Constant acceleration</h4><div class="fml ktx">x(t) = \tfrac{1}{2}a_0 t^2 + v_0 t + x_0</div><ul class="vars"><li>with <span class="ktx">v(t)=a_0 t + v_0</span></li></ul></div>
+<div class="fcard" data-tags="kinematics"><h4>3D position vector</h4><div class="fml ktx">\vec r(t) = (x,\,y,\,z)</div><ul class="vars"><li>Velocity/accel: differentiate each component</li></ul></div>
+</div>
+</div>
+
+<!-- DYNAMICS -->
+<div class="fgroup">
+<h2 class="fgroup-title">Dynamics (Newton's laws)</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="dynamics"><h4>Newton's 2nd law (general)</h4><div class="fml ktx">\vec F = \dfrac{d\vec p}{dt}</div><ul class="vars"><li><b>F⃗</b> – net force (N)</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>Momentum</h4><div class="fml ktx">\vec p = m\vec v</div><ul class="vars"><li><b>p⃗</b> – momentum (kg·m/s)</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>2nd law (constant mass)</h4><div class="fml ktx">\vec F = m\vec a</div><ul class="vars"><li>Special case of F = dp/dt</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>Net force</h4><div class="fml ktx">\vec F_{net} = \sum_i \vec F_i</div><ul class="vars"><li>Vector sum of all forces</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>Newton's 3rd law</h4><div class="fml ktx">\vec F_{AB} = -\vec F_{BA}</div><ul class="vars"><li>Equal &amp; opposite, on different bodies</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>Free fall</h4><div class="fml ktx">\vec r(t) = \vec r_0 + \vec v_0 t + \tfrac{1}{2}t^2\vec a</div><ul class="vars"><li><b>a⃗</b> = (0,0,−g), g = 9.81 m/s²</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>Motion with air drag</h4><div class="fml ktx">v_x(t) = \dfrac{F_\alpha}{c}\!\left(1 - e^{-t/\tau}\right)</div><ul class="vars"><li><b>τ = m/c</b>; terminal speed F<sub>α</sub>/c</li></ul></div>
+<div class="fcard" data-tags="dynamics oscillations"><h4>Spring (Hooke's law)</h4><div class="fml ktx">F_s = -k z \;\Rightarrow\; \omega = \sqrt{\tfrac{k}{m}}</div><ul class="vars"><li><b>k</b> – spring constant (N/m)</li></ul></div>
+<div class="fcard" data-tags="dynamics"><h4>Galilean transformation</h4><div class="fml ktx">\vec u\,' = \vec u + \vec V_0, \quad \vec a\,' = \vec a</div><ul class="vars"><li>Velocities add; accelerations (forces) equal</li></ul></div>
+</div>
+</div>
+
+<!-- ENERGY -->
+<div class="fgroup">
+<h2 class="fgroup-title">Work &amp; Energy</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="energy"><h4>Work (general)</h4><div class="fml ktx">W = \int_S \vec F\cdot d\vec s</div><ul class="vars"><li><b>W</b> – work (J = N·m)</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Work (constant force)</h4><div class="fml ktx">W = |\vec F|\cos\theta \cdot d</div><ul class="vars"><li><b>θ</b> – angle between force &amp; motion</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Gravitational PE</h4><div class="fml ktx">E_{pot} = mgh</div><ul class="vars"><li>Change: ΔE<sub>pot</sub> = −W</li></ul></div>
+<div class="fcard" data-tags="energy oscillations"><h4>Spring PE</h4><div class="fml ktx">E_{pot} = \tfrac{1}{2}k(\Delta x)^2</div><ul class="vars"><li><b>Δx</b> – stretch from rest</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Conservative force</h4><div class="fml ktx">\oint \vec F\cdot d\vec s = 0</div><ul class="vars"><li>Work depends only on endpoints</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Kinetic energy</h4><div class="fml ktx">E_{kin} = \tfrac{1}{2}mv^2 = \dfrac{p^2}{2m}</div><ul class="vars"><li>Grows as speed²</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Work–energy theorem</h4><div class="fml ktx">W = \Delta E_{kin}</div><ul class="vars"><li>Net work = change in KE</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Conservation of energy</h4><div class="fml ktx">E_{tot} = E_{pot} + E_{kin} = \text{const}</div><ul class="vars"><li>Only conservative forces</li></ul></div>
+<div class="fcard" data-tags="energy"><h4>Speed from a height</h4><div class="fml ktx">v = \sqrt{2gh}</div><ul class="vars"><li>From mgh = ½mv²</li></ul></div>
+</div>
+</div>
+
+<!-- MOMENTUM -->
+<div class="fgroup">
+<h2 class="fgroup-title">Momentum &amp; Collisions</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="momentum"><h4>Conservation of momentum</h4><div class="fml ktx">m_1\vec v_1 + m_2\vec v_2 = m_1\vec v_1' + m_2\vec v_2'</div><ul class="vars"><li>When no external force acts</li></ul></div>
+<div class="fcard" data-tags="momentum"><h4>System momentum</h4><div class="fml ktx">\vec F_{net} = \dfrac{d\vec P}{dt} = 0 \Rightarrow \vec P = \text{const}</div><ul class="vars"><li><b>P⃗</b> = Σ p⃗ᵢ</li></ul></div>
+<div class="fcard" data-tags="momentum"><h4>Rifle recoil</h4><div class="fml ktx">V_R' = -\dfrac{m_B}{m_R}V_B'</div><ul class="vars"><li>From zero total momentum</li></ul></div>
+<div class="fcard" data-tags="momentum"><h4>Perfectly inelastic</h4><div class="fml ktx">V' = \dfrac{m_A}{m_A+m_B}V_A</div><ul class="vars"><li>Objects stick; KE lost</li></ul></div>
+<div class="fcard" data-tags="momentum"><h4>Elastic collision (energy)</h4><div class="fml ktx">\tfrac{1}{2}m_1v_1^2 + \tfrac{1}{2}m_2v_2^2 = \tfrac{1}{2}m_1v_1'^2 + \tfrac{1}{2}m_2v_2'^2</div><ul class="vars"><li>KE conserved (elastic only)</li></ul></div>
+<div class="fcard" data-tags="momentum"><h4>1D elastic, equal mass</h4><div class="fml ktx">v_1' = v_2, \quad v_2' = v_1</div><ul class="vars"><li>They exchange velocities</li></ul></div>
+</div>
+</div>
+
+<!-- ROTATION -->
+<div class="fgroup">
+<h2 class="fgroup-title">Rotation</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="rotation"><h4>Angular velocity / accel.</h4><div class="fml ktx">\omega = \dfrac{d\theta}{dt}, \quad \alpha = \dfrac{d\omega}{dt}</div><ul class="vars"><li>rad/s and rad/s²</li></ul></div>
+<div class="fcard" data-tags="rotation"><h4>Speed ↔ angular speed</h4><div class="fml ktx">v = \omega r</div><ul class="vars"><li><b>r</b> – distance from axis</li></ul></div>
+<div class="fcard" data-tags="rotation"><h4>Angular momentum</h4><div class="fml ktx">\vec L = \vec r\times\vec p, \quad |\vec L| = I\omega</div><ul class="vars"><li><b>I</b> – moment of inertia</li></ul></div>
+<div class="fcard" data-tags="rotation"><h4>Torque</h4><div class="fml ktx">\vec\tau = \dfrac{d\vec L}{dt} = \vec r\times\vec F</div><ul class="vars"><li>Rotational "force"</li></ul></div>
+<div class="fcard" data-tags="rotation"><h4>Moment of inertia (point)</h4><div class="fml ktx">I = m r^2</div><ul class="vars"><li>Mass farther out ⇒ larger I</li></ul></div>
+<div class="fcard" data-tags="rotation"><h4>Rotational energy</h4><div class="fml ktx">E_{rot} = \tfrac{1}{2}I\omega^2 = \dfrac{|\vec L|^2}{2I}</div><ul class="vars"><li>Analogue of ½mv²</li></ul></div>
+<div class="fcard" data-tags="rotation"><h4>Conservation of L</h4><div class="fml ktx">\vec\tau = 0 \Rightarrow \vec L = \text{const}</div><ul class="vars"><li>No torque ⇒ spin conserved</li></ul></div>
+</div>
+</div>
+
+<!-- OSCILLATIONS -->
+<div class="fgroup">
+<h2 class="fgroup-title">Oscillations &amp; Resonance</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="oscillations"><h4>Natural frequency</h4><div class="fml ktx">\omega_0 = \sqrt{\dfrac{k}{m}}</div><ul class="vars"><li>rad/s; f = ω/2π</li></ul></div>
+<div class="fcard" data-tags="oscillations"><h4>SHM solution</h4><div class="fml ktx">z(t) = \dfrac{v_0}{\omega}\sin\omega t + z_0\cos\omega t</div><ul class="vars"><li>Set by z₀, v₀</li></ul></div>
+<div class="fcard" data-tags="oscillations"><h4>Oscillator energy</h4><div class="fml ktx">E_{tot} = \tfrac{1}{2}mv_0^2 + \tfrac{1}{2}kz_0^2</div><ul class="vars"><li>Constant; trades KE ↔ PE</li></ul></div>
+<div class="fcard" data-tags="oscillations"><h4>Damped roots</h4><div class="fml ktx">\lambda_\pm = -\dfrac{b}{2m} \pm \sqrt{\dfrac{b^2}{4m^2} - \dfrac{k}{m}}</div><ul class="vars"><li>Sign of root ⇒ over/under-damped</li></ul></div>
+<div class="fcard" data-tags="oscillations"><h4>Damped frequency</h4><div class="fml ktx">\omega' = \sqrt{\dfrac{k}{m} - \dfrac{b^2}{4m^2}}</div><ul class="vars"><li>Slower than ω₀</li></ul></div>
+<div class="fcard" data-tags="oscillations"><h4>Driven oscillator</h4><div class="fml ktx">\ddot x + \omega_0^2 x = a_0\cos\omega t</div><ul class="vars"><li>Response ∝ 1/(ω₀²−ω²)</li></ul></div>
+<div class="fcard" data-tags="oscillations"><h4>At resonance (ω→ω₀)</h4><div class="fml ktx">x(t) = x_0\cos\omega_0 t + \dfrac{a_0 t}{2\omega_0}\sin\omega_0 t</div><ul class="vars"><li>Amplitude grows ∝ t</li></ul></div>
+</div>
+</div>
+
+<!-- WAVES -->
+<div class="fgroup">
+<h2 class="fgroup-title">Waves</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="waves"><h4>Wave speed</h4><div class="fml ktx">v = \lambda f = \dfrac{\lambda}{T}</div><ul class="vars"><li>Set by the medium</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Period &amp; frequency</h4><div class="fml ktx">T = \dfrac{1}{f} = \dfrac{2\pi}{\omega}</div><ul class="vars"><li><b>T</b> (s), <b>f</b> (Hz)</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Wave number / ang. freq.</h4><div class="fml ktx">k = \dfrac{2\pi}{\lambda}, \quad \omega = \dfrac{2\pi}{T}</div><ul class="vars"><li>Spatial &amp; temporal rates</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Wave equation</h4><div class="fml ktx">\dfrac{\partial^2 u}{\partial t^2} = v^2\dfrac{\partial^2 u}{\partial x^2}</div><ul class="vars"><li>1D wave on a string</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Speed on a string</h4><div class="fml ktx">v = \sqrt{\dfrac{F}{\mu}}</div><ul class="vars"><li><b>F</b> tension, <b>μ</b> mass/length</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Travelling wave</h4><div class="fml ktx">u_\pm = \sin(kx \pm \omega t + \varphi_0)</div><ul class="vars"><li>− right, + left</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Dispersion relation</h4><div class="fml ktx">\omega = v k</div><ul class="vars"><li>Same as v = λf</li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Standing wave</h4><div class="fml ktx">u = 2A\sin(k_n x)\cos\omega t</div><ul class="vars"><li><b>k<sub>n</sub> = nπ/L</b></li></ul></div>
+<div class="fcard" data-tags="waves"><h4>Harmonics</h4><div class="fml ktx">f_n = n\dfrac{v}{2L}, \; n=1,2,3,\dots</div><ul class="vars"><li>n=1 is the fundamental</li></ul></div>
+</div>
+</div>
+
+<!-- QUANTUM LIGHT -->
+<div class="fgroup">
+<h2 class="fgroup-title">Quantum: Light &amp; Atoms</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="quantum"><h4>Wien's displacement law</h4><div class="fml ktx">\lambda_{max} = \dfrac{b}{T}</div><ul class="vars"><li><b>b</b> = 2.898×10⁻³ m·K</li></ul></div>
+<div class="fcard" data-tags="quantum"><h4>Bohr radii</h4><div class="fml ktx">r_n = a_0 n^2</div><ul class="vars"><li><b>a₀</b> ≈ 0.0529 nm</li></ul></div>
+<div class="fcard" data-tags="quantum"><h4>Hydrogen energy levels</h4><div class="fml ktx">E_n = -\dfrac{13.6\,\text{eV}}{n^2}</div><ul class="vars"><li>Negative ⇒ bound; ionization 13.6 eV</li></ul></div>
+<div class="fcard" data-tags="quantum"><h4>Photon from a jump</h4><div class="fml ktx">hf = E_i - E_f</div><ul class="vars"><li>Fixed gap ⇒ fixed colour</li></ul></div>
+<div class="fcard" data-tags="quantum"><h4>Rydberg / Balmer formula</h4><div class="fml ktx">\dfrac{1}{\lambda} = R_H\!\left(\dfrac{1}{n_f^2} - \dfrac{1}{n_i^2}\right)</div><ul class="vars"><li><b>R<sub>H</sub></b> = 1.097×10⁷ m⁻¹</li></ul></div>
+<div class="fcard" data-tags="quantum"><h4>de Broglie wavelength</h4><div class="fml ktx">\lambda = \dfrac{h}{mv} = \dfrac{h}{p}</div><ul class="vars"><li>Every particle has one</li></ul></div>
+<div class="fcard" data-tags="quantum"><h4>Double-slit maxima</h4><div class="fml ktx">d\sin\theta = m\lambda</div><ul class="vars"><li>Bright fringes; m = 0,±1,±2…</li></ul></div>
+<div class="fcard" data-tags="quantum qm"><h4>Uncertainty (position–momentum)</h4><div class="fml ktx">\Delta x\,\Delta p_x \geq \dfrac{\hbar}{2}</div><ul class="vars"><li><b>ℏ</b> = h/2π</li></ul></div>
+<div class="fcard" data-tags="quantum qm"><h4>Uncertainty (energy–time)</h4><div class="fml ktx">\Delta E\,\Delta t \geq \dfrac{\hbar}{2}</div><ul class="vars"><li>Same fundamental limit</li></ul></div>
+</div>
+</div>
+
+<!-- QUANTUM MECHANICS -->
+<div class="fgroup">
+<h2 class="fgroup-title">Quantum Mechanics</h2>
+<div class="fgrid">
+<div class="fcard" data-tags="qm"><h4>Probability density</h4><div class="fml ktx">\rho = |\Psi|^2</div><ul class="vars"><li>Probability per unit length</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Probability in [a,b]</h4><div class="fml ktx">P_{ab} = \int_a^b |\Psi|^2\,dx</div><ul class="vars"><li>Area under |Ψ|²</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Normalization</h4><div class="fml ktx">\int_{-\infty}^{+\infty} |\Psi|^2\,dx = 1</div><ul class="vars"><li>Particle is somewhere</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Momentum &amp; position operators</h4><div class="fml ktx">\hat p_x = -i\hbar\dfrac{\partial}{\partial x}, \quad \hat x = x</div><ul class="vars"><li>Act on Ψ</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Expectation value</h4><div class="fml ktx">\langle \hat A\rangle = \int \Psi^*\hat A\,\Psi\,dx</div><ul class="vars"><li>Average of many measurements (real)</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Commutator</h4><div class="fml ktx">[\hat A,\hat B] = \hat A\hat B - \hat B\hat A</div><ul class="vars"><li>0 ⇒ compatible quantities</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Canonical commutator</h4><div class="fml ktx">[\hat x,\hat p_x] = i\hbar</div><ul class="vars"><li>Source of uncertainty</li></ul></div>
+<div class="fcard" data-tags="qm"><h4>Generalized uncertainty</h4><div class="fml ktx">\Delta A\,\Delta B \geq \tfrac{1}{2}\big|\langle[\hat A,\hat B]\rangle\big|</div><ul class="vars"><li>Gives Δx·Δp ≥ ℏ/2</li></ul></div>
+</div>
+</div>
+
+<div class="next-prev">
+  <a href="quantum-mechanics.html"><span class="sub">← Back</span> 9 · Quantum Mechanics</a>
+  <a href="quiz.html"><span class="sub">Next →</span> Self-Test Quiz</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Formula Cheat Sheet · Every formula taken from your notes; constants cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

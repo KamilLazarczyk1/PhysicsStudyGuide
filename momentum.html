@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentum &amp; Collisions — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="momentum">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="momentum" title="Mark as studied" type="checkbox"/><a href="#momentum">1. Momentum conservation</a></li>
+<li><input data-sec="recoil" title="Mark as studied" type="checkbox"/><a href="#recoil">2. Recoil &amp; coupling</a></li>
+<li><input data-sec="collisions" title="Mark as studied" type="checkbox"/><a href="#collisions">3. Elastic vs inelastic</a></li>
+<li><input data-sec="billiard" title="Mark as studied" type="checkbox"/><a href="#billiard">4. Billiard balls (1D &amp; 2D)</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 4</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 4 · Syllabus 5</span>
+<h1>Momentum &amp; Collisions <span class="lecture-tag">Conservation of momentum</span></h1>
+<p class="lead">Energy was one conserved quantity; momentum is another. When no outside force acts on a system, its
+total momentum can't change — and that single rule cracks open every collision problem, from a rifle's kick to
+balls scattering on a pool table.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="momentum">
+<h2><span class="nr">1</span> Why momentum is conserved</h2>
+<p>Recall momentum <span class="ktx">\vec p = m\vec v</span> and Newton's second law in its true form,
+<span class="ktx">\vec F = d\vec p/dt</span>. Now take a <b>system</b> of objects and add up their momenta into a
+total <span class="ktx">\vec P</span>. The net <i>internal</i> force is zero by Newton's third law (every push has
+an equal and opposite partner), so if no <i>external</i> force acts:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec F_{net} = \frac{d\vec P}{dt} = 0 \;\Rightarrow\; \vec P = \text{constant}</div>
+<ul class="vars"><li><b>P⃗</b> = Σ p⃗ᵢ — total momentum of the system</li><li>No outside force ⇒ P⃗ never changes.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/collision-seq.svg" alt="Two balls before, during, and after a collision, with equal and opposite contact forces">
+<figcaption><b>A collision.</b> During contact the two forces are equal and opposite (Newton 3), so the system feels no net force — total momentum before = total momentum after. <span class="src-note">— from your notes, pp. 32–33</span></figcaption>
+</figure>
+<p>For two objects this gives the master equation for every collision on this page — momentum in equals momentum
+out:</p>
+<div class="fbox">
+<div class="fml ktxd">m_1\vec v_1 + m_2\vec v_2 = m_1\vec v_1' + m_2\vec v_2'</div>
+<ul class="vars"><li>Unprimed = before, primed = after.</li><li>Holds in each direction (x, y, z) separately.</li></ul>
+</div>
+<div class="callout exam"><b class="tag">Exam focus</b> Momentum is conserved in <i>every</i> collision (when no
+external force acts) — elastic or not. Kinetic energy is the quantity that may or may not be conserved. Don't mix
+the two up.</div>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="recoil">
+<h2><span class="nr">2</span> Recoil and coupling</h2>
+<h3>Rifle recoil</h3>
+<p>Before firing, everything is still, so total momentum is zero. It must stay zero, so the forward momentum of
+the bullet is matched by backward momentum of the rifle:</p>
+<div class="fbox">
+<div class="fml ktxd">0 = m_R V_R' + m_B V_B' \;\Rightarrow\; V_R' = -\frac{m_B}{m_R}V_B'</div>
+<ul class="vars"><li>Minus sign = opposite direction (the kick).</li><li>Heavy rifle ⇒ small recoil speed.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/rifle-recoil.svg" alt="A rifle recoiling backward while a bullet flies forward, momenta equal and opposite">
+<figcaption><b>Recoil.</b> The tiny bullet leaves fast; the heavy rifle moves back slowly so the momenta cancel. <span class="src-note">— from your notes, p.34</span></figcaption>
+</figure>
+<h3>Coupling rail cars (a perfectly inelastic collision)</h3>
+<p>A moving car of mass <span class="ktx">m_A</span> hits a stationary identical car and they lock together.
+Momentum conservation gives their common speed:</p>
+<div class="fbox">
+<div class="fml ktxd">m_A V_A = (m_A + m_B)V' \;\Rightarrow\; V' = \frac{m_A}{m_A+m_B}V_A</div>
+<ul class="vars"><li>Equal masses ⇒ V′ = V<sub>A</sub>/2.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/railcars.svg" alt="Two rail cars before and after coupling, moving off together at half the speed">
+<figcaption><b>Coupling cars.</b> Momentum is conserved, so they move off at half the speed — but half the kinetic energy is lost. <span class="src-note">— from your notes, pp. 34–36</span></figcaption>
+</figure>
+<details class="deriv"><summary>Show that 50% of the kinetic energy is lost</summary>
+<div class="body">
+<p>Before (only A moves): <span class="ktx">E_{kin} = \tfrac12 m_A V_A^2</span>.</p>
+<p>After (both move at <span class="ktx">V' = V_A/2</span>, equal masses so total mass
+<span class="ktx">2m_A</span>):</p>
+<div class="fml ktxd">E_{kin}' = \tfrac12 (2m_A)\left(\tfrac{V_A}{2}\right)^2 = \tfrac14 m_A V_A^2 = \tfrac12\left(\tfrac12 m_A V_A^2\right)</div>
+<p>So exactly half the kinetic energy vanishes — converted to heat, sound and deformation in the coupling. Momentum,
+though, is perfectly conserved.</p>
+</div>
+</details>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="collisions">
+<h2><span class="nr">3</span> Elastic vs inelastic collisions</h2>
+<p>Total energy is <i>always</i> conserved if you count every form (including heat). But <b>kinetic</b> energy
+often isn't. This gives two categories:</p>
+<table class="data">
+<tr><th>Type</th><th>Momentum</th><th>Kinetic energy</th><th>Example</th></tr>
+<tr><td><b><span class="term">Elastic<span class="tip">A collision in which total kinetic energy is conserved.</span></span></b></td><td class="ok">Conserved</td><td class="ok">Conserved</td><td>Ideal billiard balls, gas molecules</td></tr>
+<tr><td><b><span class="term">Inelastic<span class="tip">A collision in which some kinetic energy is lost (to heat, sound, deformation). Momentum is still conserved.</span></span></b></td><td class="ok">Conserved</td><td class="no">Lost (heat, sound)</td><td>Cars crashing, coupling rail cars, clay</td></tr>
+</table>
+<div class="fbox">
+<div class="fml ktxd">\text{Elastic:}\quad \tfrac12 m_1 v_1^2 + \tfrac12 m_2 v_2^2 = \tfrac12 m_1 v_1'^2 + \tfrac12 m_2 v_2'^2</div>
+<ul class="vars"><li>The extra equation you get <i>only</i> for elastic collisions.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Intuition</b> "Perfectly inelastic" = the objects stick together (maximum
+kinetic energy lost). "Elastic" = they bounce off with no energy lost. Real collisions are usually somewhere in
+between.</div>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="billiard">
+<h2><span class="nr">4</span> Billiard balls: 1D and 2D</h2>
+<h3>One dimension, equal masses</h3>
+<p>Combine momentum conservation with the elastic energy equation for two equal-mass balls. The algebra gives a
+strikingly simple result: <b>the balls swap velocities</b>.</p>
+<div class="fbox">
+<div class="fml ktxd">v_1' = v_2, \qquad v_2' = v_1</div>
+<ul class="vars"><li>They exchange velocity (and momentum).</li><li>If ball 2 was at rest: ball 1 <b>stops</b>, ball 2 leaves with v₁.</li></ul>
+</div>
+<details class="deriv"><summary>Show the velocity-swap derivation</summary>
+<div class="body">
+<p>Momentum (÷m): <span class="ktx">v_1 + v_2 = v_1' + v_2'</span>. Energy (÷½m):
+<span class="ktx">v_1^2 + v_2^2 = v_1'^2 + v_2'^2</span>. Rearranging the energy equation and factoring:</p>
+<div class="fml ktxd">(v_1 - v_1')(v_1 + v_1') = (v_2' - v_2)(v_2' + v_2)</div>
+<p>Dividing by the momentum relation <span class="ktx">v_1 - v_1' = v_2' - v_2</span> leaves
+<span class="ktx">v_1 + v_1' = v_2' + v_2</span>. Solving the two simple equations together gives
+<span class="ktx">v_1' = v_2</span> and <span class="ktx">v_2' = v_1</span> — a clean exchange.</p>
+</div>
+</details>
+<p>This is exactly the "Newton's cradle" behaviour: a ball stops dead and passes all its motion to the next.</p>
+<h3>Two dimensions</h3>
+<p>In 2D, momentum is conserved <b>along each axis separately</b>. With ball B initially at rest and the balls
+flying off at angles <span class="ktx">\theta_A</span> and <span class="ktx">\theta_B</span>:</p>
+<div class="fbox">
+<div class="fml ktxd">\begin{aligned} x:\;& V_A = V_A'\cos\theta_A + V_B'\cos\theta_B \\ y:\;& 0 = -V_A'\sin\theta_A + V_B'\sin\theta_B \end{aligned}</div>
+<ul class="vars"><li>Two equations, found by splitting into components.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/billiard-2d.svg" alt="An incoming ball striking a stationary ball, the two scattering off at angles theta A and theta B">
+<figcaption><b>2D scattering.</b> The sideways (y) momenta must cancel; the forward (x) momenta must add up to the original. <span class="src-note">— from your notes, pp. 38–40</span></figcaption>
+</figure>
+<p>The y-equation immediately gives the speed ratio
+<span class="ktx">\dfrac{V_A'}{V_B'} = \dfrac{\sin\theta_B}{\sin\theta_A}</span>, which you feed into the x-equation to
+finish.</p>
+<div class="callout exam"><b class="tag">Exam focus</b> The two reflexes that solve almost any collision: (1)
+write momentum conservation per axis; (2) add the energy equation <i>only</i> if told it's elastic. For equal
+masses in 1D, remember they swap velocities.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Momentum (p⃗)</dt><dd>Mass × velocity. Total momentum is conserved when no external force acts.</dd>
+<dt>Conservation of momentum</dt><dd>Σp⃗ before = Σp⃗ after, for an isolated system.</dd>
+<dt>Elastic collision</dt><dd>Kinetic energy is conserved (as well as momentum).</dd>
+<dt>Inelastic collision</dt><dd>Some kinetic energy is lost; momentum still conserved.</dd>
+<dt>Perfectly inelastic</dt><dd>Objects stick together; maximum kinetic energy lost.</dd>
+<dt>Recoil</dt><dd>Backward motion that conserves zero total momentum (e.g. a fired rifle).</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="energy.html"><span class="sub">← Previous</span> 3 · Work &amp; Energy</a>
+  <a href="rotation.html"><span class="sub">Next →</span> 5 · Rotation</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Momentum &amp; Collisions · Built from your notes (pp. 32–40), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

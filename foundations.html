@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundations — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="foundations">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="methodology" title="Mark as studied" type="checkbox"/><a href="#methodology">1. What physics does</a></li>
+<li><input data-sec="displacement" title="Mark as studied" type="checkbox"/><a href="#displacement">2. Displacement &amp; distance</a></li>
+<li><input data-sec="velocity" title="Mark as studied" type="checkbox"/><a href="#velocity">3. Velocity &amp; speed</a></li>
+<li><input data-sec="acceleration" title="Mark as studied" type="checkbox"/><a href="#acceleration">4. Acceleration</a></li>
+<li><input data-sec="constant" title="Mark as studied" type="checkbox"/><a href="#constant">5. Constant v and a</a></li>
+<li><input data-sec="motion3d" title="Mark as studied" type="checkbox"/><a href="#motion3d">6. Motion in 3D</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 6</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 1 · Syllabus 1–2</span>
+<h1>Foundations <span class="lecture-tag">Methodology &amp; Kinematics</span></h1>
+<p class="lead">Before we can explain <i>why</i> things move, we need a precise language for <i>how</i> they move.
+This page covers what science is actually doing, the units we measure with, and the four words at the heart of
+all of mechanics: position, displacement, velocity and acceleration.</p>
+</div>
+
+<!-- ============ 1 ============ -->
+<section class="topic" id="methodology">
+<h2><span class="nr">1</span> What physics does (and how)</h2>
+<p>The goal of every science is to <b>identify and explain what we observe</b> in the world. But physics is set
+apart from art or literature by one specific habit: <span class="term">falsification<span class="tip">Testing a
+theory by trying to prove it <i>wrong</i>. A theory survives only as long as no experiment contradicts it.</span></span>.
+A theory is only "scientific" if it makes a prediction that an experiment could, in principle, prove wrong.</p>
+<figure class="fig">
+<img src="assets/diagrams/falsification.svg" alt="Flowchart: observation, hypothesis, prediction, experiment, falsified or supported">
+<figcaption><b>The scientific method.</b> A theory links causes to effects mathematically; we keep testing it, and progress comes from finding where it breaks. <span class="src-note">— from your notes, p.1</span></figcaption>
+</figure>
+<p>A <span class="term">theory<span class="tip">A mathematical (quantitative) description of a process that
+links potential causes to their effects.</span></span> is a quantitative description that connects causes to
+effects. "Quantitative" is the key word — physics measures.</p>
+
+<h3>Every measurement is a comparison</h3>
+<p>Measuring something means <b>comparing it to a reference scale</b>. Measuring a length in metres just means
+"how many times longer is this than the standard metre?" So every physical quantity has two parts: a
+<b>number (value)</b> and a <b>unit</b>.</p>
+<div class="fbox">
+<div class="fml ktxd">l = 5\,\text{m} \qquad t = 7\,\text{s} \qquad m = 1\,\text{kg} \qquad v = 52\,\tfrac{\text{km}}{\text{h}}</div>
+<ul class="vars">
+<li>A value without a unit is meaningless in physics.</li>
+<li>The unit tells you <i>what kind</i> of quantity it is.</li>
+</ul>
+</div>
+<p>Physics is the most fundamental science — chemistry, biology and engineering all rest on it. It splits into:</p>
+<ul>
+<li><b>Classical physics:</b> motion, fluids, heat, sound, light, electricity, magnetism.</li>
+<li><b>Modern physics:</b> relativity, atomic structure, quantum theory, condensed matter, nuclear and particle
+physics, cosmology, astrophysics.</li>
+</ul>
+<div class="callout exam"><b class="tag">Exam focus</b> Be ready to state, in one sentence, what makes
+physics a science (falsification / testability) and the difference between a <b>value</b> and a <b>unit</b>.
+These are classic opening questions.</div>
+<p class="ref">Your notes, pp. 1–2. Cross-checked with Halliday, Resnick &amp; Walker, <i>Fundamentals of Physics</i>, Ch. 1.</p>
+</section>
+
+<!-- ============ 2 ============ -->
+<section class="topic" id="displacement">
+<h2><span class="nr">2</span> Displacement &amp; distance</h2>
+<p>When something moves, its position changes over time. We write position as <span class="ktx">x = x(t)</span> —
+"x depends on t". Pick two moments, a start time <span class="ktx">t_i</span> and a finish time
+<span class="ktx">t_f</span>. The object goes from <span class="ktx">x_i = x(t_i)</span> to
+<span class="ktx">x_f = x(t_f)</span>.</p>
+<p>The <span class="term">displacement<span class="tip">Change in position, with direction. Positive = moved in
+the +x direction, negative = moved in −x.</span></span> is simply the change in position:</p>
+<div class="fbox">
+<div class="fml ktxd">\Delta x = x_f - x_i</div>
+<ul class="vars">
+<li><b>Δx &gt; 0</b> — moved in the + direction</li>
+<li><b>Δx &lt; 0</b> — moved in the − direction</li>
+<li>It carries a <b>sign</b> (a direction).</li>
+</ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/displacement.svg" alt="A position axis showing x_i, x_f and the displacement arrow between them">
+<figcaption><b>Displacement vs distance.</b> Displacement is the arrow from start to finish; distance is just its length. <span class="src-note">— from your notes, p.4</span></figcaption>
+</figure>
+<p>The <span class="term">distance<span class="tip">The length of the path travelled. Always ≥ 0, no
+direction.</span></span> is the length of that change, so it is never negative:</p>
+<div class="fbox">
+<div class="fml ktxd">d = |\Delta x| = |x_f - x_i|</div>
+<ul class="vars"><li><b>d</b> ≥ 0 always — a plain length (a scalar).</li></ul>
+</div>
+<div class="callout analogy"><b class="tag">Everyday analogy</b> Walk 3 steps right, then 3 steps left.
+Your <b>distance</b> travelled is 6 steps, but your <b>displacement</b> is zero — you ended where you started.</div>
+</section>
+
+<!-- ============ 3 ============ -->
+<section class="topic" id="velocity">
+<h2><span class="nr">3</span> Velocity &amp; speed</h2>
+<p>Displacement tells you <i>how far</i> and <i>which way</i>, but not <i>how fast</i>. To get speed we divide by
+the time taken. The <span class="term">average velocity<span class="tip">Displacement divided by the time it
+took: Δx/Δt. Has direction.</span></span> is:</p>
+<div class="fbox">
+<div class="fml ktxd">v_{\text{avg}} = \frac{\Delta x}{\Delta t} = \frac{x_f - x_i}{t_f - t_i}</div>
+<ul class="vars">
+<li><b>Δx</b> – displacement (m)</li>
+<li><b>Δt</b> – time taken (s)</li>
+<li>If Δx = 0 then v<sub>avg</sub> = 0.</li>
+</ul>
+</div>
+<p>On a graph of position against time, velocity is the <b>slope</b> of the line. To capture velocity at a single
+instant, we shrink the time interval down to nothing (<span class="ktx">\Delta t \to 0</span>). That limit is a
+<span class="term">derivative<span class="tip">The instantaneous rate of change — the slope of the tangent line
+to the curve at one point.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">v(t) = \lim_{\Delta t \to 0} \frac{\Delta x}{\Delta t} = \frac{dx}{dt}</div>
+<ul class="vars"><li><b>v(t)</b> – instantaneous velocity</li><li>= slope of the tangent to x(t)</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/velocity-slope.svg" alt="Position-time curve with a secant line (average velocity) and a tangent line (instantaneous velocity)">
+<figcaption><b>Velocity = slope.</b> The dashed line between two points gives the average velocity; squeeze the points together and it becomes the tangent — the instantaneous velocity. <span class="src-note">— from your notes, pp. 5–6</span></figcaption>
+</figure>
+<p><span class="term">Speed<span class="tip">The size of the velocity, ignoring direction: S = |v|. Never
+negative.</span></span> is just velocity with the direction thrown away:</p>
+<div class="fbox">
+<div class="fml ktxd">S(t) = |v(t)| \qquad\qquad S_{\text{avg}} = \frac{d}{\Delta t}</div>
+<ul class="vars"><li><b>S</b> – speed, a non-negative scalar</li><li><b>d</b> – distance travelled</li></ul>
+</div>
+<div class="callout tip"><b class="tag">Don't mix them up</b> Velocity has a direction (can be negative);
+speed cannot. A car's speedometer shows speed; its velocity also tells you which way it's heading.</div>
+</section>
+
+<!-- ============ 4 ============ -->
+<section class="topic" id="acceleration">
+<h2><span class="nr">4</span> Acceleration</h2>
+<p>Just as velocity is the rate of change of position, <span class="term">acceleration<span class="tip">The rate
+of change of velocity. Speeding up, slowing down, <i>or</i> turning all count.</span></span> is the rate of
+change of <i>velocity</i>:</p>
+<div class="fbox">
+<div class="fml ktxd">a(t) = \frac{dv}{dt} = \frac{d^2x}{dt^2}</div>
+<ul class="vars">
+<li><b>a &gt; 0</b> – velocity increasing</li>
+<li><b>a &lt; 0</b> – velocity decreasing</li>
+<li>It is the "rate of change of the rate of change" of position.</li>
+</ul>
+</div>
+<p>The average version is just the change in velocity over the time taken,
+<span class="ktx">a_{\text{avg}} = \tfrac{\Delta v}{\Delta t}</span>, and the instantaneous one is again the limit as
+<span class="ktx">\Delta t \to 0</span>.</p>
+<div class="callout idea"><b class="tag">Intuition</b> Acceleration is what you <i>feel</i>. Cruising at a
+steady 100 km/h on a straight road, you feel nothing (a = 0). It is the push back into your seat when you speed
+up, the lurch forward when you brake, and the lean in a turn — all accelerations.</div>
+</section>
+
+<!-- ============ 5 ============ -->
+<section class="topic" id="constant">
+<h2><span class="nr">5</span> Two key cases: constant v and constant a</h2>
+<p>Calculus connects position, velocity and acceleration: differentiate to go down the chain (x → v → a),
+integrate to go back up. Two cases come up constantly.</p>
+
+<h3>Case A — constant velocity</h3>
+<p>If velocity never changes (<span class="ktx">v = v_0</span>), then acceleration is zero and position grows in a
+straight line:</p>
+<div class="fbox">
+<div class="fml ktxd">x(t) = v_0\, t + x_0</div>
+<ul class="vars"><li><b>v₀</b> – the constant velocity</li><li><b>x₀</b> – starting position</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/vconst.svg" alt="Left: velocity constant. Right: position rising as a straight line.">
+<figcaption><b>Constant velocity.</b> Flat velocity graph → straight-line position graph whose slope is v₀. <span class="src-note">— from your notes, p.7</span></figcaption>
+</figure>
+
+<h3>Case B — constant acceleration</h3>
+<p>If acceleration is constant (<span class="ktx">a = a_0</span>) — like free fall — velocity rises linearly and
+position follows a parabola:</p>
+<div class="fbox">
+<div class="fml ktxd">v(t) = a_0\, t + v_0 \qquad x(t) = \tfrac{1}{2} a_0\, t^2 + v_0\, t + x_0</div>
+<ul class="vars"><li><b>a₀</b> – constant acceleration</li><li><b>v₀, x₀</b> – starting velocity &amp; position</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/aconst.svg" alt="Three graphs: constant acceleration, linear velocity, parabolic position">
+<figcaption><b>Constant acceleration.</b> Flat a → straight-line v → parabolic x. These three graphs are the signature of free fall and projectile motion. <span class="src-note">— from your notes, p.8</span></figcaption>
+</figure>
+<details class="deriv"><summary>Show the full derivation (how the formulas appear)</summary>
+<div class="body">
+<p>We want the position function whose derivative gives the velocity we expect. <b>Constant velocity:</b> we need
+<span class="ktx">\frac{dx}{dt} = v_0</span>. The function that does this is linear:</p>
+<div class="fml ktxd">\frac{d}{dt}(v_0 t + x_0) = v_0 \;\checkmark</div>
+<p><b>Constant acceleration:</b> we need <span class="ktx">\frac{dv}{dt} = a_0</span>, giving
+<span class="ktx">v(t) = a_0 t + v_0</span>. Then we need a position whose derivative is that velocity:</p>
+<div class="fml ktxd">\frac{d}{dt}\!\left(\tfrac{1}{2}a_0 t^2 + v_0 t + x_0\right) = a_0 t + v_0 = v(t) \;\checkmark</div>
+<p>So the <span class="ktx">\tfrac12 a_0 t^2</span> term is exactly what is needed for the derivative to produce
+the linear velocity. That is where the famous "half a t squared" comes from.</p>
+</div>
+</details>
+<div class="callout exam"><b class="tag">Exam focus</b> The constant-acceleration pair is the most-used result in
+all of mechanics. Memorise both, and know that one is the time-derivative of the other.</div>
+</section>
+
+<!-- ============ 6 ============ -->
+<section class="topic" id="motion3d">
+<h2><span class="nr">6</span> Motion in 3D — going vector</h2>
+<p>Real objects move in three dimensions, so position becomes a <span class="term">vector<span class="tip">A
+quantity with both size and direction, written as a stack of components (x, y, z).</span></span> — a stack of
+three numbers, one per axis:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec r(t) = \begin{pmatrix} x(t) \\ y(t) \\ z(t) \end{pmatrix} = x\,\vec e_x + y\,\vec e_y + z\,\vec e_z</div>
+<ul class="vars"><li><b>r⃗</b> – position vector</li><li><b>e⃗ₓ, e⃗_y, e⃗_z</b> – unit vectors along each axis</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/motion3d.svg" alt="3D axes with a position vector pointing to a point on a curved trajectory">
+<figcaption><b>Position in 3D.</b> The vector r⃗ points from the origin to the object; as time passes its tip traces out the trajectory. <span class="src-note">— from your notes, pp. 8–9</span></figcaption>
+</figure>
+<p>The good news: <b>nothing new has to be learned</b>. Velocity and acceleration are found exactly as in 1D, just
+applied to each component separately:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec v(t) = \frac{d\vec r}{dt} \qquad \vec a(t) = \frac{d\vec v}{dt} = \frac{d^2\vec r}{dt^2}</div>
+<ul class="vars"><li>Differentiate each of x, y, z on its own.</li></ul>
+</div>
+<div class="callout warn"><b class="tag">Watch out</b> In 3D, distance is <b>not</b> the size of the
+displacement (<span class="ktx">d \neq |\Delta\vec r|</span>) unless the motion is a straight line — the path can
+curve, making the distance travelled longer than the straight-line displacement.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Falsification</dt><dd>Testing a theory by trying to prove it wrong; the hallmark of science.</dd>
+<dt>Displacement (Δx)</dt><dd>Change in position, <i>with</i> direction (a sign or a vector).</dd>
+<dt>Distance (d)</dt><dd>Length of the path travelled; always ≥ 0.</dd>
+<dt>Velocity</dt><dd>Rate of change of position, dx/dt; the slope of the position–time graph.</dd>
+<dt>Speed</dt><dd>The size of the velocity, |v|; no direction.</dd>
+<dt>Acceleration</dt><dd>Rate of change of velocity, dv/dt = d²x/dt².</dd>
+<dt>Vector</dt><dd>A quantity with size and direction, written by components (x, y, z).</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="index.html"><span class="sub">↩ Home</span> Overview &amp; concept map</a>
+  <a href="dynamics.html"><span class="sub">Next →</span> 2 · Dynamics (Newton's laws)</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Foundations · Built from your notes (pp. 1–9), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

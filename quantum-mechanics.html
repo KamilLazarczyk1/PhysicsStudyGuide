@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Mechanics — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="qm">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="wavefunction" title="Mark as studied" type="checkbox"/><a href="#wavefunction">1. The wave function</a></li>
+<li><input data-sec="operators" title="Mark as studied" type="checkbox"/><a href="#operators">2. Operators</a></li>
+<li><input data-sec="expectation" title="Mark as studied" type="checkbox"/><a href="#expectation">3. Expectation values</a></li>
+<li><input data-sec="commutators" title="Mark as studied" type="checkbox"/><a href="#commutators">4. Commutators &amp; uncertainty</a></li>
+<li><input data-sec="pending" title="Mark as studied" type="checkbox"/><a href="#pending">5. Coming next</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 5</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 9 · Syllabus 11</span>
+<h1>Quantum Mechanics <span class="lecture-tag">The mathematical foundation</span></h1>
+<p class="lead">The last page showed <i>that</i> the quantum world is strange; this one shows the machinery that
+describes it. Everything about a quantum object is packed into one object — the wave function — and physical
+quantities become operators acting on it. This is where the uncertainty principle finally gets explained.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="wavefunction">
+<h2><span class="nr">1</span> The wave function &amp; probability</h2>
+<p>Postulate one: every quantum object is <b>completely described</b> by a
+<span class="term">wave function<span class="tip">Ψ — a complex-valued function that contains everything knowable
+about a quantum system.</span></span> <span class="ktx">\Psi</span>. For one particle in 1D it's
+<span class="ktx">\Psi(x,t)</span>; in 3D, <span class="ktx">\Psi(\vec r, t)</span>.</p>
+<p>On the <a href="waves.html">Waves</a> page, a wave's energy went as amplitude². Here the same idea sets
+probability: the squared magnitude of Ψ is the
+<span class="term">probability density<span class="tip">ρ = |Ψ|² — the probability per unit length (or volume) of
+finding the particle at a given place.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">\rho = |\Psi|^2</div>
+<ul class="vars"><li>The chance per unit length of finding the particle there.</li></ul>
+</div>
+<p>So the probability of finding the particle between <span class="ktx">a</span> and
+<span class="ktx">b</span> is the area under the <span class="ktx">|\Psi|^2</span> curve:</p>
+<div class="fbox">
+<div class="fml ktxd">P_{ab} = \int_a^b |\Psi(x,t)|^2\,dx</div>
+<ul class="vars"><li>Area under |Ψ|² between a and b.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/wavefunction.svg" alt="A bell-shaped probability-density curve with the area between a and b shaded">
+<figcaption><b>Probability as area.</b> |Ψ|² is the probability density; the shaded area gives the chance of finding the particle between a and b. <span class="src-note">— from your notes, p.79</span></figcaption>
+</figure>
+<p>Since the particle must be <i>somewhere</i>, the total area is exactly 1 — the
+<span class="term">normalization<span class="tip">The requirement that the total probability over all space is 1,
+since the particle must be found somewhere.</span></span> condition:</p>
+<div class="fbox">
+<div class="fml ktxd">\int_{-\infty}^{+\infty} |\Psi|^2\,dx = 1</div>
+<ul class="vars"><li>Total probability = 1, at all times.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">The big shift</b> Classical physics predicts <i>where</i> a particle is.
+Quantum physics predicts only the <i>probability</i> of finding it somewhere — and that probability behaves like a
+wave. That's the whole revolution in one sentence.</div>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="operators">
+<h2><span class="nr">2</span> Operators</h2>
+<p>Postulate two: every measurable quantity (position, momentum, energy…) is represented by an
+<span class="term">operator<span class="tip">A mathematical action performed on the wave function, e.g. "take the
+derivative" or "multiply by x".</span></span> — an instruction that acts on Ψ. The two basic ones are:</p>
+<div class="fbox">
+<div class="fml ktxd">\hat p_x = -i\hbar\frac{\partial}{\partial x}, \qquad \hat x = x</div>
+<ul class="vars"><li><b>Momentum</b> = "differentiate, times −iℏ".</li><li><b>Position</b> = "multiply by x".</li></ul>
+</div>
+<p>Valid quantum operators must have two properties.
+<span class="term">Linearity<span class="tip">Â(aΨ + bφ) = a·ÂΨ + b·Âφ — the operator distributes over sums and
+scalars, so superposition is preserved.</span></span> means they respect superposition:</p>
+<div class="fbox">
+<div class="fml ktxd">\hat A(a\Psi + b\phi) = a\,\hat A\Psi + b\,\hat A\phi</div>
+<ul class="vars"><li>Both <span class="ktx">\hat p_x</span> and <span class="ktx">\hat x</span> pass this test.</li></ul>
+</div>
+<p><span class="term">Hermiticity<span class="tip">A property (Â† = Â) guaranteeing the operator's measurable values
+are real numbers — essential since measurements give real results.</span></span> guarantees that measured values
+come out <b>real</b> — essential, since no instrument reads "3 + 2i metres". For matrices it means
+<span class="ktx">A^\dagger = A</span> ("equal to its own conjugate transpose").</p>
+<details class="deriv"><summary>Show that the momentum operator is Hermitian</summary>
+<div class="body">
+<p>Hermiticity for operators means
+<span class="ktx">\int \phi^*(\hat A\Psi)\,dx = \int (\hat A\phi)^*\Psi\,dx</span>. For
+<span class="ktx">\hat p_x = -i\hbar\,\partial_x</span>, integrate by parts:</p>
+<div class="fml ktxd">\int_{-\infty}^{+\infty}\phi^*(-i\hbar\,\partial_x\Psi)\,dx = -i\hbar\Big[\underbrace{\phi^*\Psi\big|_{-\infty}^{+\infty}}_{=\,0} - \int (\partial_x\phi^*)\Psi\,dx\Big]</div>
+<p>The boundary term vanishes (Ψ → 0 far away). What's left rearranges to
+<span class="ktx">\int(-i\hbar\,\partial_x\phi)^*\Psi\,dx = \int(\hat p_x\phi)^*\Psi\,dx</span>, which is exactly the
+Hermiticity condition. So <span class="ktx">\hat p_x</span> is Hermitian, and its measured values are real.</p>
+</div>
+</details>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="expectation">
+<h2><span class="nr">3</span> Expectation values</h2>
+<p>You can't measure an operator or a wave function directly. What theory predicts is the
+<span class="term">expectation value<span class="tip">The average result you'd get from measuring a quantity many
+times on identically prepared systems.</span></span> — the average outcome over many measurements of identically
+prepared systems:</p>
+<div class="fbox">
+<div class="fml ktxd">\langle \hat A\rangle = \int_{-\infty}^{+\infty}\Psi^*\,\hat A\,\Psi\,dx</div>
+<ul class="vars"><li>Sandwich the operator between Ψ* and Ψ, integrate.</li><li>Always comes out <b>real</b> (because  is Hermitian).</li></ul>
+</div>
+<p>For example, <span class="ktx">\langle\hat x\rangle = \int \Psi^* x\,\Psi\,dx</span> gives the average position —
+the "centre of mass" of the probability cloud. Because position is Hermitian, this average is guaranteed to be a
+real number, as any measurable must be.</p>
+<div class="callout analogy"><b class="tag">Everyday analogy</b> Roll a die many times and the average is 3.5 — a
+number you never actually roll. The expectation value is that kind of average: the long-run mean of the
+measurements, not necessarily any single result.</div>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="commutators">
+<h2><span class="nr">4</span> Commutators &amp; where uncertainty comes from</h2>
+<p>For ordinary numbers, order doesn't matter: <span class="ktx">ab = ba</span>. For operators it often
+<b>does</b> — applying them in a different order gives a different result. The
+<span class="term">commutator<span class="tip">[Â,B̂] = ÂB̂ − B̂Â. Measures how much the order of two operators
+matters; zero means they're compatible.</span></span> measures the difference:</p>
+<div class="fbox">
+<div class="fml ktxd">[\hat A, \hat B] = \hat A\hat B - \hat B\hat A</div>
+<ul class="vars"><li>If <span class="ktx">[\hat A,\hat B]=0</span>: order doesn't matter (compatible).</li><li>If not: they can't both be known exactly.</li></ul>
+</div>
+<p>The most famous commutator in physics is position with momentum — and it is <b>not</b> zero:</p>
+<div class="fbox">
+<div class="fml ktxd">[\hat x, \hat p_x] = i\hbar</div>
+<ul class="vars"><li>Non-zero ⇒ x and p are <b>incompatible</b>.</li></ul>
+</div>
+<p>A general theorem says any two quantities obey
+<span class="ktx">\Delta A\,\Delta B \geq \tfrac12|\langle[\hat A,\hat B]\rangle|</span>. Plug in
+<span class="ktx">[\hat x,\hat p_x] = i\hbar</span> and the uncertainty principle pops right out — no longer a
+mystery, but a direct consequence of operators that don't commute:</p>
+<div class="fbox">
+<div class="fml ktxd">\Delta x\,\Delta p_x \geq \tfrac{1}{2}\big|\langle i\hbar\rangle\big| = \frac{\hbar}{2}</div>
+<ul class="vars"><li>This is <i>why</i> Δx·Δp ≥ ℏ/2 from the last page.</li></ul>
+</div>
+<div class="callout exam"><b class="tag">Exam focus</b> The logic chain is the prize here:
+<b>non-zero commutator <span class="ktx">[\hat x,\hat p]=i\hbar</span> ⇒ uncertainty principle</b>. If you can state
+that, you understand where Heisenberg's limit truly comes from.</div>
+</section>
+
+<!-- 5 PENDING -->
+<section class="topic is-pending" id="pending">
+<h2><span class="nr">5</span> Coming next (notes pending)</h2>
+<p>Your transcribed notes currently run to here (the foundations of quantum mechanics). The remaining syllabus
+topics aren't in the notes yet, so rather than invent them, this guide reserves clearly-marked placeholders.
+As soon as you add those pages, the content drops straight in.</p>
+
+<div class="pending">
+<span class="pbadge">Notes pending · Syllabus 11</span>
+<h3>Schrödinger equation &amp; quantum entanglement</h3>
+<p>The equation that governs how Ψ evolves in time, and the phenomenon of entanglement, are listed under syllabus
+topic 11 but aren't in your notes yet.</p>
+<p class="syl">Syllabus 11: "…Schrödinger equation; measurement in quantum mechanics; … quantum entanglement."</p>
+</div>
+
+<div class="pending">
+<span class="pbadge">Notes pending · Syllabus 12–13</span>
+<h3>Model quantum systems &amp; the laser</h3>
+<p>The 1D potential well, how its discrete levels connect to real atoms and molecules, ground vs excited states,
+and how the laser works.</p>
+<p class="syl">Syllabus 12–13: "1D potential well; well systems; ground and excited states; laser."</p>
+</div>
+
+<div class="pending">
+<span class="pbadge">Notes pending · Syllabus 14–15</span>
+<h3>Solids, semiconductors &amp; devices</h3>
+<p>Electronic band structure of metals and dielectrics, semiconductor basics, the p–n junction, and devices —
+diode, transistor, LED, semiconductor laser and radiation detectors. (This connects directly to your Electronics
+course.)</p>
+<p class="syl">Syllabus 14–15: "Band structure; semiconductors; p–n junction; diode, transistor, LED, semiconductor laser, detector."</p>
+</div>
+
+<div class="callout idea"><b class="tag">When you get the notes</b> Send them over and these placeholders become
+full pages — same plain-language style, diagrams, derivations and quiz questions as the rest of the guide.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Wave function (Ψ)</dt><dd>The complete description of a quantum system.</dd>
+<dt>Probability density</dt><dd>|Ψ|²; probability per unit length/volume.</dd>
+<dt>Normalization</dt><dd>∫|Ψ|²dx = 1 — the particle is somewhere.</dd>
+<dt>Operator</dt><dd>An action on Ψ; e.g. p̂ = −iℏ∂/∂x, x̂ = x.</dd>
+<dt>Hermitian</dt><dd>Â† = Â; guarantees real measured values.</dd>
+<dt>Expectation value</dt><dd>⟨Â⟩ = ∫Ψ*ÂΨ dx — the average of many measurements.</dd>
+<dt>Commutator</dt><dd>[Â,B̂] = ÂB̂ − B̂Â; non-zero means incompatible quantities.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="quantum-light.html"><span class="sub">← Previous</span> 8 · Light &amp; Atoms</a>
+  <a href="formulas.html"><span class="sub">Next →</span> Formula Cheat Sheet</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Quantum Mechanics · Built from your notes (pp. 77–85), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

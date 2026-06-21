@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work &amp; Energy — Physics Study Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<meta name="theme-color" content="#3730a3">
+<script>(function(){try{var t=localStorage.getItem("pguide-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}})();</script>
+</head>
+<body data-page="energy">
+
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="bolt">⚛</span> Physics Study Guide</a>
+  <div class="navlinks" id="navlinks">
+<a class="navlink" data-nav="home" href="index.html">Home</a>
+<a class="navlink" data-nav="foundations" href="foundations.html">Foundations</a>
+<a class="navlink" data-nav="dynamics" href="dynamics.html">Dynamics</a>
+<a class="navlink" data-nav="energy" href="energy.html">Energy</a>
+<a class="navlink" data-nav="momentum" href="momentum.html">Momentum</a>
+<a class="navlink" data-nav="rotation" href="rotation.html">Rotation</a>
+<a class="navlink" data-nav="oscillations" href="oscillations.html">Oscillations</a>
+<a class="navlink" data-nav="waves" href="waves.html">Waves</a>
+<a class="navlink" data-nav="qlight" href="quantum-light.html">Light &amp; Atoms</a>
+<a class="navlink" data-nav="qm" href="quantum-mechanics.html">Quantum</a>
+<a class="navlink" data-nav="formulas" href="formulas.html">Formulas</a>
+<a class="navlink" data-nav="quiz" href="quiz.html">Quiz</a>
+<a class="navlink" data-nav="videos" href="videos.html">Videos</a>
+</div>
+  <button class="themetoggle" id="themetoggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <button class="navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul class="toc">
+<li><input data-sec="work" title="Mark as studied" type="checkbox"/><a href="#work">1. What work is</a></li>
+<li><input data-sec="potential" title="Mark as studied" type="checkbox"/><a href="#potential">2. Potential energy</a></li>
+<li><input data-sec="conservative" title="Mark as studied" type="checkbox"/><a href="#conservative">3. Conservative forces</a></li>
+<li><input data-sec="kinetic" title="Mark as studied" type="checkbox"/><a href="#kinetic">4. Kinetic energy</a></li>
+<li><input data-sec="conservation" title="Mark as studied" type="checkbox"/><a href="#conservation">5. Conservation of energy</a></li>
+</ul>
+<div class="progress-wrap">
+<div class="progress-label">Studied: <b>0 / 5</b></div>
+<div class="pbar"><span></span></div>
+</div>
+</aside>
+
+<main>
+<div class="page-head">
+<span class="crumb">Part 3 · Syllabus 4</span>
+<h1>Work &amp; Energy <span class="lecture-tag">Energy conservation</span></h1>
+<p class="lead">Energy is one of the most powerful ideas in physics: a single number that is shuffled between forms
+but never created or destroyed. We start from <b>work</b> (energy being moved around), build up potential and
+kinetic energy, and arrive at the conservation law that solves problems Newton's laws would make painful.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic" id="work">
+<h2><span class="nr">1</span> What "work" really means</h2>
+<p>In physics, <span class="term">energy<span class="tip">The capacity to do work; stored work.</span></span> is
+stored work, and <span class="term">work<span class="tip">Force acting through a distance: the transfer of energy.
+Only the force component along the motion counts.</span></span> is force acting <i>through a distance</i>. The
+formal definition adds up the force along the whole path:</p>
+<div class="fbox">
+<div class="fml ktxd">W = \int_S \vec F\cdot d\vec s</div>
+<ul class="vars">
+<li><b>∫<sub>S</sub></b> – sum along the path S</li>
+<li><b>F⃗·ds⃗</b> – dot product (picks out the aligned part)</li>
+</ul>
+</div>
+<p>The dot product is the crucial bit: <b>only the part of the force pointing along the motion does work</b>.
+A force at right angles to the motion does <i>zero</i> work.</p>
+<figure class="fig">
+<img src="assets/diagrams/work-path.svg" alt="A curved path with a force vector and a small displacement vector along it">
+<figcaption><b>Work along a path.</b> At each step the force is dotted with the tiny displacement ds⃗; sideways forces contribute nothing. <span class="src-note">— from your notes, p.20</span></figcaption>
+</figure>
+<p>For a constant force pulling at an angle <span class="ktx">\theta</span> to a straight-line motion of length
+<span class="ktx">d</span>, the integral collapses to:</p>
+<div class="fbox">
+<div class="fml ktxd">W = |\vec F|\cos\theta \cdot d</div>
+<ul class="vars"><li><b>θ = 0</b> (force along motion): W = F·d (maximum)</li><li><b>θ = 90°</b>: W = 0</li><li><b>[W]</b> = N·m = J (joule)</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/work-angle.svg" alt="A block pulled by a rope at an angle, with the horizontal component F cos theta shown">
+<figcaption><b>Pulling at an angle.</b> Only the horizontal component F cosθ moves the block along the floor, so only it does work. <span class="src-note">— from your notes, p.21</span></figcaption>
+</figure>
+<div class="callout warn"><b class="tag">Common mistake</b> Holding a heavy bag still does no physical work
+(no distance), and carrying it horizontally at steady height does no work against gravity (force ⊥ motion) — even
+though you certainly get tired. Tiredness ≠ physics work.</div>
+</section>
+
+<!-- 2 -->
+<section class="topic" id="potential">
+<h2><span class="nr">2</span> Potential energy</h2>
+<p><span class="term">Potential energy<span class="tip">Stored energy due to position in a force field, e.g. height
+in gravity. Its change is minus the work done by the field.</span></span> is the "cost" of placing an object at a
+position in a force field — like lifting it up against gravity. Its change is defined as <b>minus</b> the work done
+by the field:</p>
+<div class="fbox">
+<div class="fml ktxd">\Delta E_{pot} = -W</div>
+<ul class="vars"><li>Lift up (work against gravity) ⇒ store energy.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/gravity-field.svg" alt="Uniform downward field arrows near the ground, and radial field arrows around a planet">
+<figcaption><b>Gravitational field.</b> Near the ground it's uniform (parallel arrows); on a planetary scale it points radially inward. <span class="src-note">— from your notes, p.22</span></figcaption>
+</figure>
+<p>Working it out for a vertical lift through height <span class="ktx">\Delta h</span> gives the formula you
+already know:</p>
+<div class="fbox">
+<div class="fml ktxd">\Delta E_{pot} = mg\,\Delta h \qquad\Rightarrow\qquad E_{pot} = mgh</div>
+<ul class="vars"><li><b>m</b> – mass, <b>g</b> – 9.81 m/s², <b>h</b> – height</li><li>Up (Δh &gt; 0): energy stored. Down: released.</li></ul>
+</div>
+<p>A stretched spring stores potential energy too, growing as the <i>square</i> of the stretch:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{pot,\,spring} = \tfrac{1}{2}k(\Delta x)^2</div>
+<ul class="vars"><li><b>k</b> – spring constant</li><li><b>Δx</b> – stretch/compression from rest</li></ul>
+</div>
+<p class="muted">Move <b>horizontally</b> in gravity and no work is done (force ⊥ motion), so
+<span class="ktx">\Delta E_{pot} = 0</span> — height is all that matters.</p>
+</section>
+
+<!-- 3 -->
+<section class="topic" id="conservative">
+<h2><span class="nr">3</span> Conservative forces</h2>
+<p>Some forces have a beautiful property: the work they do around <b>any closed loop is exactly zero</b>. Go out
+and come back, and the field gives back precisely what you spent.</p>
+<div class="fbox">
+<div class="fml ktxd">\oint_S \vec F\cdot d\vec s = 0</div>
+<ul class="vars"><li>Round-trip work = 0.</li><li>Work depends only on start &amp; end, not the path.</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/closed-path.svg" alt="A closed rectangular loop with arrows, labelled net work zero">
+<figcaption><b>Conservative force.</b> The work over a closed path cancels out; only the start and end points matter, never the route taken. <span class="src-note">— from your notes, pp. 24–25</span></figcaption>
+</figure>
+<p>This is what makes the potential-energy idea work in the first place — if the route mattered, "the energy at a
+point" wouldn't be well defined. <span class="term">Conservative forces<span class="tip">Forces whose work
+around any closed path is zero, so work depends only on the endpoints. They store energy as potential
+energy.</span></span> include:</p>
+<ul>
+<li><b>Gravity</b></li>
+<li><b>The electric (electrostatic) force</b></li>
+<li><b>The spring force</b>, <span class="ktx">F = -k\,\Delta x</span></li>
+</ul>
+<div class="callout warn"><b class="tag">Not conservative</b> Friction and drag are <i>not</i> conservative — drag
+a box in a circle and you definitely spend energy (lost as heat). That's why energy "disappears" into heat in
+collisions, even though total energy is still conserved.</div>
+</section>
+
+<!-- 4 -->
+<section class="topic" id="kinetic">
+<h2><span class="nr">4</span> Kinetic energy</h2>
+<p><span class="term">Kinetic energy<span class="tip">Energy of motion, ½mv². The work needed to bring a mass from
+rest up to speed v.</span></span> is the energy of motion. If you do work W on a resting object, all of it becomes
+kinetic energy:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{kin} = \tfrac{1}{2}m v^2 = \frac{p^2}{2m}</div>
+<ul class="vars"><li><b>v</b> – speed, <b>p</b> – momentum</li><li>Grows with the <i>square</i> of speed.</li></ul>
+</div>
+<p>More generally, the work done equals the <b>change</b> in kinetic energy — the
+<span class="term">work–energy theorem<span class="tip">The net work done on an object equals its change in
+kinetic energy: W = ΔE_kin.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">W = E_{kin}(t) - E_{kin}(t_0) = \Delta E_{kin}</div>
+<ul class="vars"><li>Positive work speeds things up; negative work slows them.</li></ul>
+</div>
+<details class="deriv"><summary>Show the derivation (work → ½mv²)</summary>
+<div class="body">
+<p>Write the small displacement as <span class="ktx">d\vec s = \vec v\,dt</span> and use
+<span class="ktx">\vec F = m\,d\vec v/dt</span>:</p>
+<div class="fml ktxd">W = \int \vec F\cdot d\vec s = m\int_{t_0}^{t}\frac{d\vec v}{dt}\cdot\vec v\,dt</div>
+<p>The trick is that <span class="ktx">\frac{d\vec v}{dt}\cdot\vec v = \tfrac{1}{2}\frac{d}{dt}(\vec v\cdot\vec v)</span>
+(the derivative of a square). So the integral just undoes the derivative:</p>
+<div class="fml ktxd">W = \tfrac{1}{2}m\,\vec v^{\,2}\Big|_{t_0}^{t} = \tfrac{1}{2}m v^2(t) - \tfrac{1}{2}m v^2(t_0)</div>
+<p>Starting from rest, <span class="ktx">W = \tfrac12 m v^2 = E_{kin}</span>.</p>
+</div>
+</details>
+<div class="callout exam"><b class="tag">Exam focus</b> Because E<sub>kin</sub> ∝ v², doubling the speed
+<i>quadruples</i> the energy (and roughly the braking distance). A favourite conceptual question.</div>
+</section>
+
+<!-- 5 -->
+<section class="topic" id="conservation">
+<h2><span class="nr">5</span> Conservation of energy</h2>
+<p>Here is the payoff. In mechanics the <span class="term">total mechanical energy<span class="tip">The sum of
+potential and kinetic energy. Constant whenever only conservative forces act.</span></span> is the sum of
+potential and kinetic energy, and (with only conservative forces) it <b>never changes</b>:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{tot} = E_{pot} + E_{kin}, \qquad \Delta E_{tot} = 0</div>
+<ul class="vars"><li>Energy just converts between forms.</li></ul>
+</div>
+<p>The reason is the work–energy link: gravity doing work <i>removes</i> potential energy
+(<span class="ktx">\Delta E_{pot} = -W</span>) and at the same time <i>adds</i> kinetic energy
+(<span class="ktx">\Delta E_{kin} = +W</span>), so the two changes cancel:
+<span class="ktx">\Delta E_{tot} = -W + W = 0</span>.</p>
+<figure class="fig">
+<img src="assets/diagrams/energy-hill.svg" alt="A ball at the top of a hill with potential energy converting to kinetic energy at the bottom">
+<figcaption><b>Energy conversion.</b> At the top it's all potential (mgh); at the bottom it's all kinetic (½mv²). Setting them equal gives the speed instantly. <span class="src-note">— from your notes, pp. 27–29</span></figcaption>
+</figure>
+<details class="example"><summary>Worked example — ball rolling down a hill (from your notes)</summary>
+<div class="body">
+<p>A ball starts at rest at height <span class="ktx">h</span>. How fast is it going at the bottom?</p>
+<p>At the top: all potential, <span class="ktx">E_{tot} = mgh</span>. At the bottom: all kinetic,
+<span class="ktx">E_{tot} = \tfrac12 m v^2</span>. Energy is conserved, so set them equal — the mass cancels:</p>
+<div class="fml ktxd">mgh = \tfrac{1}{2}m v^2 \;\Rightarrow\; v = \sqrt{2gh}</div>
+<p>For <span class="ktx">h = 100\,\text{m}</span>: <span class="ktx">v = \sqrt{2\cdot 9.81\cdot 100} \approx 44.3\,\tfrac{\text{m}}{\text{s}}</span>.
+Notice we never needed the shape of the hill — only the height.</p>
+</div>
+</details>
+<details class="example"><summary>Worked example — the firefighter and the safety net (from your notes)</summary>
+<div class="body">
+<p>A person jumps from a window <span class="ktx">h = 19\,\text{m}</span> up into a net
+<span class="ktx">h_{sv} = 1\,\text{m}</span> above the ground. Speed at the net?</p>
+<div class="fml ktxd">\tfrac{1}{2}mv^2 = mg(h - h_{sv}) \;\Rightarrow\; v = \sqrt{2g(h-h_{sv})} = \sqrt{2\cdot 9.81\cdot 18} \approx 18.8\,\tfrac{\text{m}}{\text{s}}</div>
+<p>The net then does work over 1 m to stop them. Equating that work to the kinetic energy gives an average
+deceleration of about <span class="ktx">18g</span> — which is why nets (and airbags) need a long stopping
+distance to keep the force survivable.</p>
+</div>
+</details>
+<h3>Energy of the oscillator</h3>
+<p>For the spring oscillator, kinetic and potential energy slosh back and forth, but their sum is a constant set by
+the starting conditions:</p>
+<div class="fbox">
+<div class="fml ktxd">E_{tot} = \tfrac{1}{2}m v_0^2 + \tfrac{1}{2}k z_0^2</div>
+<ul class="vars"><li>Energy trades between spring (E<sub>pot</sub>) and motion (E<sub>kin</sub>).</li></ul>
+</div>
+<div class="callout idea"><b class="tag">Why this is so useful</b> Conservation of energy skips the entire
+force-and-time calculation. If you only need a <i>speed</i> or a <i>height</i> (not the timing), comparing energy
+at two moments is almost always the fastest route.</div>
+</section>
+
+<section class="topic">
+<h2><span class="nr">★</span> Key terms on this page</h2>
+<dl class="glossary">
+<dt>Work (W)</dt><dd>Force acting through a distance: ∫F·ds. Units: joules (J).</dd>
+<dt>Energy</dt><dd>Stored work; the capacity to do work.</dd>
+<dt>Potential energy</dt><dd>Stored energy of position in a field; ΔE_pot = −W.</dd>
+<dt>Kinetic energy</dt><dd>Energy of motion, ½mv² = p²/2m.</dd>
+<dt>Conservative force</dt><dd>Work around any closed loop is zero; gravity, electric force, springs.</dd>
+<dt>Work–energy theorem</dt><dd>Net work = change in kinetic energy.</dd>
+<dt>Conservation of energy</dt><dd>Total mechanical energy stays constant when only conservative forces act.</dd>
+</dl>
+</section>
+
+<div class="next-prev">
+  <a href="dynamics.html"><span class="sub">← Previous</span> 2 · Dynamics</a>
+  <a href="momentum.html"><span class="sub">Next →</span> 4 · Momentum &amp; Collisions</a>
+</div>
+
+</main>
+</div>
+
+<footer class="site">
+  Physics Exam Study Guide · Work &amp; Energy · Built from your notes (pp. 19–32), cross-checked with the course textbooks.
+</footer>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
