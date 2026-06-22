@@ -550,6 +550,54 @@ html[data-theme="dark"] .term .tip::after { border-top-color: #000; }
 html[data-theme="dark"] .pending { background: repeating-linear-gradient(45deg, transparent, transparent 12px, rgba(124,58,237,.06) 12px, rgba(124,58,237,.06) 24px); }
 html[data-theme="dark"] .pending .pbadge { background: #322508; color: #fbd380; }
 
+/* ---------- quiz source badges (Past exam / Professor's style) ---------- */
+.qbadges { display: flex; align-items: center; gap: 6px; flex: none; }
+.qsrc { font-size: .66rem; font-weight: 800; text-transform: uppercase; letter-spacing: .5px; border-radius: 99px; padding: 2px 9px; white-space: nowrap; flex: none; }
+.qsrc.exam { background: #efe7fd; color: #6d28d9; border: 1px solid #ddd6fe; }
+.qsrc.style { background: var(--teal-soft); color: #0f766e; border: 1px solid #99f6e4; }
+.qc-src-chip.on { background: var(--violet); border-color: var(--violet); color: #fff; }
+.exam-note { background: #f5ecff; border: 1px solid #e2c9ff; border-left: 5px solid var(--violet); border-radius: 10px; padding: 14px 18px; margin-bottom: 18px; }
+.exam-note b.tag { display: block; font-size: .76rem; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 4px; color: var(--violet); }
+.exam-note p { margin: 6px 0; font-size: .92rem; }
+html[data-theme="dark"] .qsrc.exam { background: #2a1e4d; color: #c4b5fd; border-color: #4c3a86; }
+html[data-theme="dark"] .qsrc.style { background: #0c2f2c; color: #5eead4; border-color: #155e57; }
+html[data-theme="dark"] .qc-src-chip.on { background: #7c3aed; border-color: #7c3aed; }
+html[data-theme="dark"] .exam-note { background: #1f1235; border-color: #4c1d95; }
+
+/* ---------- "Check your understanding" checkpoints ---------- */
+.checkpoint {
+  background: linear-gradient(135deg, var(--teal-soft), transparent 75%);
+  border: 1px solid var(--teal); border-left: 5px solid var(--teal);
+  border-radius: 10px; padding: 14px 18px 16px; margin: 20px 0;
+}
+.checkpoint .cp-head {
+  display: flex; align-items: center; gap: 8px; font-weight: 800; color: var(--teal);
+  font-size: .76rem; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 8px;
+}
+.checkpoint .cp-task { margin: 2px 0 12px; }
+.checkpoint .cp-task .fml, .checkpoint .cp-sol .fml { margin: 8px 0; }
+.checkpoint details { border: none; background: transparent; margin: 0; }
+.checkpoint details > summary {
+  display: inline-flex; align-items: center; gap: 7px; cursor: pointer; list-style: none;
+  background: var(--teal); color: #fff; font-weight: 700; font-size: .85rem;
+  padding: 7px 15px; border-radius: 8px; width: max-content;
+}
+.checkpoint details > summary::-webkit-details-marker { display: none; }
+.checkpoint details > summary::before { content: "\25B8"; transition: transform .15s; }
+.checkpoint details[open] > summary::before { transform: rotate(90deg); }
+.checkpoint details[open] > summary { border-radius: 8px 8px 0 0; }
+.checkpoint .cp-sol {
+  border: 1px solid var(--teal); border-top: none; border-radius: 0 8px 8px 8px;
+  padding: 10px 16px 12px; background: var(--card); font-size: .94rem;
+}
+.checkpoint .cp-sol p { margin: 7px 0; }
+.checkpoint .cp-sol p:first-child { margin-top: 2px; }
+.checkpoint .cp-ans { font-weight: 700; color: var(--green); }
+html[data-theme="dark"] .checkpoint { background: linear-gradient(135deg, #0c2f2c, transparent 75%); }
+html[data-theme="dark"] .checkpoint details > summary { background: #0f766e; }
+html[data-theme="dark"] .checkpoint .cp-sol { background: #10102a; }
+html[data-theme="dark"] .checkpoint .cp-ans { color: #34d399; }
+
 /* ---------- print (cheat sheet) ---------- */
 @media print {
   .topnav, .toolbar, footer.site, .next-prev, .sidebar, .backtotop, .themetoggle, .navtoggle { display: none !important; }

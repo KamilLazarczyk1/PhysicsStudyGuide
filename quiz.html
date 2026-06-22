@@ -37,15 +37,24 @@
   <div class="page-head">
     <span class="crumb">Check yourself</span>
     <h1>Self-Test Quiz</h1>
-    <p class="lead">A bank of <b id="bankcount">100+</b> exam-style questions across all nine topics — conceptual
-    and numerical. Pick a topic and set size, then click an answer to check it instantly; every question has an
-    explanation. Options are shuffled and written so the answer is <i>not</i> guessable by length — no "pick the
-    longest" shortcut here.</p>
+    <p class="lead">A bank of <b id="bankcount">200+</b> questions — including <b id="examcount">12</b> taken straight from a
+    past paper by your professor (★ Past exam) and <b id="stylecount">47</b> written in the same style (Prof's style). Pick a
+    topic or source, choose a set size, then click an answer to check it instantly. Every question has one best answer and an explanation.</p>
+  </div>
+
+  <div class="exam-note">
+    <b class="tag">What your exam looks like</b>
+    <p>Based on a past paper by the same professor (a different major): it's <b>multiple choice with one best answer</b>, organised
+    into topic sections worth points, and the questions are mostly <b>short "complete-the-sentence" concepts with just 2–3 options</b>
+    — not long calculations. The wording is deliberately tricky, so read every option. Calculations <i>can</i> appear, so the
+    numerical questions here are still worth practising; filter to <b>★ Past exam</b> and <b>Prof's style</b> to drill the most exam-like ones.</p>
   </div>
 
   <div class="quiz-controls">
-    <div class="qc-chips" id="catchips" role="group" aria-label="Filter by topic">
-      <button class="fchip on" data-cat="all">All topics</button>
+    <div class="qc-chips" id="catchips" role="group" aria-label="Filter by topic or source">
+      <button class="fchip on" data-cat="all">All</button>
+      <button class="fchip qc-src-chip" data-cat="exam">★ Past exam</button>
+      <button class="fchip qc-src-chip" data-cat="style">Prof's style</button>
       <button class="fchip" data-cat="foundations">Foundations</button>
       <button class="fchip" data-cat="dynamics">Dynamics</button>
       <button class="fchip" data-cat="energy">Energy</button>
@@ -87,7 +96,7 @@
   </div>
 
   <div id="quiz"></div>
-  <p id="emptymsg" class="qc-empty" hidden>No questions match these filters. Try "All topics" or a different difficulty.</p>
+  <p id="emptymsg" class="qc-empty" hidden>No questions match these filters. Try "All" or a different difficulty.</p>
 
   <div class="next-prev">
     <a href="formulas.html"><span class="sub">← Back</span> Formula Cheat Sheet</a>
@@ -97,7 +106,7 @@
 </div>
 
 <footer class="site">
-  Physics Exam Study Guide · Self-Test Quiz · Questions written from your notes; edit them anytime in <code>js/questions.json</code>.
+  Physics Exam Study Guide · Self-Test Quiz · Past-exam questions transcribed from your professor's paper; others written from your notes. Edit them in <code>js/questions.json</code>.
 </footer>
 
 <script src="js/questions.js"></script>
@@ -121,6 +130,8 @@
 
   var state = { cat: "all", set: [], answered: 0, correct: 0 };
   document.getElementById("bankcount").textContent = ALL.length;
+  var ec = document.getElementById("examcount"); if (ec) ec.textContent = ALL.filter(function(q){return q.src==="exam";}).length;
+  var sc = document.getElementById("stylecount"); if (sc) sc.textContent = ALL.filter(function(q){return q.src==="style";}).length;
 
   function loadPrefs() { try { return JSON.parse(localStorage.getItem(PREFS_KEY)) || {}; } catch (e) { return {}; } }
   function savePrefs() {
@@ -145,7 +156,10 @@
   function buildSet() {
     var diff = diffSel.value;
     var pool = ALL.filter(function (q) {
-      var catOk = state.cat === "all" ? true : (q.cat === state.cat);
+      var catOk = state.cat === "all" ? true
+                : state.cat === "exam" ? (q.src === "exam")
+                : state.cat === "style" ? (q.src === "style")
+                : (q.cat === state.cat);
       return catOk && (diff === "all" || q.diff === diff);
     });
     poolCount.textContent = pool.length + " available";
@@ -161,6 +175,12 @@
     render(); updateScore();
   }
 
+  function badge(q) {
+    if (q.src === "exam") return "<span class='qsrc exam' title='Taken from a past exam paper by the same professor'>★ Past exam</span>";
+    if (q.src === "style") return "<span class='qsrc style' title=\"New question written in the professor's sentence-completion style\">Prof's style</span>";
+    return "";
+  }
+
   function render() {
     quiz.innerHTML = "";
     emptyMsg.hidden = state.set.length > 0;
@@ -169,7 +189,7 @@
       var card = document.createElement("div");
       card.className = "qcard";
       var h = "<div class='qmeta'><span class='qtopic'>" + esc(CAT_NAMES[q.cat] || "") + " · " + esc(q.topic) +
-              "</span><span class='qdiff " + q.diff + "'>" + q.diff + "</span></div>";
+              "</span><span class='qbadges'>" + badge(q) + "<span class='qdiff " + q.diff + "'>" + q.diff + "</span></span></div>";
       h += "<h3><span class='qno'>Q" + (qi + 1) + ".</span>" + esc(q.t) + "</h3><div class='opts'>";
       inst.opts.forEach(function (opt, oi) {
         h += "<button class='opt' data-q='" + qi + "' data-o='" + oi + "'>" + String.fromCharCode(65 + oi) + ".&nbsp; " + esc(opt) + "</button>";

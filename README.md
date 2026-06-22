@@ -33,7 +33,7 @@ All questions live in **`js/questions.json`** (easy to edit). Each entry:
   "a": 0, "e": "explanation" }
 ```
 
-`a` is the 0-based index of the correct option. After editing `questions.json`,
+`a` is the 0-based index of the correct option. Options may number **2, 3 or 4** (the professor's real exam uses mostly 2). The optional `"src"` field tags the source: `"exam"` shows a **★ Past exam** badge, `"style"` shows a **Prof's style** badge, and `"guide"` (or omitted) is unmarked. After editing `questions.json`,
 regenerate the browser file with:
 
 ```
