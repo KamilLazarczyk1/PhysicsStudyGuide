@@ -1,6 +1,4 @@
-/* Physics Study Guide — quiz question bank.
-   Auto-generated from questions.json. Loaded as a <script> so the quiz
-   works directly from file:// (no fetch / CORS needed). */
+/* Physics Study Guide — quiz question bank. Auto-generated from questions.json. */
 window.QUIZ_QUESTIONS = [
  {
   "id": "f-001",
@@ -9,12 +7,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "What sets a scientific theory apart, according to the notes?",
   "o": [
-   "It is endorsed by a respected, well-known physicist",
    "It relies on suitably advanced and rigorous mathematics",
+   "It can in principle be proven wrong by an experiment",
    "It has so far never once been contradicted by anyone",
-   "It can in principle be proven wrong by an experiment"
+   "It is endorsed by a respected, well-known physicist"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Science is defined by falsification: a theory must make a prediction an experiment could, in principle, refute.",
   "src": "guide"
  },
@@ -25,9 +23,9 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "A physical quantity always consists of which two parts?",
   "o": [
-   "A direction together with a magnitude",
-   "A governing formula and an associated constant",
    "A defining symbol and a written-out definition",
+   "A governing formula and an associated constant",
+   "A direction together with a magnitude",
    "A numerical value together with its unit"
   ],
   "a": 3,
@@ -41,9 +39,9 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "You walk 4 m east, then 4 m back west. Which pair of values is correct?",
   "o": [
-   "Distance 8 m and displacement 8 m",
-   "Distance 4 m and displacement 4 m",
    "Distance 0 m and displacement 8 m",
+   "Distance 4 m and displacement 4 m",
+   "Distance 8 m and displacement 8 m",
    "Distance 8 m and displacement 0 m"
   ],
   "a": 3,
@@ -57,8 +55,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "Which statement about displacement and distance is correct?",
   "o": [
-   "Distance may be negative but displacement may not",
    "Both are always non-negative scalar quantities",
+   "Distance may be negative but displacement may not",
    "Displacement carries a sign while distance does not",
    "They have equal magnitude in every situation"
   ],
@@ -73,12 +71,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "On a position–time graph, the instantaneous velocity at a point equals:",
   "o": [
-   "The mean height across the whole graph",
+   "The slope of the tangent at that point",
    "The area beneath the curve up to that point",
-   "The height of the curve at that point",
-   "The slope of the tangent at that point"
+   "The mean height across the whole graph",
+   "The height of the curve at that point"
   ],
-  "a": 3,
+  "a": 0,
   "e": "v = dx/dt is the slope of the tangent to x(t); the average velocity is the slope of a secant between two points.",
   "src": "guide"
  },
@@ -90,11 +88,11 @@ window.QUIZ_QUESTIONS = [
   "t": "How do speed and velocity differ from one another?",
   "o": [
    "Velocity is just |speed| and so is never negative",
+   "Speed is the magnitude of velocity, with no direction",
    "Speed carries a direction, but velocity never does",
-   "They are exactly identical in every possible situation",
-   "Speed is the magnitude of velocity, with no direction"
+   "They are exactly identical in every possible situation"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Speed S = |v| is a non-negative scalar; velocity also carries a direction and can be negative.",
   "src": "guide"
  },
@@ -105,12 +103,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A car drives around a bend at a steady 50 km/h. Is it accelerating?",
   "o": [
-   "No, because the magnitude of its speed stays constant",
    "Yes, because its direction (so its velocity) changes",
-   "Only if it also happens to be steadily speeding up",
-   "No, since acceleration strictly requires a speed change"
+   "No, because the magnitude of its speed stays constant",
+   "No, since acceleration strictly requires a speed change",
+   "Only if it also happens to be steadily speeding up"
   ],
-  "a": 1,
+  "a": 0,
   "e": "Acceleration is the rate of change of velocity, a vector. Changing direction changes velocity even at constant speed, so it accelerates.",
   "src": "guide"
  },
@@ -121,12 +119,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Acceleration is related to position by which of these?",
   "o": [
-   "The second derivative of position with respect to time",
    "The first derivative of position with respect to time",
    "Position divided by the elapsed time squared",
+   "The second derivative of position with respect to time",
    "The time-integral of velocity taken over the motion"
   ],
-  "a": 0,
+  "a": 2,
   "e": "a = dv/dt = d²x/dt²: velocity is the first derivative of position, acceleration the second.",
   "src": "guide"
  },
@@ -137,12 +135,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Under constant acceleration, the position–time graph takes what shape?",
   "o": [
-   "A flat horizontal straight line",
    "A sloped straight line of fixed gradient",
    "A parabola (quadratic curve)",
+   "A flat horizontal straight line",
    "A rising exponential curve"
   ],
-  "a": 2,
+  "a": 1,
   "e": "x(t) = ½a₀t² + v₀t + x₀ is quadratic, so the graph is a parabola; its derivative (velocity) is the straight line.",
   "src": "guide"
  },
@@ -153,12 +151,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "If the velocity is constant, what are the acceleration and the position graph?",
   "o": [
-   "Constant non-zero acceleration, with position a parabola",
-   "Steadily rising acceleration, with position curving up",
    "Zero acceleration, with position a flat horizontal line",
-   "Zero acceleration, with position a sloped straight line"
+   "Zero acceleration, with position a sloped straight line",
+   "Steadily rising acceleration, with position curving up",
+   "Constant non-zero acceleration, with position a parabola"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Constant v means a = 0, and x(t) = v₀t + x₀ is a straight line whose slope is v₀.",
   "src": "guide"
  },
@@ -169,12 +167,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "In 3D, when does distance travelled equal the magnitude of the displacement?",
   "o": [
-   "Never — in three dimensions they always differ",
-   "Only for straight-line motion with no reversal",
    "Always, since the two are defined to be equal",
-   "Only when the moving object has constant speed"
+   "Only when the moving object has constant speed",
+   "Only for straight-line motion with no reversal",
+   "Never — in three dimensions they always differ"
   ],
-  "a": 1,
+  "a": 2,
   "e": "A curved route is longer than the straight-line displacement, so d ≠ |Δr⃗| in general; they match only for straight, non-reversing motion.",
   "src": "guide"
  },
@@ -185,12 +183,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "To get the velocity from a 3D position vector r⃗(t) = (x, y, z), you:",
   "o": [
-   "Differentiate each component with respect to time",
-   "Multiply each component by the total elapsed time",
    "Take the overall magnitude of the position vector",
-   "Add the three position components all together"
+   "Add the three position components all together",
+   "Differentiate each component with respect to time",
+   "Multiply each component by the total elapsed time"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Velocity is found component-by-component: v⃗ = dr⃗/dt = (dx/dt, dy/dt, dz/dt).",
   "src": "guide"
  },
@@ -202,8 +200,8 @@ window.QUIZ_QUESTIONS = [
   "t": "With no net force acting, Newton's first law says an object will:",
   "o": [
    "Keep moving straight at constant velocity",
-   "Travel around in a circle at constant speed",
    "Speed up at a steady, uniform rate, forever",
+   "Travel around in a circle at constant speed",
    "Gradually slow down and come to a stop"
   ],
   "a": 0,
@@ -219,8 +217,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "F = mv, i.e. force is equal to momentum",
    "F⃗ = dp⃗/dt, the rate of change of momentum",
-   "p = mv, i.e. momentum is mass times velocity",
-   "F = ma, valid in absolutely every case"
+   "F = ma, valid in absolutely every case",
+   "p = mv, i.e. momentum is mass times velocity"
   ],
   "a": 1,
   "e": "F⃗ = dp⃗/dt is the general law. F = ma is the special case for constant mass; it fails for systems like rockets that lose mass.",
@@ -233,12 +231,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "F = ma follows from F = dp/dt only when mass is constant because then:",
   "o": [
-   "The acceleration is guaranteed to be constant",
    "The mass can be taken outside the time derivative",
+   "The acceleration is guaranteed to be constant",
    "The velocity of the object has to be zero",
    "The total momentum of the object is zero"
   ],
-  "a": 1,
+  "a": 0,
   "e": "With m constant, d(mv⃗)/dt = m·dv⃗/dt = ma⃗. If m varies in time it cannot be pulled out of the derivative.",
   "src": "guide"
  },
@@ -250,11 +248,11 @@ window.QUIZ_QUESTIONS = [
   "t": "A book rests on a table. The reaction to 'Earth pulls the book down' is:",
   "o": [
    "The table pushing upward on the book",
+   "The book pulling upward on the Earth",
    "The floor pushing upward on the table",
-   "The book pushing downward on the table",
-   "The book pulling upward on the Earth"
+   "The book pushing downward on the table"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Action–reaction pairs act on different bodies and are the same type of force. The reaction to gravity on the book is the book's gravity on Earth.",
   "src": "guide"
  },
@@ -265,12 +263,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "One newton is equivalent to which combination of base units?",
   "o": [
-   "kg·m/s",
-   "kg·m²/s²",
    "kg·m/s²",
-   "kg/s²"
+   "kg/s²",
+   "kg·m/s",
+   "kg·m²/s²"
   ],
-  "a": 2,
+  "a": 0,
   "e": "From F = ma, 1 N = 1 kg × 1 m/s² = 1 kg·m/s². (kg·m²/s² is the joule.)",
   "src": "guide"
  },
@@ -281,12 +279,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "In a vacuum, why do a hammer and a feather fall side by side?",
   "o": [
-   "The two objects have exactly equal weight",
    "Air resistance acts equally on each of them",
-   "The mass cancels, so both accelerate at g",
-   "Gravity happens to pull harder on the feather"
+   "The two objects have exactly equal weight",
+   "Gravity happens to pull harder on the feather",
+   "The mass cancels, so both accelerate at g"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Setting F_g = ma gives a = g independent of mass — the mass cancels. In a vacuum there is no drag to hold the feather back.",
   "src": "guide"
  },
@@ -297,12 +295,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "With drag F = −cv, a constantly driven object reaches a terminal velocity of:",
   "o": [
-   "F_α divided by m",
-   "F_α divided by c",
    "F_α multiplied by c",
-   "c divided by F_α"
+   "c divided by F_α",
+   "F_α divided by m",
+   "F_α divided by c"
   ],
-  "a": 1,
+  "a": 3,
   "e": "As t → ∞ the exponential dies and v → F_α/c, where the drag exactly balances the driving force.",
   "src": "guide"
  },
@@ -313,10 +311,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "In v(t) = (F_α/c)(1 − e^(−t/τ)), the time constant τ governs:",
   "o": [
-   "The value of the final terminal speed",
+   "The magnitude of the driving force",
    "How quickly the speed levels off",
    "The total distance that is travelled",
-   "The magnitude of the driving force"
+   "The value of the final terminal speed"
   ],
   "a": 1,
   "e": "τ = m/c sets how fast the exponential approach happens; the terminal value F_α/c is set separately.",
@@ -329,12 +327,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The equation m·z̈ = −kz produces motion that is:",
   "o": [
-   "A steady constant velocity",
    "A single one-off decaying pulse",
-   "An oscillation at ω = √(k/m)",
-   "A runaway exponential growth"
+   "A runaway exponential growth",
+   "A steady constant velocity",
+   "An oscillation at ω = √(k/m)"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Acceleration proportional to minus position is the signature of simple harmonic motion, oscillating at ω = √(k/m).",
   "src": "guide"
  },
@@ -345,12 +343,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "For the spring oscillator, increasing the mass m makes the angular frequency ω:",
   "o": [
-   "Negative",
-   "Smaller",
    "Unchanged",
-   "Larger"
+   "Larger",
+   "Smaller",
+   "Negative"
   ],
-  "a": 1,
+  "a": 2,
   "e": "ω = √(k/m): a larger mass lowers ω (slower oscillation); a stiffer spring (larger k) raises it.",
   "src": "guide"
  },
@@ -361,10 +359,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "You walk forward at 5 km/h on a train doing 80 km/h. Your speed over the ground is:",
   "o": [
-   "75 km/h, found by subtracting one from the other",
    "80 km/h, simply the forward speed of the train",
+   "5 km/h, which is just your own walking speed",
    "85 km/h, since the velocities add together",
-   "5 km/h, which is just your own walking speed"
+   "75 km/h, found by subtracting one from the other"
   ],
   "a": 2,
   "e": "The Galilean rule u′ = u + V₀: velocities add, giving 80 + 5 = 85 km/h relative to the ground.",
@@ -377,12 +375,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Which quantity is identical for two observers in different inertial frames?",
   "o": [
-   "Displacement",
-   "Velocity",
    "Acceleration",
-   "Position"
+   "Velocity",
+   "Position",
+   "Displacement"
   ],
-  "a": 2,
+  "a": 0,
   "e": "Differentiating u′ = u + V₀ gives a′ = a: acceleration (and so force) is the same, while position and velocity differ between frames.",
   "src": "guide"
  },
@@ -393,12 +391,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Fictitious forces such as the centrifugal force show up when:",
   "o": [
-   "The body involved has a very large mass",
-   "No net force at all acts on the body",
+   "The reference frame is itself accelerating",
    "The reference frame moves at constant velocity",
-   "The reference frame is itself accelerating"
+   "The body involved has a very large mass",
+   "No net force at all acts on the body"
   ],
-  "a": 3,
+  "a": 0,
   "e": "If V₀ or r₀ is time-dependent the frame accelerates, and extra (fictitious) forces must be added to make Newton's laws hold there.",
   "src": "guide"
  },
@@ -409,12 +407,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "The momentum of a moving object is defined as:",
   "o": [
+   "mgh",
    "mv",
    "½mv²",
-   "ma",
-   "mgh"
+   "ma"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Momentum p⃗ = mv⃗ (units kg·m/s). ½mv² is kinetic energy; ma is force; mgh is gravitational potential energy.",
   "src": "guide"
  },
@@ -425,12 +423,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A waiter carries a tray horizontally at steady height. The holding force does:",
   "o": [
+   "Zero work, being perpendicular to the motion",
    "A large amount of positive work",
    "Work equal to the tray's weight times distance",
-   "Zero work, being perpendicular to the motion",
    "Negative work, since it opposes gravity"
   ],
-  "a": 2,
+  "a": 0,
   "e": "Work uses F·ds, the component along the motion. The upward holding force is perpendicular to the horizontal motion, so it does zero work.",
   "src": "guide"
  },
@@ -441,12 +439,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "For a constant force at angle θ to a straight displacement d, the work is:",
   "o": [
-   "F·d / cosθ",
-   "F·d·sinθ",
+   "F·d·tanθ",
    "F·d·cosθ",
-   "F·d·tanθ"
+   "F·d / cosθ",
+   "F·d·sinθ"
   ],
-  "a": 2,
+  "a": 1,
   "e": "Only the component along the motion, F·cosθ, does work: W = |F|cosθ·d. At θ = 90° this is zero.",
   "src": "guide"
  },
@@ -457,12 +455,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "The joule, the unit of work and energy, is the same as:",
   "o": [
-   "1 kg·m/s",
    "1 N·m",
    "1 N/m",
+   "1 kg·m/s",
    "1 N·s"
   ],
-  "a": 1,
+  "a": 0,
   "e": "Work is force times distance, so 1 J = 1 N·m = 1 kg·m²/s².",
   "src": "guide"
  },
@@ -475,8 +473,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "Reduced to half of before",
    "Four times as large",
-   "Exactly the same as before",
-   "Twice as large as it was before"
+   "Twice as large as it was before",
+   "Exactly the same as before"
   ],
   "a": 1,
   "e": "E_kin = ½mv² depends on speed squared, so doubling v multiplies the energy by 2² = 4.",
@@ -489,12 +487,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The change in potential energy is defined, in terms of work, as:",
   "o": [
-   "ΔE_pot = −W",
-   "ΔE_pot = ½W",
+   "ΔE_pot = +W",
    "ΔE_pot = W²",
-   "ΔE_pot = +W"
+   "ΔE_pot = −W",
+   "ΔE_pot = ½W"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Potential energy is the cost of placing an object in the field, so ΔE_pot = −W (the work done by the field).",
   "src": "guide"
  },
@@ -507,10 +505,10 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "Unchanged",
    "Halved",
-   "Doubled",
-   "Quadrupled"
+   "Quadrupled",
+   "Doubled"
   ],
-  "a": 3,
+  "a": 2,
   "e": "E_pot = ½k(Δx)² grows with the square of the stretch, so twice the stretch stores four times the energy.",
   "src": "guide"
  },
@@ -521,12 +519,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "The defining property of a conservative force is that:",
   "o": [
-   "Its work around any closed path is zero",
-   "It stays constant in size everywhere",
+   "It always points vertically downward",
    "It can never do any negative work",
-   "It always points vertically downward"
+   "It stays constant in size everywhere",
+   "Its work around any closed path is zero"
   ],
-  "a": 0,
+  "a": 3,
   "e": "Round-trip work is zero, so work depends only on the endpoints, not the path. Gravity, the electric force and springs qualify.",
   "src": "guide"
  },
@@ -537,12 +535,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Which of these is NOT a conservative force?",
   "o": [
+   "The electrostatic force",
    "The spring force",
    "Friction",
-   "Gravity",
-   "The electrostatic force"
+   "Gravity"
   ],
-  "a": 1,
+  "a": 2,
   "e": "Friction (and drag) dissipate energy as heat, so the work around a loop is not zero — they are non-conservative.",
   "src": "guide"
  },
@@ -555,8 +553,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "√(2gh)",
    "gh",
-   "2gh",
-   "√(gh)"
+   "√(gh)",
+   "2gh"
   ],
   "a": 0,
   "e": "Setting mgh = ½mv² and cancelling m gives v = √(2gh); the mass and the shape of the slope don't matter.",
@@ -569,12 +567,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Why is the energy-conservation method often easier than working with forces?",
   "o": [
-   "It removes the need to know the mass",
-   "It applies only to frictionless inclines",
    "It hands you the travel time for free",
-   "It needs only the start and end states"
+   "It needs only the start and end states",
+   "It applies only to frictionless inclines",
+   "It removes the need to know the mass"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Comparing energy at two moments skips the force-and-time integration — ideal when you want a speed or height rather than timing.",
   "src": "guide"
  },
@@ -585,12 +583,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The work–energy theorem says the net work done on a body equals its change in:",
   "o": [
-   "Total energy",
-   "Momentum",
    "Kinetic energy",
-   "Potential energy"
+   "Total energy",
+   "Potential energy",
+   "Momentum"
   ],
-  "a": 2,
+  "a": 0,
   "e": "W = ΔE_kin: positive net work speeds an object up, negative net work slows it down.",
   "src": "guide"
  },
@@ -601,10 +599,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "As a frictionless spring oscillates, the kinetic and potential energies:",
   "o": [
-   "Always add up to precisely zero",
+   "Each remains separately constant in value",
    "Trade off, but their sum stays fixed",
-   "Both grow steadily larger as time passes",
-   "Each remains separately constant in value"
+   "Always add up to precisely zero",
+   "Both grow steadily larger as time passes"
   ],
   "a": 1,
   "e": "Energy sloshes between motion (kinetic) and the spring (potential), but the total E_tot = ½mv₀² + ½kz₀² is conserved.",
@@ -617,12 +615,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The total momentum of a system is conserved exactly when:",
   "o": [
-   "No net external force acts on it",
    "The kinetic energy is also conserved",
-   "The collision happens to be elastic",
-   "All the objects have equal masses"
+   "All the objects have equal masses",
+   "No net external force acts on it",
+   "The collision happens to be elastic"
   ],
-  "a": 0,
+  "a": 2,
   "e": "F_net = dP/dt, so zero net external force means P is constant — this holds for every collision, elastic or not.",
   "src": "guide"
  },
@@ -633,12 +631,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "In a car crash where the cars crumple together, which statement is true?",
   "o": [
-   "Neither momentum nor kinetic energy is conserved",
    "Both momentum and kinetic energy are conserved",
-   "Kinetic energy is conserved but momentum is not",
-   "Momentum is conserved but kinetic energy is not"
+   "Neither momentum nor kinetic energy is conserved",
+   "Momentum is conserved but kinetic energy is not",
+   "Kinetic energy is conserved but momentum is not"
   ],
-  "a": 3,
+  "a": 2,
   "e": "Momentum is conserved in any collision with no external force; kinetic energy is lost to heat, sound and deformation, making it inelastic.",
   "src": "guide"
  },
@@ -649,12 +647,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A rifle is far heavier than its bullet. Its recoil speed compared to the bullet's is:",
   "o": [
-   "Equal in size but opposite in direction",
    "Much smaller, due to its larger mass",
-   "Larger, in order to conserve energy",
-   "Zero, because the rifle is held firmly"
+   "Equal in size but opposite in direction",
+   "Zero, because the rifle is held firmly",
+   "Larger, in order to conserve energy"
   ],
-  "a": 1,
+  "a": 0,
   "e": "From V_R = −(m_B/m_R)V_B the momenta are equal and opposite, so the heavy rifle recoils slowly while the light bullet flies fast.",
   "src": "guide"
  },
@@ -682,11 +680,11 @@ window.QUIZ_QUESTIONS = [
   "t": "When two identical cars couple (one initially still), how much kinetic energy is lost?",
   "o": [
    "About a quarter",
-   "None of it",
+   "Exactly half",
    "All of it",
-   "Exactly half"
+   "None of it"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Before: ½mV². After: ½(2m)(V/2)² = ¼mV². Exactly half the kinetic energy is converted to heat, sound and deformation.",
   "src": "guide"
  },
@@ -697,12 +695,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "What separates an elastic collision from an inelastic one?",
   "o": [
-   "Kinetic energy is conserved when elastic",
    "The objects stick together when elastic",
    "External force is absent only when elastic",
+   "Kinetic energy is conserved when elastic",
    "Momentum is conserved only when elastic"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both conserve momentum; the elastic case additionally conserves kinetic energy. Sticking together is perfectly inelastic.",
   "src": "guide"
  },
@@ -713,12 +711,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "A ball elastically hits a stationary ball of equal mass head-on. Afterward:",
   "o": [
+   "Both balls bounce straight back",
    "The first stops and the second takes the speed",
    "Both balls move off at half the speed",
-   "The first continues and the second stays put",
-   "Both balls bounce straight back"
+   "The first continues and the second stays put"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Equal-mass elastic collisions exchange velocities, so the incoming ball stops dead and the struck ball leaves with the original speed.",
   "src": "guide"
  },
@@ -729,12 +727,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "For two equal masses in a 1D elastic collision, the general outcome is that they:",
   "o": [
-   "Exchange their velocities",
-   "Each double their speed",
    "Both come to a stop",
-   "Split their momentum evenly"
+   "Split their momentum evenly",
+   "Exchange their velocities",
+   "Each double their speed"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Solving momentum plus energy conservation for equal masses gives v₁′ = v₂ and v₂′ = v₁: a clean swap of velocities.",
   "src": "guide"
  },
@@ -745,12 +743,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "In a two-dimensional collision, momentum conservation is applied:",
   "o": [
+   "Separately along each coordinate axis",
    "Only to the faster of the objects",
    "Only to the total combined speed",
-   "Only along the initial line of motion",
-   "Separately along each coordinate axis"
+   "Only along the initial line of motion"
   ],
-  "a": 3,
+  "a": 0,
   "e": "Momentum is a vector, so it is conserved component-by-component: the x-momenta balance and the y-momenta balance independently.",
   "src": "guide"
  },
@@ -762,11 +760,11 @@ window.QUIZ_QUESTIONS = [
   "t": "Why do airbags and safety nets reduce injury during a sudden stop?",
   "o": [
    "They cut down the total change in momentum",
-   "They turn the collision into an elastic one",
    "They stretch out the stop, lowering the force",
-   "They build the kinetic energy up gradually"
+   "They build the kinetic energy up gradually",
+   "They turn the collision into an elastic one"
   ],
-  "a": 2,
+  "a": 1,
   "e": "The momentum change is fixed, but spreading the stop over more distance/time reduces the average force (W = F·d), keeping it survivable.",
   "src": "guide"
  },
@@ -777,10 +775,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "The SI units of momentum are:",
   "o": [
-   "kg·m/s²",
+   "kg·m²/s",
    "kg·m/s",
    "kg/(m·s)",
-   "kg·m²/s"
+   "kg·m/s²"
   ],
   "a": 1,
   "e": "p = mv has units kg·m/s. (kg·m/s² is the newton.)",
@@ -793,9 +791,9 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "During a collision the contact forces don't change the system's total momentum because:",
   "o": [
+   "They act only on the lighter of the two bodies",
    "They are exactly zero during the whole contact",
    "They are over far too quickly to matter at all",
-   "They act only on the lighter of the two bodies",
    "They are internal and cancel out (Newton 3)"
   ],
   "a": 3,
@@ -809,12 +807,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "Angular velocity ω is the rotational analogue of which linear quantity?",
   "o": [
+   "Acceleration",
    "Velocity",
    "Force",
-   "Position",
-   "Acceleration"
+   "Position"
   ],
-  "a": 0,
+  "a": 1,
   "e": "ω = dθ/dt mirrors v = dr/dt; angle plays the role of position, so ω is the analogue of velocity.",
   "src": "guide"
  },
@@ -841,12 +839,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Two kids ride a merry-go-round, one near the centre, one at the rim. The rim child has:",
   "o": [
-   "A larger linear speed v = ωr",
    "A smaller angular velocity ω",
+   "A larger linear speed v = ωr",
    "An identical linear speed v",
    "A larger angular velocity ω"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Both share the same ω, but v = ωr grows with distance from the axis, so the rim child moves faster.",
   "src": "guide"
  },
@@ -858,11 +856,11 @@ window.QUIZ_QUESTIONS = [
   "t": "The moment of inertia is the rotational analogue of:",
   "o": [
    "Energy",
-   "Mass",
    "Force",
+   "Mass",
    "Velocity"
   ],
-  "a": 1,
+  "a": 2,
   "e": "I measures resistance to changes in spin, just as mass measures resistance to changes in motion. For a point mass, I = mr².",
   "src": "guide"
  },
@@ -873,8 +871,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "For a point mass, moving it farther from the axis affects its moment of inertia how?",
   "o": [
-   "I decreases as the distance grows",
    "I grows in direct proportion to the distance",
+   "I decreases as the distance grows",
    "I stays exactly the same",
    "I grows with the square of the distance"
   ],
@@ -889,12 +887,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Angular momentum is defined by which expression?",
   "o": [
-   "L⃗ = mv⃗",
    "L⃗ = r⃗ × p⃗",
    "L⃗ = ½Iω²",
-   "L⃗ = Iα"
+   "L⃗ = Iα",
+   "L⃗ = mv⃗"
   ],
-  "a": 1,
+  "a": 0,
   "e": "L⃗ = r⃗ × p⃗, and for a rigid body this equals Iω. ½Iω² is rotational energy; Iα relates to torque.",
   "src": "guide"
  },
@@ -905,10 +903,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Angular momentum is conserved precisely when:",
   "o": [
-   "No net external force acts",
+   "The kinetic energy is conserved",
    "The moment of inertia is fixed",
    "No net external torque acts",
-   "The kinetic energy is conserved"
+   "No net external force acts"
   ],
   "a": 2,
   "e": "Since τ⃗ = dL⃗/dt, zero net torque means L⃗ is constant. (Zero net force conserves linear momentum — a classic trap.)",
@@ -937,12 +935,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The rotational kinetic energy of a spinning body is:",
   "o": [
+   "Iω",
    "½mv²",
    "Iα",
-   "½Iω²",
-   "Iω"
+   "½Iω²"
   ],
-  "a": 2,
+  "a": 3,
   "e": "E_rot = ½Iω², the exact analogue of ½mv²; it can also be written as |L|²/2I.",
   "src": "guide"
  },
@@ -955,8 +953,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "m/k",
    "√(k/m)",
-   "k/m",
-   "√(m/k)"
+   "√(m/k)",
+   "k/m"
   ],
   "a": 1,
   "e": "ω₀ = √(k/m): a stiffer spring or a lighter mass oscillates faster.",
@@ -970,11 +968,11 @@ window.QUIZ_QUESTIONS = [
   "t": "Where in its swing does a frictionless oscillator carry the most kinetic energy?",
   "o": [
    "Exactly one quarter of the way out",
-   "Passing through the central equilibrium point",
+   "At the turning points of maximum displacement",
    "It is the same at every point of the swing",
-   "At the turning points of maximum displacement"
+   "Passing through the central equilibrium point"
   ],
-  "a": 1,
+  "a": 3,
   "e": "At the centre all the energy is kinetic (maximum speed); at the turning points it is all potential (momentarily at rest).",
   "src": "guide"
  },
@@ -985,12 +983,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "In the notes, the damping force is modelled as one that is:",
   "o": [
+   "Proportional to the displacement from rest",
    "Proportional to velocity, opposing motion",
    "Constant in both its size and direction",
-   "Proportional to the displacement from rest",
    "Always proportional to the acceleration"
   ],
-  "a": 0,
+  "a": 1,
   "e": "The damping force is F_d = −bv: proportional to velocity and always opposing the motion, bleeding energy away.",
   "src": "guide"
  },
@@ -1001,12 +999,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "An underdamped oscillator (b²/4m² < k/m) behaves in which way?",
   "o": [
-   "It holds a perfectly constant amplitude forever",
-   "It creeps slowly back to rest without oscillating",
    "It oscillates with a steadily decaying amplitude",
+   "It creeps slowly back to rest without oscillating",
+   "It holds a perfectly constant amplitude forever",
    "Its amplitude keeps growing larger over time"
   ],
-  "a": 2,
+  "a": 0,
   "e": "Light damping gives complex roots: the system still oscillates (at ω′) but inside a shrinking exponential envelope.",
   "src": "guide"
  },
@@ -1017,12 +1015,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "What best characterises the overdamped case (b²/4m² > k/m)?",
   "o": [
-   "A faster-than-usual oscillation",
-   "A slow return to rest, no oscillation",
    "Amplitude growing linearly in time",
-   "Sustained resonance build-up"
+   "A faster-than-usual oscillation",
+   "Sustained resonance build-up",
+   "A slow return to rest, no oscillation"
   ],
-  "a": 1,
+  "a": 3,
   "e": "With strong damping the roots are real and negative, so the system creeps back to equilibrium without oscillating.",
   "src": "guide"
  },
@@ -1034,9 +1032,9 @@ window.QUIZ_QUESTIONS = [
   "t": "Compared with ω₀, the oscillation frequency ω′ of an underdamped system is:",
   "o": [
    "Lower",
-   "Higher",
    "Identical",
-   "Zero"
+   "Zero",
+   "Higher"
   ],
   "a": 0,
   "e": "ω′ = √(k/m − b²/4m²) is smaller than ω₀ = √(k/m): damping slows the oscillation slightly.",
@@ -1050,11 +1048,11 @@ window.QUIZ_QUESTIONS = [
   "t": "Car shock absorbers are tuned near critical damping so the body:",
   "o": [
    "Resonates gently with the rhythm of the road",
+   "Bounces up and down several times after a bump",
    "Never moves at all no matter how big the bump",
-   "Settles fast without oscillating or wallowing",
-   "Bounces up and down several times after a bump"
+   "Settles fast without oscillating or wallowing"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Critical damping returns to rest as fast as possible without overshoot — neither bouncing (underdamped) nor sluggish (overdamped).",
   "src": "guide"
  },
@@ -1065,12 +1063,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "For a driven oscillator, the steady response grows largest when the driving frequency ω:",
   "o": [
-   "Is held at exactly zero",
-   "Sits well above the natural ω₀",
    "Matches the natural frequency ω₀",
-   "Sits well below the natural ω₀"
+   "Sits well below the natural ω₀",
+   "Is held at exactly zero",
+   "Sits well above the natural ω₀"
   ],
-  "a": 2,
+  "a": 0,
   "e": "The response carries a factor 1/(ω₀² − ω²), which blows up as ω approaches ω₀ — that is resonance.",
   "src": "guide"
  },
@@ -1081,9 +1079,9 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "At exact resonance (ω = ω₀) in the ideal undamped case, the amplitude:",
   "o": [
-   "Cycles back and forth between two fixed values",
-   "Stays large but perfectly constant in size",
    "Decays away to zero fairly quickly after a while",
+   "Stays large but perfectly constant in size",
+   "Cycles back and forth between two fixed values",
    "Grows linearly with time, without bound"
   ],
   "a": 3,
@@ -1097,12 +1095,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Pushing a child's swing to ever-greater heights works only if you push:",
   "o": [
-   "As hard as you possibly can each time",
    "At completely random, unplanned moments",
-   "In time with the swing's natural rhythm",
-   "Only once every second or third swing"
+   "Only once every second or third swing",
+   "As hard as you possibly can each time",
+   "In time with the swing's natural rhythm"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Matching the drive to the natural frequency (resonance) lets each push add energy in step, building the amplitude.",
   "src": "guide"
  },
@@ -1113,12 +1111,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Why does a real resonating system reach a large but finite amplitude, not infinite?",
   "o": [
-   "Energy is simply not conserved",
-   "The driving force eventually runs out",
    "Real damping caps the resonance peak",
-   "The frequency ω₀ drifts over time"
+   "Energy is simply not conserved",
+   "The frequency ω₀ drifts over time",
+   "The driving force eventually runs out"
   ],
-  "a": 2,
+  "a": 0,
   "e": "The unbounded growth is the ideal undamped result; any real damping limits the resonance peak to a finite height.",
   "src": "guide"
  },
@@ -1130,11 +1128,11 @@ window.QUIZ_QUESTIONS = [
   "t": "The total energy of a frictionless oscillator stays constant because:",
   "o": [
    "The spring constant keeps changing",
-   "The oscillating mass slowly varies",
    "The sin² and cos² terms sum to one",
+   "The oscillating mass slowly varies",
    "The amplitude gradually decays"
   ],
-  "a": 2,
+  "a": 1,
   "e": "Adding the kinetic and potential energies, the time-dependent parts combine via sin² + cos² = 1, leaving a constant total.",
   "src": "guide"
  },
@@ -1146,9 +1144,9 @@ window.QUIZ_QUESTIONS = [
   "t": "In a transverse wave, the particles of the medium move:",
   "o": [
    "Only ever at the wave's own speed",
-   "Along the direction the wave travels",
+   "In small circles around the source",
    "At right angles to the wave's travel",
-   "In small circles around the source"
+   "Along the direction the wave travels"
   ],
   "a": 2,
   "e": "Transverse: motion is perpendicular to travel (e.g. a string). Longitudinal waves (sound) move the medium along the travel direction.",
@@ -1161,12 +1159,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "Sound travelling through air is which kind of wave?",
   "o": [
-   "Electromagnetic",
+   "Longitudinal",
    "Standing",
-   "Transverse",
-   "Longitudinal"
+   "Electromagnetic",
+   "Transverse"
   ],
-  "a": 3,
+  "a": 0,
   "e": "Sound is longitudinal: air is compressed and rarefied along the direction the wave travels.",
   "src": "guide"
  },
@@ -1177,12 +1175,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "As a wave crosses a still pond, what actually travels across the pond?",
   "o": [
-   "Both the water and the energy at once",
    "Nothing physical travels at all",
    "The body of water itself",
-   "Energy, while the water bobs in place"
+   "Energy, while the water bobs in place",
+   "Both the water and the energy at once"
   ],
-  "a": 3,
+  "a": 2,
   "e": "A wave transports energy, not matter; each bit of water just oscillates about its rest position.",
   "src": "guide"
  },
@@ -1193,12 +1191,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "How are a wave's speed, wavelength and frequency related?",
   "o": [
-   "v = λ / f",
    "v = λ + f",
    "v = λ f",
-   "v = f / λ"
+   "v = f / λ",
+   "v = λ / f"
   ],
-  "a": 2,
+  "a": 1,
   "e": "One wavelength passes per period, so v = λ/T = λf.",
   "src": "guide"
  },
@@ -1209,12 +1207,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A wave's speed is fixed by its medium. If its frequency rises, the wavelength must:",
   "o": [
-   "Increase",
    "Become zero",
-   "Stay the same",
-   "Decrease"
+   "Decrease",
+   "Increase",
+   "Stay the same"
   ],
-  "a": 3,
+  "a": 1,
   "e": "With v fixed and v = λf, raising f forces λ down so the product stays constant.",
   "src": "guide"
  },
@@ -1225,12 +1223,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "On a stretched string, the wave speed v = √(F/μ) increases when you:",
   "o": [
-   "Switch to a thicker, heavier string",
-   "Tighten the string further",
    "Loosen the string's tension",
-   "Make the string considerably longer"
+   "Make the string considerably longer",
+   "Tighten the string further",
+   "Switch to a thicker, heavier string"
   ],
-  "a": 1,
+  "a": 2,
   "e": "Higher tension F raises the speed; larger mass-per-length μ lowers it. That is why thick (heavy) strings sound lower.",
   "src": "guide"
  },
@@ -1242,11 +1240,11 @@ window.QUIZ_QUESTIONS = [
   "t": "The 1D wave equation relates the second time-derivative of displacement to:",
   "o": [
    "The wave's overall amplitude at that moment",
+   "The first space-derivative of the displacement",
    "The plain displacement value at that point",
-   "The second space-derivative, times v²",
-   "The first space-derivative of the displacement"
+   "The second space-derivative, times v²"
   ],
-  "a": 2,
+  "a": 3,
   "e": "∂²u/∂t² = v²·∂²u/∂x²: the temporal curvature equals v² times the spatial curvature.",
   "src": "guide"
  },
@@ -1257,12 +1255,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Putting a sine wave into the wave equation gives the dispersion relation:",
   "o": [
-   "ω = v k",
    "ω = k / v",
+   "ω = v k",
    "ω = v / k",
    "ω = v + k"
   ],
-  "a": 0,
+  "a": 1,
   "e": "ω = vk, which is just v = λf rewritten with k = 2π/λ and ω = 2π/T.",
   "src": "guide"
  },
@@ -1273,12 +1271,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A pulse on a string reflects off a fixed end. The reflected pulse is:",
   "o": [
-   "Stopped dead at the wall",
+   "Doubled in its height",
    "Upright and otherwise unchanged",
-   "Inverted, i.e. flipped upside-down",
-   "Doubled in its height"
+   "Stopped dead at the wall",
+   "Inverted, i.e. flipped upside-down"
   ],
-  "a": 2,
+  "a": 3,
   "e": "A fixed end inverts the pulse; a free end reflects it upright.",
   "src": "guide"
  },
@@ -1289,12 +1287,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "When two waves overlap on a string, the resulting displacement is:",
   "o": [
+   "Always exactly zero",
    "The product of the two waves",
    "The larger of the two waves",
-   "The sum of the two displacements",
-   "Always exactly zero"
+   "The sum of the two displacements"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Because the wave equation is linear, displacements simply add (superposition), producing interference.",
   "src": "guide"
  },
@@ -1306,11 +1304,11 @@ window.QUIZ_QUESTIONS = [
   "t": "On a guitar string fixed at both ends, only certain frequencies survive because:",
   "o": [
    "The player deliberately selects them",
+   "Friction quietly removes the others",
    "Only whole half-wavelengths fit the ends",
-   "The string can vibrate only slowly",
-   "Friction quietly removes the others"
+   "The string can vibrate only slowly"
   ],
-  "a": 1,
+  "a": 2,
   "e": "The boundary condition k_n = nπ/L allows only a discrete ladder of standing waves, with f_n = n·v/2L.",
   "src": "guide"
  },
@@ -1321,10 +1319,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A node of a standing wave is a point that:",
   "o": [
-   "Carries the highest speed",
+   "Swings with the greatest amplitude",
    "Travels along with the wave",
    "Never moves from its rest position",
-   "Swings with the greatest amplitude"
+   "Carries the highest speed"
   ],
   "a": 2,
   "e": "Nodes are the fixed points where sin(k_n x) = 0, so the displacement is always zero there.",
@@ -1338,11 +1336,11 @@ window.QUIZ_QUESTIONS = [
   "t": "How does the energy carried by a wave depend on its amplitude?",
   "o": [
    "Inversely with the amplitude",
-   "Not at all — it is independent",
    "In proportion to the amplitude squared",
-   "In direct proportion to the amplitude"
+   "In direct proportion to the amplitude",
+   "Not at all — it is independent"
   ],
-  "a": 2,
+  "a": 1,
   "e": "Power and energy go as A², so doubling the amplitude carries four times the energy. (This becomes |Ψ|² in quantum mechanics.)",
   "src": "guide"
  },
@@ -1353,12 +1351,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "A black body is best described as an object that:",
   "o": [
-   "Absorbs all radiation that hits it",
-   "Absorbs only visible wavelengths",
+   "Emits no radiation whatsoever",
    "Reflects every bit of light hitting it",
-   "Emits no radiation whatsoever"
+   "Absorbs all radiation that hits it",
+   "Absorbs only visible wavelengths"
   ],
-  "a": 0,
+  "a": 2,
   "e": "An ideal black body absorbs all incident radiation; a small hole into a cavity is an excellent real approximation.",
   "src": "guide"
  },
@@ -1369,12 +1367,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "As a glowing object heats up, the peak of its emitted spectrum shifts toward:",
   "o": [
-   "Zero wavelength almost instantly",
-   "Longer wavelengths, appearing redder",
    "Shorter wavelengths, appearing bluer",
-   "No shift at all in the peak"
+   "Zero wavelength almost instantly",
+   "No shift at all in the peak",
+   "Longer wavelengths, appearing redder"
   ],
-  "a": 2,
+  "a": 0,
   "e": "Wien's law λ_max = b/T: higher T means a shorter peak wavelength, so hot objects glow red, then white-blue.",
   "src": "guide"
  },
@@ -1386,11 +1384,11 @@ window.QUIZ_QUESTIONS = [
   "t": "If a star's absolute temperature doubles, its peak emission wavelength:",
   "o": [
    "Doubles",
-   "Halves",
+   "Is unchanged",
    "Quadruples",
-   "Is unchanged"
+   "Halves"
   ],
-  "a": 1,
+  "a": 3,
   "e": "λ_max = b/T is inversely proportional to T, so doubling T halves the peak wavelength.",
   "src": "guide"
  },
@@ -1401,12 +1399,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "In the Bohr model, the allowed orbit radii grow with the quantum number n as:",
   "o": [
-   "In proportion to √n",
-   "In proportion to n²",
    "In proportion to 1/n",
-   "In proportion to n"
+   "In proportion to √n",
+   "In proportion to n",
+   "In proportion to n²"
   ],
-  "a": 1,
+  "a": 3,
   "e": "r_n = a₀n², where a₀ ≈ 0.0529 nm is the Bohr radius (the n = 1 orbit).",
   "src": "guide"
  },
@@ -1417,12 +1415,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Hydrogen's energy levels E_n = −13.6/n² eV are negative. What does that sign mean?",
   "o": [
-   "The electron carries a negative mass",
-   "The atom is fundamentally unstable",
    "The energy value is imaginary",
-   "The electron is bound to the atom"
+   "The electron is bound to the atom",
+   "The atom is fundamentally unstable",
+   "The electron carries a negative mass"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Negative energy means the electron is bound; E = 0 is a free electron, so freeing it costs energy.",
   "src": "guide"
  },
@@ -1434,8 +1432,8 @@ window.QUIZ_QUESTIONS = [
   "t": "The ionization energy of hydrogen from its ground state is about:",
   "o": [
    "13.6 eV",
-   "27.2 eV",
    "3.4 eV",
+   "27.2 eV",
    "1.1 eV"
   ],
   "a": 0,
@@ -1451,8 +1449,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "Only specific gaps between levels exist",
    "The nucleus vibrates at random",
-   "Electrons may hold any energy at all",
-   "Photons may carry any energy at all"
+   "Photons may carry any energy at all",
+   "Electrons may hold any energy at all"
   ],
   "a": 0,
   "e": "Transitions occur between discrete levels, so hf = E_i − E_f takes only specific values — a line spectrum unique to each element.",
@@ -1466,11 +1464,11 @@ window.QUIZ_QUESTIONS = [
   "t": "In the Rydberg formula, transitions ending on n_f = 2 give which (visible) series?",
   "o": [
    "The Brackett series",
+   "The Balmer series",
    "The Lyman series",
-   "The Paschen series",
-   "The Balmer series"
+   "The Paschen series"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Balmer (n_f = 2) lines are visible; Lyman (n_f = 1) is ultraviolet; Paschen and Brackett (n_f = 3, 4) are infrared.",
   "src": "guide"
  },
@@ -1481,12 +1479,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The de Broglie wavelength of a particle is given by:",
   "o": [
-   "λ = m·v / h",
    "λ = h / (m·v)",
+   "λ = m·v / h",
    "λ = h·m·v",
    "λ = h / c"
   ],
-  "a": 1,
+  "a": 0,
   "e": "λ = h/(mv) = h/p: faster or heavier particles have shorter wavelengths.",
   "src": "guide"
  },
@@ -1497,12 +1495,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Why don't we notice the wave nature of an everyday object such as a thrown ball?",
   "o": [
-   "Gravity completely cancels the wave out",
    "An ordinary ball simply has no wavelength at all",
    "Its de Broglie wavelength is far too small",
+   "Gravity completely cancels the wave out",
    "The surrounding air quickly absorbs the wave"
   ],
-  "a": 2,
+  "a": 1,
   "e": "λ = h/(mv) is fantastically tiny for macroscopic masses, so wave effects are unobservable; for electrons λ is measurable.",
   "src": "guide"
  },
@@ -1513,12 +1511,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Electrons fired one at a time at a double slit still build an interference pattern, showing:",
   "o": [
+   "The detector must be faulty",
    "Each electron interferes with itself",
    "The electrons collide with each other",
-   "The detector must be faulty",
    "Electrons are strictly particles"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Even single electrons interfere, so each is delocalized and effectively goes through both slits; where it lands is probabilistic.",
   "src": "guide"
  },
@@ -1529,12 +1527,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The bright fringes in the electron double-slit experiment occur where:",
   "o": [
-   "d·cosθ = mλ",
-   "d / sinθ = mλ",
    "d·tanθ = mλ",
-   "d·sinθ = mλ"
+   "d·cosθ = mλ",
+   "d·sinθ = mλ",
+   "d / sinθ = mλ"
   ],
-  "a": 3,
+  "a": 2,
   "e": "d·sinθ = mλ — exactly the classical condition for constructive interference of waves.",
   "src": "guide"
  },
@@ -1545,12 +1543,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Heisenberg's uncertainty principle Δx·Δp ≥ ℏ/2 tells us that:",
   "o": [
-   "Particles do not possess any position at all",
-   "A particle's momentum is always exactly zero",
+   "Our laboratory instruments are merely too crude",
    "Position and momentum can't both be exact",
-   "Our laboratory instruments are merely too crude"
+   "Particles do not possess any position at all",
+   "A particle's momentum is always exactly zero"
   ],
-  "a": 2,
+  "a": 1,
   "e": "It is a fundamental limit of nature, not a measurement flaw: pinning down position perfectly makes momentum completely uncertain.",
   "src": "guide"
  },
@@ -1561,12 +1559,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The modern view of wave–particle duality holds that:",
   "o": [
+   "Both light and matter show both natures",
    "Only light possesses both natures",
    "Light is a wave and matter is a particle",
-   "Both light and matter show both natures",
    "Duality is limited to photons alone"
   ],
-  "a": 2,
+  "a": 0,
   "e": "Particles have wave properties and waves have particle properties; which you observe depends on the experiment.",
   "src": "guide"
  },
@@ -1577,12 +1575,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "In quantum mechanics, the wave function Ψ of a particle:",
   "o": [
-   "Completely specifies its quantum state",
+   "Is always a purely real number",
    "Is equal to the particle's energy",
    "Gives the exact path it will follow",
-   "Is always a purely real number"
+   "Completely specifies its quantum state"
   ],
-  "a": 0,
+  "a": 3,
   "e": "Ψ holds everything knowable about the system; it is generally complex-valued and predicts probabilities, not exact paths.",
   "src": "guide"
  },
@@ -1594,9 +1592,9 @@ window.QUIZ_QUESTIONS = [
   "t": "The probability of finding a particle in a region is obtained from Ψ by taking:",
   "o": [
    "|Ψ|² integrated over the region",
+   "The derivative of Ψ there",
    "Ψ multiplied by the energy",
-   "The value of Ψ itself there",
-   "The derivative of Ψ there"
+   "The value of Ψ itself there"
   ],
   "a": 0,
   "e": "The probability density is ρ = |Ψ|², so P = ∫|Ψ|²dx over the region — the area under the |Ψ|² curve.",
@@ -1609,12 +1607,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The condition ∫|Ψ|²dx = 1 over all space expresses the fact that:",
   "o": [
-   "The total energy is conserved",
    "The particle must be found somewhere",
-   "The particle has exactly unit mass",
-   "The wave function is purely real"
+   "The total energy is conserved",
+   "The wave function is purely real",
+   "The particle has exactly unit mass"
   ],
-  "a": 1,
+  "a": 0,
   "e": "Total probability over all space is 1 because the particle exists somewhere with certainty.",
   "src": "guide"
  },
@@ -1626,9 +1624,9 @@ window.QUIZ_QUESTIONS = [
   "t": "The momentum operator in position space is:",
   "o": [
    "p̂ = ℏ²/2m",
-   "p̂ = m·v",
+   "p̂ = x",
    "p̂ = −iℏ ∂/∂x",
-   "p̂ = x"
+   "p̂ = m·v"
   ],
   "a": 2,
   "e": "p̂_x = −iℏ ∂/∂x acts on Ψ, while the position operator is simply x̂ = x (multiply by x).",
@@ -1641,12 +1639,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Observables are Hermitian operators because Hermiticity guarantees that:",
   "o": [
-   "The operator is simple to invert",
-   "The operator commutes with all others",
+   "The wave function stays normalized",
    "The measured values come out real",
-   "The wave function stays normalized"
+   "The operator commutes with all others",
+   "The operator is simple to invert"
   ],
-  "a": 2,
+  "a": 1,
   "e": "Measurements yield real numbers, and Hermitian operators (Â† = Â) have real expectation values, so observables must be Hermitian.",
   "src": "guide"
  },
@@ -1657,12 +1655,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "An operator  is linear if, for any states Ψ, φ and constants a, b:",
   "o": [
-   "Â(Ψ·φ) = ÂΨ · Âφ",
    "ÂΨ = Ψ + a always",
-   "Â(aΨ + bφ) = a·ÂΨ + b·Âφ",
-   "Â(Ψ) = Ψ in all cases"
+   "Â(Ψ) = Ψ in all cases",
+   "Â(Ψ·φ) = ÂΨ · Âφ",
+   "Â(aΨ + bφ) = a·ÂΨ + b·Âφ"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Linearity means the operator distributes over sums and pulls out constants, which preserves superposition.",
   "src": "guide"
  },
@@ -1673,8 +1671,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "An expectation value ⟨Â⟩ in quantum mechanics represents:",
   "o": [
-   "The largest result that is possible",
    "The single value always measured",
+   "The largest result that is possible",
    "The average over many measurements",
    "The uncertainty of the measurement"
   ],
@@ -1689,12 +1687,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Two observables can be known together to arbitrary precision when their commutator is:",
   "o": [
-   "As large as possible",
-   "A negative number",
    "Equal to zero",
-   "Equal to iℏ"
+   "As large as possible",
+   "Equal to iℏ",
+   "A negative number"
   ],
-  "a": 2,
+  "a": 0,
   "e": "[Â,B̂] = 0 means the operators commute (order doesn't matter), so the quantities are compatible and jointly measurable.",
   "src": "guide"
  },
@@ -1705,12 +1703,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "The canonical commutator of position and momentum is:",
   "o": [
-   "[x̂, p̂] = 1",
+   "[x̂, p̂] = iℏ",
    "[x̂, p̂] = ℏ/2",
    "[x̂, p̂] = 0",
-   "[x̂, p̂] = iℏ"
+   "[x̂, p̂] = 1"
   ],
-  "a": 3,
+  "a": 0,
   "e": "[x̂, p̂_x] = iℏ. Being non-zero, it makes position and momentum incompatible.",
   "src": "guide"
  },
@@ -1721,12 +1719,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "In the operator formalism, the uncertainty principle Δx·Δp ≥ ℏ/2 arises because:",
   "o": [
-   "The wave function Ψ is normalized",
-   "A measurement always disturbs the particle",
    "Energy in the atom is quantized",
-   "Position and momentum operators don't commute"
+   "A measurement always disturbs the particle",
+   "Position and momentum operators don't commute",
+   "The wave function Ψ is normalized"
   ],
-  "a": 3,
+  "a": 2,
   "e": "The general bound ΔA·ΔB ≥ ½|⟨[Â,B̂]⟩| with [x̂,p̂] = iℏ gives Δx·Δp ≥ ℏ/2 — uncertainty comes from non-commuting operators.",
   "src": "guide"
  },
@@ -1737,12 +1735,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "A cyclist covers 150 m in 10 s at steady speed. The average speed is:",
   "o": [
-   "30 m/s",
    "15 m/s",
-   "1.5 m/s",
-   "150 m/s"
+   "150 m/s",
+   "30 m/s",
+   "1.5 m/s"
   ],
-  "a": 1,
+  "a": 0,
   "e": "Average speed = distance / time = 150 m ÷ 10 s = 15 m/s.",
   "src": "guide"
  },
@@ -1753,12 +1751,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A stone is dropped from rest. Taking g = 9.8 m/s², its speed after 3.0 s is about:",
   "o": [
-   "44 m/s",
    "15 m/s",
-   "29 m/s",
-   "9.8 m/s"
+   "9.8 m/s",
+   "44 m/s",
+   "29 m/s"
   ],
-  "a": 2,
+  "a": 3,
   "e": "From rest, v = g·t = 9.8 × 3.0 ≈ 29 m/s. (44 m is the distance, not the speed.)",
   "src": "guide"
  },
@@ -1769,12 +1767,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Convert 72 km/h to metres per second:",
   "o": [
-   "20 m/s",
    "200 m/s",
+   "20 m/s",
    "26 m/s",
    "7.2 m/s"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Divide by 3.6: 72 ÷ 3.6 = 20 m/s.",
   "src": "guide"
  },
@@ -1785,10 +1783,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A car accelerates uniformly from rest at 4.0 m/s². Its speed after 5.0 s is:",
   "o": [
+   "10 m/s",
    "9.0 m/s",
-   "40 m/s",
    "20 m/s",
-   "10 m/s"
+   "40 m/s"
   ],
   "a": 2,
   "e": "v = a·t = 4.0 × 5.0 = 20 m/s (starting from rest).",
@@ -1801,12 +1799,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "An object moves +8 m in the first 2 s and −2 m in the next 2 s. Its average velocity over the 4 s is:",
   "o": [
-   "0 m/s",
-   "5.0 m/s",
+   "2.5 m/s",
    "1.5 m/s",
-   "2.5 m/s"
+   "5.0 m/s",
+   "0 m/s"
   ],
-  "a": 2,
+  "a": 1,
   "e": "Average velocity uses net displacement: (8 − 2) m ÷ 4 s = 6/4 = 1.5 m/s.",
   "src": "guide"
  },
@@ -1819,8 +1817,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "acceleration",
    "displacement",
-   "average velocity",
-   "instantaneous speed"
+   "instantaneous speed",
+   "average velocity"
   ],
   "a": 1,
   "e": "Area = velocity × time = displacement. The slope (not area) would give acceleration.",
@@ -1833,12 +1831,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "What net force gives a 10 kg mass an acceleration of 3.0 m/s²?",
   "o": [
-   "30 N",
    "13 N",
    "3.3 N",
+   "30 N",
    "3.0 N"
   ],
-  "a": 0,
+  "a": 2,
   "e": "F = m·a = 10 × 3.0 = 30 N.",
   "src": "guide"
  },
@@ -1849,12 +1847,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The weight of a 5.0 kg object near Earth's surface (g = 9.8 m/s²) is about:",
   "o": [
-   "49 N",
-   "9.8 N",
+   "5.0 N",
    "0.51 N",
-   "5.0 N"
+   "9.8 N",
+   "49 N"
   ],
-  "a": 0,
+  "a": 3,
   "e": "Weight = m·g = 5.0 × 9.8 = 49 N. (Mass is 5.0 kg; weight is a force.)",
   "src": "guide"
  },
@@ -1865,12 +1863,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A 1500 kg car accelerates at 2.0 m/s². The net driving force is:",
   "o": [
-   "3.0 N",
+   "3000 N",
    "750 N",
-   "1500 N",
-   "3000 N"
+   "3.0 N",
+   "1500 N"
   ],
-  "a": 3,
+  "a": 0,
   "e": "F = m·a = 1500 × 2.0 = 3000 N.",
   "src": "guide"
  },
@@ -1882,8 +1880,8 @@ window.QUIZ_QUESTIONS = [
   "t": "A constant 80 N force drives an object against drag F = −cv with c = 0.40 kg/s. The terminal speed is:",
   "o": [
    "0.005 m/s",
-   "80 m/s",
    "32 m/s",
+   "80 m/s",
    "200 m/s"
   ],
   "a": 3,
@@ -1897,12 +1895,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A 2.0 kg object feels 10 N to the right and 4.0 N to the left. Its acceleration is:",
   "o": [
-   "3.0 m/s² right",
    "5.0 m/s² right",
    "2.0 m/s² right",
+   "3.0 m/s² right",
    "7.0 m/s² right"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Net force = 10 − 4 = 6 N; a = F/m = 6 ÷ 2.0 = 3.0 m/s².",
   "src": "guide"
  },
@@ -1913,12 +1911,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Doubling the net force on a fixed mass changes its acceleration how?",
   "o": [
-   "It doubles",
-   "It is unchanged",
    "It quadruples",
+   "It is unchanged",
+   "It doubles",
    "It halves"
   ],
-  "a": 0,
+  "a": 2,
   "e": "a = F/m, so with m fixed, a is proportional to F: double F → double a.",
   "src": "guide"
  },
@@ -1929,12 +1927,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "An astronaut weighs 588 N on Earth (g = 9.8 m/s²). Their mass is:",
   "o": [
-   "6.0 kg",
    "60 kg",
-   "588 kg",
-   "5760 kg"
+   "5760 kg",
+   "6.0 kg",
+   "588 kg"
   ],
-  "a": 1,
+  "a": 0,
   "e": "Mass = weight / g = 588 ÷ 9.8 = 60 kg (and is the same everywhere).",
   "src": "guide"
  },
@@ -1945,12 +1943,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Taken to the Moon (g ≈ 1.6 m/s²), an object's mass and weight:",
   "o": [
-   "mass is unchanged, weight is smaller",
-   "both are smaller",
    "both are unchanged",
+   "both are smaller",
+   "mass is unchanged, weight is smaller",
    "mass is smaller, weight unchanged"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Mass is an intrinsic amount of matter (unchanged); weight = mg drops because g is smaller.",
   "src": "guide"
  },
@@ -1961,12 +1959,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "The kinetic energy of a 2.0 kg ball moving at 3.0 m/s is:",
   "o": [
-   "9.0 J",
-   "6.0 J",
    "3.0 J",
+   "6.0 J",
+   "9.0 J",
    "18 J"
   ],
-  "a": 0,
+  "a": 2,
   "e": "E = ½mv² = ½ × 2.0 × 3.0² = ½ × 2.0 × 9 = 9.0 J.",
   "src": "guide"
  },
@@ -1978,11 +1976,11 @@ window.QUIZ_QUESTIONS = [
   "t": "How much potential energy does a 2.0 kg book gain when lifted 1.5 m? (g = 9.8 m/s²)",
   "o": [
    "20 J",
-   "15 J",
+   "29 J",
    "3.0 J",
-   "29 J"
+   "15 J"
   ],
-  "a": 3,
+  "a": 1,
   "e": "ΔE_pot = mgh = 2.0 × 9.8 × 1.5 ≈ 29 J.",
   "src": "guide"
  },
@@ -1993,12 +1991,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A 1000 kg car travelling at 20 m/s has kinetic energy:",
   "o": [
-   "100 kJ",
+   "400 kJ",
    "20 kJ",
-   "200 kJ",
-   "400 kJ"
+   "100 kJ",
+   "200 kJ"
   ],
-  "a": 2,
+  "a": 3,
   "e": "E = ½mv² = ½ × 1000 × 400 = 200 000 J = 200 kJ.",
   "src": "guide"
  },
@@ -2009,10 +2007,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A ball dropped from 20 m hits the ground at about (g = 9.8, ignoring air):",
   "o": [
-   "40 m/s",
+   "31 m/s",
    "14 m/s",
    "20 m/s",
-   "31 m/s"
+   "40 m/s"
   ],
   "a": 2,
   "e": "v = √(2gh) = √(2 × 9.8 × 20) = √392 ≈ 19.8 ≈ 20 m/s.",
@@ -2025,12 +2023,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "How much work lifts a 10 kg box 2.0 m at steady speed? (g = 9.8 m/s²)",
   "o": [
-   "20 J",
-   "98 J",
    "196 J",
+   "98 J",
+   "20 J",
    "2.0 J"
   ],
-  "a": 2,
+  "a": 0,
   "e": "W = mgh = 10 × 9.8 × 2.0 = 196 J (work against gravity).",
   "src": "guide"
  },
@@ -2041,12 +2039,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "A ball is thrown straight up at 10 m/s. It rises to a height of about (g = 9.8):",
   "o": [
-   "10 m",
    "5.1 m",
-   "2.5 m",
-   "1.0 m"
+   "10 m",
+   "1.0 m",
+   "2.5 m"
   ],
-  "a": 1,
+  "a": 0,
   "e": "½mv² = mgh → h = v²/2g = 100 ÷ 19.6 ≈ 5.1 m.",
   "src": "guide"
  },
@@ -2057,12 +2055,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "If a car's speed triples, its kinetic energy becomes:",
   "o": [
-   "unchanged",
    "9 times as large",
-   "3 times as large",
-   "6 times as large"
+   "unchanged",
+   "6 times as large",
+   "3 times as large"
   ],
-  "a": 1,
+  "a": 0,
   "e": "E ∝ v², so ×3 speed gives ×3² = ×9 energy.",
   "src": "guide"
  },
@@ -2073,12 +2071,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "A force does the most work on a moving object when it points:",
   "o": [
+   "along the direction of motion",
    "at right angles to motion",
    "opposite to the motion",
-   "at 45° to the motion",
-   "along the direction of motion"
+   "at 45° to the motion"
   ],
-  "a": 3,
+  "a": 0,
   "e": "W = F·d·cosθ is largest at θ = 0 (force along the motion); zero at 90°.",
   "src": "guide"
  },
@@ -2089,12 +2087,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "The momentum of a 3.0 kg object moving at 4.0 m/s is:",
   "o": [
-   "1.3 kg·m/s",
-   "7.0 kg·m/s",
+   "24 kg·m/s",
    "12 kg·m/s",
-   "24 kg·m/s"
+   "1.3 kg·m/s",
+   "7.0 kg·m/s"
   ],
-  "a": 2,
+  "a": 1,
   "e": "p = m·v = 3.0 × 4.0 = 12 kg·m/s.",
   "src": "guide"
  },
@@ -2106,9 +2104,9 @@ window.QUIZ_QUESTIONS = [
   "t": "A 2.0 kg cart at 5.0 m/s hits and sticks to a 3.0 kg cart at rest. Their common speed is:",
   "o": [
    "2.0 m/s",
+   "2.5 m/s",
    "1.0 m/s",
-   "5.0 m/s",
-   "2.5 m/s"
+   "5.0 m/s"
   ],
   "a": 0,
   "e": "Momentum: (2.0 × 5.0) = (2.0 + 3.0)·v' → v' = 10 ÷ 5 = 2.0 m/s.",
@@ -2121,12 +2119,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A 0.10 kg ball hits a wall at 5.0 m/s and bounces straight back at 5.0 m/s. Its momentum change has magnitude:",
   "o": [
-   "0.25 kg·m/s",
+   "1.0 kg·m/s",
    "0.50 kg·m/s",
-   "0 kg·m/s",
-   "1.0 kg·m/s"
+   "0.25 kg·m/s",
+   "0 kg·m/s"
   ],
-  "a": 3,
+  "a": 0,
   "e": "Δp = m(v_f − v_i) = 0.10(−5 − 5) = −1.0; magnitude 1.0 kg·m/s. (Reversal doubles it.)",
   "src": "guide"
  },
@@ -2138,11 +2136,11 @@ window.QUIZ_QUESTIONS = [
   "t": "A 5.0 kg rifle fires a 10 g (0.010 kg) bullet at 500 m/s. The rifle's recoil speed is:",
   "o": [
    "2.0 m/s",
-   "5.0 m/s",
    "1.0 m/s",
-   "0.50 m/s"
+   "0.50 m/s",
+   "5.0 m/s"
   ],
-  "a": 2,
+  "a": 1,
   "e": "V_R = (m_B/m_R)·v_B = (0.010 ÷ 5.0) × 500 = 1.0 m/s (backwards).",
   "src": "guide"
  },
@@ -2153,12 +2151,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A 1500 kg car at +10 m/s and a 1000 kg car at −15 m/s. The total momentum is:",
   "o": [
-   "0 kg·m/s",
    "15 000 kg·m/s",
-   "30 000 kg·m/s",
-   "−5000 kg·m/s"
+   "0 kg·m/s",
+   "−5000 kg·m/s",
+   "30 000 kg·m/s"
   ],
-  "a": 0,
+  "a": 1,
   "e": "P = 1500(+10) + 1000(−15) = 15 000 − 15 000 = 0.",
   "src": "guide"
  },
@@ -2171,8 +2169,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "momentum is conserved but the most kinetic energy is lost",
    "both momentum and kinetic energy are conserved",
-   "kinetic energy is conserved but momentum is not",
-   "neither momentum nor kinetic energy is conserved"
+   "neither momentum nor kinetic energy is conserved",
+   "kinetic energy is conserved but momentum is not"
   ],
   "a": 0,
   "e": "Momentum is always conserved with no external force; sticking together loses the maximum possible kinetic energy.",
@@ -2186,11 +2184,11 @@ window.QUIZ_QUESTIONS = [
   "t": "An elastic head-on collision: a 4.0 m/s ball strikes an identical stationary ball. Afterward their speeds are:",
   "o": [
    "4.0 and 4.0 m/s",
-   "0 and 4.0 m/s",
    "2.0 and 2.0 m/s",
+   "0 and 4.0 m/s",
    "−4.0 and 8.0 m/s"
   ],
-  "a": 1,
+  "a": 2,
   "e": "Equal masses exchange velocities, so the incoming ball stops and the other moves off at 4.0 m/s.",
   "src": "guide"
  },
@@ -2201,12 +2199,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A 0.50 kg ball moves at 6.0 m/s toward a stationary 1.5 kg ball. The system's total momentum is:",
   "o": [
-   "9.0 kg·m/s",
    "12 kg·m/s",
-   "3.0 kg·m/s",
-   "1.0 kg·m/s"
+   "1.0 kg·m/s",
+   "9.0 kg·m/s",
+   "3.0 kg·m/s"
   ],
-  "a": 2,
+  "a": 3,
   "e": "Only the moving ball has momentum: p = 0.50 × 6.0 = 3.0 kg·m/s.",
   "src": "guide"
  },
@@ -2217,12 +2215,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "A point 0.50 m from the axis rotates at ω = 4.0 rad/s. Its linear speed is:",
   "o": [
-   "8.0 m/s",
+   "2.0 m/s",
    "0.50 m/s",
-   "4.0 m/s",
-   "2.0 m/s"
+   "8.0 m/s",
+   "4.0 m/s"
   ],
-  "a": 3,
+  "a": 0,
   "e": "v = ω·r = 4.0 × 0.50 = 2.0 m/s.",
   "src": "guide"
  },
@@ -2233,9 +2231,9 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The moment of inertia of a 2.0 kg point mass 3.0 m from the axis is:",
   "o": [
-   "6.0 kg·m²",
    "36 kg·m²",
    "12 kg·m²",
+   "6.0 kg·m²",
    "18 kg·m²"
   ],
   "a": 3,
@@ -2249,12 +2247,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A wheel with I = 0.20 kg·m² spins at ω = 10 rad/s. Its rotational kinetic energy is:",
   "o": [
-   "10 J",
-   "1.0 J",
    "20 J",
-   "2.0 J"
+   "2.0 J",
+   "1.0 J",
+   "10 J"
   ],
-  "a": 0,
+  "a": 3,
   "e": "E = ½Iω² = ½ × 0.20 × 10² = ½ × 0.20 × 100 = 10 J.",
   "src": "guide"
  },
@@ -2266,11 +2264,11 @@ window.QUIZ_QUESTIONS = [
   "t": "A skater with I = 4.0 kg·m² spins at 2.0 rad/s, then pulls in to I = 2.0 kg·m². Her new angular velocity is:",
   "o": [
    "2.0 rad/s",
-   "4.0 rad/s",
    "8.0 rad/s",
-   "1.0 rad/s"
+   "1.0 rad/s",
+   "4.0 rad/s"
   ],
-  "a": 1,
+  "a": 3,
   "e": "L = Iω is conserved: 4.0 × 2.0 = 2.0 × ω' → ω' = 8 ÷ 2 = 4.0 rad/s.",
   "src": "guide"
  },
@@ -2282,11 +2280,11 @@ window.QUIZ_QUESTIONS = [
   "t": "Angular momentum L = Iω is conserved whenever there is no net external:",
   "o": [
    "force",
-   "velocity",
+   "torque",
    "mass",
-   "torque"
+   "velocity"
   ],
-  "a": 3,
+  "a": 1,
   "e": "Since τ = dL/dt, zero net torque keeps L constant. (Zero net force conserves linear momentum.)",
   "src": "guide"
  },
@@ -2297,12 +2295,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A spring oscillator with k = 100 N/m and m = 4.0 kg has angular frequency:",
   "o": [
-   "0.40 rad/s",
-   "25 rad/s",
    "5.0 rad/s",
-   "10 rad/s"
+   "0.40 rad/s",
+   "10 rad/s",
+   "25 rad/s"
   ],
-  "a": 2,
+  "a": 0,
   "e": "ω = √(k/m) = √(100/4.0) = √25 = 5.0 rad/s.",
   "src": "guide"
  },
@@ -2313,12 +2311,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "An oscillator with ω = 2π rad/s has a period of:",
   "o": [
-   "1.0 s",
    "2.0 s",
    "6.3 s",
-   "0.50 s"
+   "0.50 s",
+   "1.0 s"
   ],
-  "a": 0,
+  "a": 3,
   "e": "T = 2π/ω = 2π ÷ 2π = 1.0 s.",
   "src": "guide"
  },
@@ -2329,12 +2327,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "An oscillation completes 20 cycles in 5.0 s. Its frequency is:",
   "o": [
-   "20 Hz",
+   "4.0 Hz",
    "100 Hz",
    "0.25 Hz",
-   "4.0 Hz"
+   "20 Hz"
   ],
-  "a": 3,
+  "a": 0,
   "e": "f = cycles / time = 20 ÷ 5.0 = 4.0 Hz.",
   "src": "guide"
  },
@@ -2345,12 +2343,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "To double the natural frequency of a mass–spring system, the spring constant k must be:",
   "o": [
-   "quadrupled",
-   "halved",
    "doubled",
-   "unchanged"
+   "unchanged",
+   "quadrupled",
+   "halved"
   ],
-  "a": 0,
+  "a": 2,
   "e": "ω = √(k/m) ∝ √k, so doubling ω needs k × 2² = 4× stiffer.",
   "src": "guide"
  },
@@ -2361,12 +2359,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Increasing the mass on a spring (k fixed) makes the oscillation:",
   "o": [
+   "faster, with a higher frequency",
    "stop completely",
    "slower, with a lower frequency",
-   "faster, with a higher frequency",
    "exactly the same"
   ],
-  "a": 1,
+  "a": 2,
   "e": "ω = √(k/m) decreases as m grows, so the oscillation slows down.",
   "src": "guide"
  },
@@ -2377,12 +2375,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "An oscillator has period T = 0.50 s. Its frequency and angular frequency are:",
   "o": [
+   "f = 4.0 Hz, ω ≈ 25 rad/s",
    "f = 2.0 Hz, ω ≈ 4.0 rad/s",
    "f = 2.0 Hz, ω ≈ 12.6 rad/s",
-   "f = 0.5 Hz, ω ≈ 3.1 rad/s",
-   "f = 4.0 Hz, ω ≈ 25 rad/s"
+   "f = 0.5 Hz, ω ≈ 3.1 rad/s"
   ],
-  "a": 1,
+  "a": 2,
   "e": "f = 1/T = 2.0 Hz; ω = 2πf = 2π × 2.0 ≈ 12.6 rad/s.",
   "src": "guide"
  },
@@ -2393,10 +2391,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A structure is most at risk of large oscillations when a periodic force matches its:",
   "o": [
-   "damping coefficient",
-   "natural frequency",
    "total mass",
-   "maximum amplitude"
+   "natural frequency",
+   "maximum amplitude",
+   "damping coefficient"
   ],
   "a": 1,
   "e": "Resonance occurs when the driving frequency equals the natural frequency ω₀, building amplitude.",
@@ -2409,12 +2407,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "easy",
   "t": "A wave has wavelength 2.0 m and frequency 50 Hz. Its speed is:",
   "o": [
-   "100 m/s",
    "52 m/s",
-   "0.04 m/s",
-   "25 m/s"
+   "100 m/s",
+   "25 m/s",
+   "0.04 m/s"
   ],
-  "a": 0,
+  "a": 1,
   "e": "v = λ·f = 2.0 × 50 = 100 m/s.",
   "src": "guide"
  },
@@ -2425,8 +2423,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Light (c = 3×10⁸ m/s) of frequency 5×10¹⁴ Hz has a wavelength of:",
   "o": [
-   "150 nm",
    "500 nm",
+   "150 nm",
    "600 nm",
    "60 nm"
   ],
@@ -2441,12 +2439,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A string fixed at both ends (L = 1.0 m) carries waves at 200 m/s. Its fundamental frequency is:",
   "o": [
-   "50 Hz",
-   "400 Hz",
    "200 Hz",
-   "100 Hz"
+   "400 Hz",
+   "100 Hz",
+   "50 Hz"
   ],
-  "a": 3,
+  "a": 2,
   "e": "f₁ = v/2L = 200 ÷ 2.0 = 100 Hz.",
   "src": "guide"
  },
@@ -2457,8 +2455,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "For that same string (L = 1.0 m, v = 200 m/s), the third harmonic (n = 3) has frequency:",
   "o": [
-   "100 Hz",
    "150 Hz",
+   "100 Hz",
    "600 Hz",
    "300 Hz"
   ],
@@ -2475,8 +2473,8 @@ window.QUIZ_QUESTIONS = [
   "o": [
    "0.02 Hz",
    "50 Hz",
-   "20 Hz",
-   "5.0 Hz"
+   "5.0 Hz",
+   "20 Hz"
   ],
   "a": 1,
   "e": "f = 1/T = 1 ÷ 0.020 = 50 Hz.",
@@ -2489,12 +2487,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "A wave speeds up entering a new medium while its frequency stays fixed. Its wavelength:",
   "o": [
-   "stays the same",
-   "decreases",
    "increases",
+   "decreases",
+   "stays the same",
    "drops to zero"
   ],
-  "a": 2,
+  "a": 0,
   "e": "v = λf with f fixed: if v rises, λ must rise too.",
   "src": "guide"
  },
@@ -2505,12 +2503,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "Doubling a wave's amplitude changes the energy it carries by a factor of:",
   "o": [
-   "4",
    "1 (unchanged)",
    "2",
-   "8"
+   "8",
+   "4"
   ],
-  "a": 0,
+  "a": 3,
   "e": "Wave energy ∝ amplitude², so ×2 amplitude gives ×4 energy.",
   "src": "guide"
  },
@@ -2521,9 +2519,9 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "An object at room temperature (T ≈ 290 K) emits most strongly near (b = 2.9×10⁻³ m·K):",
   "o": [
-   "100 μm",
-   "0.5 μm (visible)",
    "1 nm",
+   "0.5 μm (visible)",
+   "100 μm",
    "10 μm (infrared)"
   ],
   "a": 3,
@@ -2537,12 +2535,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "A star's spectrum peaks at 290 nm. Its surface temperature is about (b = 2.9×10⁻³ m·K):",
   "o": [
+   "10 000 K",
    "290 K",
-   "1000 K",
    "5800 K",
-   "10 000 K"
+   "1000 K"
   ],
-  "a": 3,
+  "a": 0,
   "e": "T = b/λ_max = 2.9×10⁻³ ÷ 290×10⁻⁹ = 1.0×10⁴ K.",
   "src": "guide"
  },
@@ -2553,12 +2551,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The energy of the n = 2 level of hydrogen (E₁ = −13.6 eV) is:",
   "o": [
+   "−1.5 eV",
    "−3.4 eV",
    "−6.8 eV",
-   "−1.5 eV",
    "−13.6 eV"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Eₙ = −13.6/n² = −13.6 ÷ 4 = −3.4 eV.",
   "src": "guide"
  },
@@ -2569,10 +2567,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "The energy of the n = 3 level of hydrogen is:",
   "o": [
-   "−3.40 eV",
+   "−4.53 eV",
    "−1.51 eV",
-   "−13.6 eV",
-   "−4.53 eV"
+   "−3.40 eV",
+   "−13.6 eV"
   ],
   "a": 1,
   "e": "Eₙ = −13.6/n² = −13.6 ÷ 9 ≈ −1.51 eV.",
@@ -2585,12 +2583,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "An electron drops from n = 2 to n = 1 in hydrogen. The emitted photon's energy is:",
   "o": [
-   "13.6 eV",
    "3.4 eV",
    "1.9 eV",
-   "10.2 eV"
+   "10.2 eV",
+   "13.6 eV"
   ],
-  "a": 3,
+  "a": 2,
   "e": "hf = E₂ − E₁ = (−3.4) − (−13.6) = 10.2 eV.",
   "src": "guide"
  },
@@ -2601,12 +2599,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "As a black body gets hotter, its total emitted power and its peak wavelength:",
   "o": [
-   "power rises and the peak shifts shorter",
    "power falls and the peak shifts shorter",
+   "power rises and the peak shifts shorter",
    "power rises and the peak shifts longer",
    "both stay the same"
   ],
-  "a": 0,
+  "a": 1,
   "e": "Hotter bodies emit more total power and peak at shorter (bluer) wavelengths (Wien's law).",
   "src": "guide"
  },
@@ -2617,12 +2615,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "A proton and an electron move at the same speed. Compared with the electron, the proton's de Broglie wavelength is:",
   "o": [
+   "exactly double",
    "much shorter",
-   "much longer",
    "exactly the same",
-   "exactly double"
+   "much longer"
   ],
-  "a": 0,
+  "a": 1,
   "e": "λ = h/(mv): the proton is ~1800× heavier, so at equal speed its wavelength is far shorter.",
   "src": "guide"
  },
@@ -2633,10 +2631,10 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Doubling a particle's speed changes its de Broglie wavelength by a factor of:",
   "o": [
-   "one (unchanged)",
+   "two",
    "one half",
-   "four",
-   "two"
+   "one (unchanged)",
+   "four"
   ],
   "a": 1,
   "e": "λ = h/(mv) ∝ 1/v, so doubling v halves the wavelength.",
@@ -2649,12 +2647,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "An electron's position is known to Δx = 2.0×10⁻¹⁰ m. The minimum uncertainty in momentum is (ℏ = 1.05×10⁻³⁴ J·s):",
   "o": [
-   "2.6×10⁻¹⁰ kg·m/s",
    "5.3×10⁻²⁵ kg·m/s",
    "2.6×10⁻²⁵ kg·m/s",
-   "1.3×10⁻²⁴ kg·m/s"
+   "1.3×10⁻²⁴ kg·m/s",
+   "2.6×10⁻¹⁰ kg·m/s"
   ],
-  "a": 2,
+  "a": 1,
   "e": "Δp ≥ ℏ/(2Δx) = 1.05×10⁻³⁴ ÷ (4.0×10⁻¹⁰) ≈ 2.6×10⁻²⁵ kg·m/s.",
   "src": "guide"
  },
@@ -2665,12 +2663,12 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "The total probability ∫|Ψ|²dx over all space must equal:",
   "o": [
+   "0",
    "ℏ",
-   "1",
    "the particle's energy",
-   "0"
+   "1"
   ],
-  "a": 1,
+  "a": 3,
   "e": "Normalization: the particle is somewhere with certainty, so the probabilities sum to 1.",
   "src": "guide"
  },
@@ -2681,8 +2679,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "medium",
   "t": "Which pair of quantities can NOT both be measured exactly at the same time?",
   "o": [
-   "mass and speed",
    "energy and charge",
+   "mass and speed",
    "position and momentum",
    "force and time"
   ],
@@ -2697,8 +2695,8 @@ window.QUIZ_QUESTIONS = [
   "diff": "hard",
   "t": "For a Hermitian operator, the expectation value ⟨Â⟩ is guaranteed to be:",
   "o": [
-   "an imaginary number",
    "always negative",
+   "an imaginary number",
    "a real number",
    "always zero"
   ],
@@ -2714,8 +2712,8 @@ window.QUIZ_QUESTIONS = [
   "t": "If two operators commute ([Â,B̂] = 0), then their observables:",
   "o": [
    "must both equal zero",
-   "always violate uncertainty",
    "can never be measured at all",
+   "always violate uncertainty",
    "can be known exactly at the same time"
   ],
   "a": 3,
@@ -2744,10 +2742,10 @@ window.QUIZ_QUESTIONS = [
   "src": "exam",
   "t": "A force…",
   "o": [
-   "changes an object's state of motion.",
-   "is linear in an object's speed."
+   "is linear in an object's speed.",
+   "changes an object's state of motion."
   ],
-  "a": 0,
+  "a": 1,
   "e": "A force is anything that changes an object's state of motion. Only drag happens to be (roughly) linear in speed."
  },
  {
@@ -2772,11 +2770,11 @@ window.QUIZ_QUESTIONS = [
   "src": "exam",
   "t": "Newton's laws…",
   "o": [
+   "are integration techniques.",
    "relate force and acceleration.",
-   "apply everywhere and always.",
-   "are integration techniques."
+   "apply everywhere and always."
   ],
-  "a": 0,
+  "a": 1,
   "e": "They link force and acceleration. They are not universal — they fail near light speed and in accelerating frames."
  },
  {
@@ -2787,10 +2785,10 @@ window.QUIZ_QUESTIONS = [
   "src": "exam",
   "t": "Conservation laws apply to…",
   "o": [
-   "velocity.",
-   "mass."
+   "mass.",
+   "velocity."
   ],
-  "a": 1,
+  "a": 0,
   "e": "Mass (like energy, momentum, charge) is conserved. Velocity is not a conserved quantity."
  },
  {
@@ -2801,10 +2799,10 @@ window.QUIZ_QUESTIONS = [
   "src": "exam",
   "t": "When walking through a train, for someone outside…",
   "o": [
-   "the person inside gets accelerated.",
-   "your's and the train's speed add up."
+   "your's and the train's speed add up.",
+   "the person inside gets accelerated."
   ],
-  "a": 1,
+  "a": 0,
   "e": "Galilean velocity addition: ground speed = train speed + walking speed. Walking at steady speed involves no acceleration."
  },
  {
@@ -2871,10 +2869,10 @@ window.QUIZ_QUESTIONS = [
   "src": "exam",
   "t": "Elastic collisions conserve…",
   "o": [
-   "the total energy.",
-   "kinetic energy."
+   "kinetic energy.",
+   "the total energy."
   ],
-  "a": 1,
+  "a": 0,
   "e": "What defines an elastic collision is that kinetic energy is conserved. Total energy is conserved in every collision, so it doesn't distinguish them."
  },
  {
@@ -2913,10 +2911,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "A displacement…",
   "o": [
-   "can be negative.",
-   "is always positive."
+   "is always positive.",
+   "can be negative."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Displacement is a vector and carries a sign; distance is the non-negative one."
  },
  {
@@ -2927,10 +2925,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "In a vacuum, a heavy and a light object dropped together…",
   "o": [
-   "land at the same time.",
-   "land with the heavy one first."
+   "land with the heavy one first.",
+   "land at the same time."
   ],
-  "a": 0,
+  "a": 1,
   "e": "The mass cancels in a = g, so both fall identically when there is no air resistance."
  },
  {
@@ -2941,10 +2939,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Average speed…",
   "o": [
-   "is distance divided by time.",
-   "can be negative."
+   "can be negative.",
+   "is distance divided by time."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Speed is a non-negative scalar (distance/time); only velocity carries a sign."
  },
  {
@@ -2955,11 +2953,11 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "A quantity with both size and direction is…",
   "o": [
-   "a scalar.",
    "a unit.",
-   "a vector."
+   "a vector.",
+   "a scalar."
   ],
-  "a": 2,
+  "a": 1,
   "e": "Vectors (position, velocity, force) have direction; scalars (mass, speed, energy) do not."
  },
  {
@@ -2970,10 +2968,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Newton's third-law force pairs…",
   "o": [
-   "act on two different bodies.",
-   "act on the same body."
+   "act on the same body.",
+   "act on two different bodies."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Action and reaction are equal and opposite but always act on different objects, so they never cancel on one body."
  },
  {
@@ -2984,10 +2982,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Mass…",
   "o": [
-   "is the same thing as weight.",
-   "measures an object's inertia."
+   "measures an object's inertia.",
+   "is the same thing as weight."
   ],
-  "a": 1,
+  "a": 0,
   "e": "Mass measures resistance to acceleration; weight is the gravitational force mg on that mass."
  },
  {
@@ -3026,10 +3024,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Terminal velocity is reached when…",
   "o": [
-   "drag balances the driving force.",
-   "the object stops moving."
+   "the object stops moving.",
+   "drag balances the driving force."
   ],
-  "a": 0,
+  "a": 1,
   "e": "At terminal velocity the net force is zero (drag cancels gravity/drive), so the speed stays constant — not zero."
  },
  {
@@ -3054,10 +3052,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "A force does work only when…",
   "o": [
-   "it acts along the motion.",
-   "it is applied to an object."
+   "it is applied to an object.",
+   "it acts along the motion."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Work uses the component of force along the displacement; a perpendicular force does zero work."
  },
  {
@@ -3082,10 +3080,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Friction…",
   "o": [
-   "dissipates energy as heat.",
-   "conserves mechanical energy."
+   "conserves mechanical energy.",
+   "dissipates energy as heat."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Friction is non-conservative; it converts mechanical energy into heat."
  },
  {
@@ -3096,10 +3094,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Total mechanical energy is conserved when…",
   "o": [
-   "any forces at all act.",
-   "only conservative forces act."
+   "only conservative forces act.",
+   "any forces at all act."
   ],
-  "a": 1,
+  "a": 0,
   "e": "With non-conservative forces (friction, drag) present, mechanical energy is lost to heat."
  },
  {
@@ -3138,10 +3136,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "In an inelastic collision…",
   "o": [
-   "momentum is lost.",
-   "kinetic energy is lost."
+   "kinetic energy is lost.",
+   "momentum is lost."
   ],
-  "a": 1,
+  "a": 0,
   "e": "Momentum is always conserved (no external force); the inelastic case loses kinetic energy to heat and deformation."
  },
  {
@@ -3222,10 +3220,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "A larger moment of inertia means it is…",
   "o": [
-   "harder to change the rotation.",
-   "easier to spin up quickly."
+   "easier to spin up quickly.",
+   "harder to change the rotation."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Moment of inertia is rotational 'mass' — bigger I resists changes in spin."
  },
  {
@@ -3236,10 +3234,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "On a rotating disk, a point farther from the axis has…",
   "o": [
-   "a higher angular speed.",
-   "a higher linear speed."
+   "a higher linear speed.",
+   "a higher angular speed."
   ],
-  "a": 1,
+  "a": 0,
   "e": "All points share the same ω, but v = ωr grows with distance from the axis."
  },
  {
@@ -3278,10 +3276,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Resonance occurs when the driving frequency…",
   "o": [
-   "matches the natural frequency.",
-   "is far above the natural frequency."
+   "is far above the natural frequency.",
+   "matches the natural frequency."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Driving at ω = ω₀ pumps energy in step each cycle, so the amplitude builds up."
  },
  {
@@ -3292,10 +3290,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "In simple harmonic motion, the acceleration is…",
   "o": [
-   "constant in time.",
-   "proportional to minus the displacement."
+   "proportional to minus the displacement.",
+   "constant in time."
   ],
-  "a": 1,
+  "a": 0,
   "e": "m·z̈ = −kz: acceleration points back toward equilibrium, proportional to −z."
  },
  {
@@ -3334,10 +3332,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Sound in air is…",
   "o": [
-   "a transverse wave.",
-   "a longitudinal wave."
+   "a longitudinal wave.",
+   "a transverse wave."
   ],
-  "a": 1,
+  "a": 0,
   "e": "Air is compressed and rarefied along the travel direction — longitudinal."
  },
  {
@@ -3348,10 +3346,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "At fixed wave speed, raising the frequency makes the wavelength…",
   "o": [
-   "longer.",
-   "shorter."
+   "shorter.",
+   "longer."
   ],
-  "a": 1,
+  "a": 0,
   "e": "v = λf is fixed by the medium, so higher f forces shorter λ."
  },
  {
@@ -3390,10 +3388,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "The energy carried by a wave scales with…",
   "o": [
-   "the amplitude squared.",
-   "the amplitude."
+   "the amplitude.",
+   "the amplitude squared."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Power ∝ A², so doubling the amplitude carries four times the energy."
  },
  {
@@ -3432,10 +3430,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "The Bohr energy levels of hydrogen are…",
   "o": [
-   "negative, because the electron is bound.",
-   "positive and freely chosen."
+   "positive and freely chosen.",
+   "negative, because the electron is bound."
   ],
-  "a": 0,
+  "a": 1,
   "e": "Eₙ = −13.6/n² eV; the negative sign means the electron is bound (E = 0 is a free electron)."
  },
  {
@@ -3475,8 +3473,8 @@ window.QUIZ_QUESTIONS = [
   "t": "In the double-slit experiment, a single electron…",
   "o": [
    "interferes with itself.",
-   "collides with other electrons.",
-   "is split into two electrons."
+   "is split into two electrons.",
+   "collides with other electrons."
   ],
   "a": 0,
   "e": "Even one electron at a time builds an interference pattern, so it is delocalized and passes through both slits."
@@ -3489,10 +3487,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "The square of the wave function gives…",
   "o": [
-   "the particle's energy.",
-   "a probability density."
+   "a probability density.",
+   "the particle's energy."
   ],
-  "a": 1,
+  "a": 0,
   "e": "|Ψ|² is the probability per unit length (or volume) of finding the particle."
  },
  {
@@ -3517,10 +3515,10 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "Position and momentum…",
   "o": [
-   "can both be measured exactly together.",
-   "cannot both be known exactly at once."
+   "cannot both be known exactly at once.",
+   "can both be measured exactly together."
   ],
-  "a": 1,
+  "a": 0,
   "e": "Δx·Δp ≥ ℏ/2: pinning one down perfectly makes the other completely uncertain."
  },
  {
@@ -3545,10 +3543,298 @@ window.QUIZ_QUESTIONS = [
   "src": "style",
   "t": "The total probability of finding the particle anywhere equals…",
   "o": [
-   "one.",
-   "zero."
+   "zero.",
+   "one."
+  ],
+  "a": 1,
+  "e": "∫|Ψ|²dx = 1 — the particle is certainly somewhere."
+ },
+ {
+  "id": "qm-016",
+  "cat": "qm",
+  "topic": "Schrödinger equation",
+  "diff": "medium",
+  "src": "guide",
+  "t": "The time-independent Schrödinger equation Ĥψ = Eψ is, mathematically, an example of:",
+  "o": [
+   "a wave-speed formula",
+   "an eigenvalue equation",
+   "a conservation law",
+   "a normalization condition"
+  ],
+  "a": 1,
+  "e": "Ĥψ = Eψ has solutions only for special E (eigenvalues) and matching ψ (eigenfunctions) — those E are the allowed energies."
+ },
+ {
+  "id": "qm-017",
+  "cat": "qm",
+  "topic": "Schrödinger equation",
+  "diff": "medium",
+  "src": "guide",
+  "t": "In the Hamiltonian Ĥ = p̂²/2m + V(x), the term p̂²/2m represents the:",
+  "o": [
+   "total energy",
+   "rest energy",
+   "potential energy",
+   "kinetic energy"
+  ],
+  "a": 3,
+  "e": "p̂²/2m is the kinetic-energy operator; V(x) is the potential energy; together they give the total energy Ĥ."
+ },
+ {
+  "id": "qm-018",
+  "cat": "qm",
+  "topic": "Schrödinger equation",
+  "diff": "medium",
+  "src": "guide",
+  "t": "Solving the Schrödinger equation for a given potential V(x) yields:",
+  "o": [
+   "the classical trajectory",
+   "only the particle's speed",
+   "the allowed energies and their wavefunctions",
+   "the value of Planck's constant"
+  ],
+  "a": 2,
+  "e": "The boundary conditions pick out a discrete set of allowed energies E and the wave functions ψ that go with them."
+ },
+ {
+  "id": "qm-019",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "easy",
+  "src": "guide",
+  "t": "For a particle in an infinite 1D box, the allowed energies scale with the quantum number n as:",
+  "o": [
+   "1/n",
+   "√n",
+   "n²",
+   "n"
+  ],
+  "a": 2,
+  "e": "E_n = (ℏ²π²/2mL²)·n², so the energy grows with n²."
+ },
+ {
+  "id": "qm-020",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "medium",
+  "src": "guide",
+  "t": "Compared with the ground state (n=1), the n=2 level of an infinite box has an energy that is:",
+  "o": [
+   "the same",
+   "eight times larger",
+   "four times larger",
+   "twice as large"
+  ],
+  "a": 2,
+  "e": "E_n ∝ n², so E₂/E₁ = 2² = 4."
+ },
+ {
+  "id": "qm-021",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "hard",
+  "src": "guide",
+  "t": "An electron in a box has ground-state energy E₁. The energy of the n=3 state is:",
+  "o": [
+   "9E₁",
+   "E₁/9",
+   "6E₁",
+   "3E₁"
   ],
   "a": 0,
-  "e": "∫|Ψ|²dx = 1 — the particle is certainly somewhere."
+  "e": "E_n ∝ n², so E₃ = 3²E₁ = 9E₁."
+ },
+ {
+  "id": "qm-022",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "medium",
+  "src": "guide",
+  "t": "The lowest possible energy of a particle confined to a box is:",
+  "o": [
+   "greater than zero",
+   "infinite",
+   "exactly zero",
+   "negative"
+  ],
+  "a": 0,
+  "e": "The n=1 level E₁ ≠ 0: a confined quantum particle always has a non-zero 'zero-point' energy."
+ },
+ {
+  "id": "qm-023",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "medium",
+  "src": "guide",
+  "t": "Squeezing a particle into a smaller box (smaller L) makes its energy levels:",
+  "o": [
+   "exactly zero",
+   "unchanged",
+   "higher",
+   "lower"
+  ],
+  "a": 2,
+  "e": "E_n ∝ 1/L², so a smaller box raises every level — an echo of the uncertainty principle."
+ },
+ {
+  "id": "qm-024",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "easy",
+  "src": "guide",
+  "t": "At the rigid walls of an infinite square well, the wavefunction must be:",
+  "o": [
+   "negative",
+   "infinite",
+   "zero",
+   "a maximum"
+  ],
+  "a": 2,
+  "e": "The infinite walls force ψ(0) = ψ(L) = 0 — the same node condition as a string fixed at both ends."
+ },
+ {
+  "id": "qm-025",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "hard",
+  "src": "guide",
+  "t": "As the box width L grows without limit (L → ∞), the energy levels:",
+  "o": [
+   "all drop to exactly zero",
+   "become negative",
+   "merge into a continuum, so quantization disappears",
+   "spread further and further apart"
+  ],
+  "a": 2,
+  "e": "The spacing E_n − E_m → 0 as L → ∞, recovering the classical free particle with any energy."
+ },
+ {
+  "id": "qm-026",
+  "cat": "qm",
+  "topic": "Finite well",
+  "diff": "medium",
+  "src": "guide",
+  "t": "In a finite potential well, just outside the well the wavefunction:",
+  "o": [
+   "is exactly zero everywhere",
+   "decays exponentially",
+   "stays perfectly constant",
+   "keeps oscillating forever"
+  ],
+  "a": 1,
+  "e": "Outside, ψ ~ e^(−qx): it doesn't vanish at the wall but decays exponentially into the barrier."
+ },
+ {
+  "id": "qm-027",
+  "cat": "qm",
+  "topic": "Finite well",
+  "diff": "medium",
+  "src": "guide",
+  "t": "Finding a particle in a region where its energy E is below the potential U (classically forbidden) is called:",
+  "o": [
+   "quantum tunnelling",
+   "resonance",
+   "refraction",
+   "diffraction"
+  ],
+  "a": 0,
+  "e": "The wavefunction leaks past the walls, giving a non-zero probability of being in the classically forbidden region — tunnelling."
+ },
+ {
+  "id": "qm-028",
+  "cat": "qm",
+  "topic": "Finite well",
+  "diff": "hard",
+  "src": "guide",
+  "t": "Compared with the infinite square well, a finite well has:",
+  "o": [
+   "infinitely many bound states too",
+   "exactly one level always at zero",
+   "no bound states at all",
+   "only a finite number of bound states"
+  ],
+  "a": 3,
+  "e": "Because the walls are finite, only a limited number of states have E < U; the infinite well has an endless ladder."
+ },
+ {
+  "id": "qm-029",
+  "cat": "qm",
+  "topic": "Finite well",
+  "diff": "hard",
+  "src": "guide",
+  "t": "In the finite well, the allowed energies are obtained from:",
+  "o": [
+   "a simple linear equation",
+   "Newton's second law",
+   "the formula E_n ∝ n² exactly",
+   "a transcendental equation solved numerically"
+  ],
+  "a": 3,
+  "e": "Matching ψ and ψ′ at both walls gives tan(kL) = 2qk/(k²−q²), which can only be solved numerically or graphically."
+ },
+ {
+  "id": "qm-030",
+  "cat": "qm",
+  "topic": "Finite well",
+  "diff": "hard",
+  "src": "guide",
+  "t": "Outside a finite well the decay constant is q = √(2m(U−E)/ℏ²). The tail decays faster (less tunnelling) when:",
+  "o": [
+   "E is very close to U",
+   "the particle's mass is smaller",
+   "the well is made wider",
+   "the particle is more deeply bound (U − E is larger)"
+  ],
+  "a": 3,
+  "e": "A larger U − E gives a larger q, so e^(−qx) decays more steeply and the particle leaks out less."
+ },
+ {
+  "id": "qm-031",
+  "cat": "qm",
+  "topic": "Finite well",
+  "diff": "medium",
+  "src": "guide",
+  "t": "Quantum tunnelling is the physical basis of:",
+  "o": [
+   "Newton's law of gravitation",
+   "why the sky is blue",
+   "the scanning tunnelling microscope and alpha decay",
+   "the conservation of momentum"
+  ],
+  "a": 2,
+  "e": "Particles crossing classically forbidden barriers explain α-decay, tunnel diodes and the STM."
+ },
+ {
+  "id": "qm-032",
+  "cat": "qm",
+  "topic": "Particle in a box",
+  "diff": "hard",
+  "src": "guide",
+  "t": "Doubling the width L of an infinite box changes the ground-state energy by a factor of:",
+  "o": [
+   "one half",
+   "one quarter",
+   "two",
+   "four"
+  ],
+  "a": 1,
+  "e": "E₁ ∝ 1/L², so doubling L multiplies the energy by 1/2² = ¼."
+ },
+ {
+  "id": "qm-033",
+  "cat": "qm",
+  "topic": "Schrödinger equation",
+  "diff": "medium",
+  "src": "guide",
+  "t": "Energy quantization (a discrete set of allowed energies) arises when solving the Schrödinger equation because of:",
+  "o": [
+   "the value of the particle's charge",
+   "the boundary conditions on the wavefunction",
+   "friction inside the well",
+   "the colour of the particle"
+  ],
+  "a": 1,
+  "e": "Requiring ψ to be well-behaved and continuous at boundaries selects only certain energies — the quantized levels."
  }
 ];

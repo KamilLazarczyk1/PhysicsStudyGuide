@@ -6,7 +6,7 @@ everything works offline (no internet needed); KaTeX is bundled locally.
 
 ## What's inside
 
-- **9 study pages** covering syllabus topics 1–11 (the topics in your notes):
+- **9 study pages** covering syllabus topics 1–12: the topics in your notes, now including the particle in a box & finite potential well:
   Foundations · Dynamics · Work & Energy · Momentum · Rotation · Oscillations ·
   Waves · Quantum: Light & Atoms · Quantum Mechanics.
 - **Formula cheat sheet** (`formulas.html`) — searchable, filterable, printable.
@@ -49,10 +49,7 @@ PY
 
 ## Notes pending (not yet in your notes)
 
-Placeholders are ready for syllabus topics **12–15** (1D potential well & laser,
-band structure, semiconductors, p–n junction & devices) and a few sub-items
-(photoelectric effect, Schrödinger equation, quantum entanglement, Bohr/de Broglie
-videos). Send those notes and they drop straight in.
+Placeholders are ready for the remaining gaps: the laser & real atoms, band structure, semiconductors, the p–n junction and devices (**syllabus 13–15**), plus the photoelectric effect and entanglement. Send those notes and they drop straight in.
 
 ## Accuracy
 

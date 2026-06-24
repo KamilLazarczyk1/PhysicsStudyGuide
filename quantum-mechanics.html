@@ -41,10 +41,13 @@
 <li><input data-sec="operators" title="Mark as studied" type="checkbox"/><a href="#operators">2. Operators</a></li>
 <li><input data-sec="expectation" title="Mark as studied" type="checkbox"/><a href="#expectation">3. Expectation values</a></li>
 <li><input data-sec="commutators" title="Mark as studied" type="checkbox"/><a href="#commutators">4. Commutators &amp; uncertainty</a></li>
-<li><input data-sec="pending" title="Mark as studied" type="checkbox"/><a href="#pending">5. Coming next</a></li>
+<li><input data-sec="schrodinger" title="Mark as studied" type="checkbox"/><a href="#schrodinger">5. Schrödinger equation</a></li>
+<li><input data-sec="box" title="Mark as studied" type="checkbox"/><a href="#box">6. Particle in a box</a></li>
+<li><input data-sec="finite" title="Mark as studied" type="checkbox"/><a href="#finite">7. Finite well &amp; tunnelling</a></li>
+<li><input data-sec="pending" title="Mark as studied" type="checkbox"/><a href="#pending">8. Coming next</a></li>
 </ul>
 <div class="progress-wrap">
-<div class="progress-label">Studied: <b>0 / 5</b></div>
+<div class="progress-label">Studied: <b>0 / 8</b></div>
 <div class="pbar"><span></span></div>
 </div>
 </aside>
@@ -55,7 +58,7 @@
 <h1>Quantum Mechanics <span class="lecture-tag">The mathematical foundation</span></h1>
 <p class="lead">The last page showed <i>that</i> the quantum world is strange; this one shows the machinery that
 describes it. Everything about a quantum object is packed into one object — the wave function — and physical
-quantities become operators acting on it. This is where the uncertainty principle finally gets explained.</p>
+quantities become operators acting on it. This is where the uncertainty principle gets explained — and we solve our first real quantum systems, a particle trapped in a box and a finite well.</p>
 </div>
 
 <!-- 1 -->
@@ -184,27 +187,148 @@ that, you understand where Heisenberg's limit truly comes from.</div>
 </div>
 </section>
 
-<!-- 5 PENDING -->
-<section class="topic is-pending" id="pending">
-<h2><span class="nr">5</span> Coming next (notes pending)</h2>
-<p>Your transcribed notes currently run to here (the foundations of quantum mechanics). The remaining syllabus
-topics aren't in the notes yet, so rather than invent them, this guide reserves clearly-marked placeholders.
-As soon as you add those pages, the content drops straight in.</p>
-
-<div class="pending">
-<span class="pbadge">Notes pending · Syllabus 11</span>
-<h3>Schrödinger equation &amp; quantum entanglement</h3>
-<p>The equation that governs how Ψ evolves in time, and the phenomenon of entanglement, are listed under syllabus
-topic 11 but aren't in your notes yet.</p>
-<p class="syl">Syllabus 11: "…Schrödinger equation; measurement in quantum mechanics; … quantum entanglement."</p>
+<!-- 5 SCHRODINGER -->
+<section class="topic" id="schrodinger">
+<h2><span class="nr">5</span> The Schrödinger equation</h2>
+<p>So far we have the wave function and its operators, but what <i>decides</i> the allowed states of a system? The
+<span class="term">Schrödinger equation<span class="tip">The central equation of quantum mechanics. Its
+time-independent form is an energy eigenvalue equation: the Hamiltonian acting on Ψ gives the energy times Ψ.</span></span>
+— quantum mechanics' equation of motion. Energy is represented by the
+<span class="term">Hamiltonian<span class="tip">The total-energy operator Ĥ = (kinetic) + (potential) = p̂²/2m + V(x).</span></span>
+operator (kinetic + potential energy):</p>
+<div class="fbox">
+<div class="fml ktxd">\hat H = \frac{\hat p^2}{2m} + V(x), \qquad \hat H\,\psi = E\,\psi</div>
+<ul class="vars"><li><b>Ĥ</b> – total-energy (Hamiltonian) operator</li><li><b>E</b> – the state's energy</li></ul>
 </div>
+<p>Putting in the momentum operator <span class="ktx">\hat p = -i\hbar\,\partial_x</span> turns
+<span class="ktx">\hat H\psi = E\psi</span> into the <b>time-independent Schrödinger equation</b> — the one your notes
+solve for the box and the well:</p>
+<div class="fbox">
+<div class="fml ktxd">-\frac{\hbar^2}{2m}\frac{\partial^2 \psi}{\partial x^2} + V(x)\,\psi = E\,\psi</div>
+<ul class="vars"><li>Solve it ⇒ get the allowed energies <b>E</b> and shapes <b>ψ</b>.</li></ul>
+</div>
+<p>It is an <b>eigenvalue equation</b>: only special functions ψ (with special energies E) satisfy it for a given
+potential <span class="ktx">V(x)</span>. Those special energies are exactly the <b>quantized</b> levels we keep
+meeting. (The full time-<i>dependent</i> form <span class="ktx">i\hbar\,\partial_t\Psi = \hat H\Psi</span> governs
+how Ψ evolves in time; for fixed-energy states it reduces to the boxed equation above.)</p>
+<div class="callout idea"><b class="tag">The recipe</b> Choose the potential <span class="ktx">V(x)</span> for your
+system (a box, a well, an atom), plug it in, and solve. The boundary conditions then pick out a discrete set of
+allowed energies — the system's "menu" of states.</div>
+<div class="checkpoint">
+<div class="cp-head">✏️ Check your understanding</div>
+<p class="cp-task">In the Schrödinger equation, what does the operator <span class="ktx">\hat H</span> represent, and what do
+the special values <span class="ktx">E</span> that solve <span class="ktx">\hat H\psi = E\psi</span> correspond to?</p>
+<details><summary>Show solution</summary>
+<div class="cp-sol"><p><span class="ktx">\hat H = \hat p^2/2m + V(x)</span> is the <b>total-energy (Hamiltonian) operator</b> —
+kinetic plus potential energy.</p><p>The equation <span class="ktx">\hat H\psi = E\psi</span> only has well-behaved
+solutions for certain values of <span class="ktx">E</span>; those are the <b>allowed (quantized) energy levels</b> of
+the system, and each comes with its own wave function ψ.</p>
+<p class="cp-ans">Ĥ = total energy; the solvable E values are the system's allowed energy levels.</p></div></details>
+</div>
+<p class="ref">From your notes (continued); time-independent form Ĥψ = Eψ. Cross-checked with OpenStax, <i>University Physics Vol. 3</i>, Ch. 7.</p>
+</section>
+
+<!-- 6 PARTICLE IN A BOX -->
+<section class="topic" id="box">
+<h2><span class="nr">6</span> Particle in a box (infinite well)</h2>
+<p>The simplest real quantum system: trap a particle on a line between <span class="ktx">x=0</span> and
+<span class="ktx">x=L</span> with walls so high it can never escape — the
+<span class="term">infinite square well<span class="tip">A particle confined to 0 &lt; x &lt; L by infinitely high
+walls; V = 0 inside, V = ∞ outside, so Ψ must be zero at and beyond the walls.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">V(x) = \begin{cases} 0, & 0 < x < L \\ \infty, & \text{outside} \end{cases} \qquad \psi(0)=\psi(L)=0</div>
+<ul class="vars"><li>The walls force Ψ to vanish at <b>x = 0</b> and <b>x = L</b>.</li></ul>
+</div>
+<p>That "zero at both ends" condition is <b>exactly the standing-wave condition</b> from the
+<a href="waves.html">Waves</a> page — only certain wavelengths fit. The solutions and their energies are:</p>
+<div class="fbox">
+<div class="fml ktxd">\psi_n = \sqrt{\tfrac{2}{L}}\,\sin(k_n x), \quad k_n = \frac{n\pi}{L}, \quad E_n = \frac{\hbar^2\pi^2}{2mL^2}\,n^2</div>
+<ul class="vars"><li><b>n</b> = 1, 2, 3, … (the quantum number)</li><li>Energy grows as <b>n²</b></li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/infinite-well.svg" alt="Infinite square well: energy levels rising as n-squared, each carrying a sine-wave wavefunction, between walls at 0 and L">
+<figcaption><b>The infinite well.</b> Only whole numbers of half-wavelengths fit between the walls, giving discrete levels with energies ∝ n². <span class="src-note">— from your notes (particle in a box)</span></figcaption>
+</figure>
+<p>Two big consequences: the energy is <b>quantized</b> (only the ladder <span class="ktx">E_n \propto n^2</span>
+is allowed), and the lowest level <span class="ktx">E_1</span> is <b>not zero</b> — a confined quantum particle can
+never be perfectly at rest (zero-point energy).</p>
+<details class="deriv"><summary>Why E₁ ≠ 0, and the classical limit</summary>
+<div class="body">
+<p>Because <span class="ktx">E_n \propto 1/L^2</span>, squeezing the particle into a smaller box <i>raises</i> its
+energy — a direct echo of the uncertainty principle (confine Δx and Δp must grow). And as
+<span class="ktx">L \to \infty</span>, the spacing <span class="ktx">E_n - E_m \to 0</span>: the levels merge into a
+continuum and quantum behaviour disappears, recovering the classical free particle. Your notes make exactly this
+point.</p>
+</div>
+</details>
+<div class="checkpoint">
+<div class="cp-head">✏️ Check your understanding</div>
+<p class="cp-task">A particle is in the infinite square well. How many times larger is the energy of the
+<span class="ktx">n=3</span> level than the ground state (<span class="ktx">n=1</span>)?</p>
+<details><summary>Show solution</summary>
+<div class="cp-sol"><p>The energies go as <span class="ktx">E_n \propto n^2</span>, so</p>
+<div class="fml ktxd">\frac{E_3}{E_1} = \frac{3^2}{1^2} = 9</div>
+<p class="cp-ans">9 times larger.</p></div></details>
+</div>
+<p class="ref">From your notes (particle in a box). Cross-checked: E_n = n²π²ℏ²/2mL² = n²h²/8mL² (OpenStax Vol. 3).</p>
+</section>
+
+<!-- 7 FINITE WELL -->
+<section class="topic" id="finite">
+<h2><span class="nr">7</span> The finite well &amp; quantum tunnelling</h2>
+<p>Now make the walls a <i>finite</i> height <span class="ktx">U</span> instead of infinite — the
+<span class="term">finite potential well<span class="tip">A well of finite depth U; a trapped particle has E &lt; U, but
+its wave function no longer has to vanish at the walls.</span></span>. For a trapped particle
+(<span class="ktx">E < U</span>), inside the well the solution still oscillates, but <b>outside</b> something new
+happens. Solving the Schrödinger equation in the outer regions gives a decaying exponential, not zero:</p>
+<div class="fbox">
+<div class="fml ktxd">\psi_{\text{inside}} = A\sin(kx)+B\cos(kx), \qquad \psi_{\text{outside}} \sim e^{-q x}</div>
+<ul class="vars"><li><b>k</b> = √(2mE/ℏ²) inside</li><li><b>q</b> = √(2m(U−E)/ℏ²) outside</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/finite-well.svg" alt="Finite well of depth U: wavefunctions for two energy levels oscillate inside and decay exponentially into the walls">
+<figcaption><b>The finite well.</b> Unlike the infinite well, ψ doesn't vanish at the walls — it leaks out as a decaying tail e<sup>−qx</sup> into the region a classical particle could never enter. <span class="src-note">— from your notes (potential well)</span></figcaption>
+</figure>
+<p>This leak is <span class="term">quantum tunnelling<span class="tip">A quantum particle has a non-zero probability of
+being found in a region that classical physics says it has too little energy to reach.</span></span>: there is a
+<b>non-zero probability of finding the particle outside the well</b>, in a region where, classically, it simply
+doesn't have enough energy to be. As your notes put it, "a classical particle would never witness those red
+regions."</p>
+<p>Demanding that ψ and its slope match smoothly at both walls leaves a condition that can only be solved
+numerically — it is what fixes the allowed energies:</p>
+<div class="fbox">
+<div class="fml ktxd">\tan(kL) = \frac{2qk}{k^2 - q^2}</div>
+<ul class="vars"><li>Solved numerically/graphically.</li><li>Gives a <b>finite</b> number of bound states.</li></ul>
+</div>
+<div class="callout exam"><b class="tag">Exam focus</b> The headline contrast: infinite well → ψ = 0 at the walls,
+infinitely many levels; finite well → ψ <b>decays exponentially</b> past the walls (tunnelling), only finitely many
+bound states. Tunnelling is the key idea — and it's how scanning-tunnelling microscopes and radioactive α-decay work.</div>
+<div class="checkpoint">
+<div class="cp-head">✏️ Check your understanding</div>
+<p class="cp-task">A particle is trapped in a finite well with energy <span class="ktx">E < U</span>. Classically it can
+never be found outside. What does quantum mechanics predict for the chance of finding it just beyond a wall?</p>
+<details><summary>Show solution</summary>
+<div class="cp-sol"><p>Outside the well the wave function is not zero — it decays as
+<span class="ktx">\psi \sim e^{-qx}</span> with <span class="ktx">q=\sqrt{2m(U-E)/\hbar^2}</span>. Since the probability
+density <span class="ktx">|\psi|^2</span> is non-zero there, there is a <b>small but real chance</b> of finding the
+particle in the classically forbidden region.</p>
+<p class="cp-ans">A small, non-zero (exponentially decaying) probability — quantum tunnelling.</p></div></details>
+</div>
+<p class="ref">From your notes (potential well). Cross-checked with OpenStax <i>University Physics Vol. 3</i> &amp; LibreTexts (finite square well, tunnelling).</p>
+</section>
+
+<!-- 8 PENDING -->
+<section class="topic is-pending" id="pending">
+<h2><span class="nr">8</span> Coming next (notes pending)</h2>
+<p>With the particle in a box and the finite well, your notes now reach the heart of syllabus topic 12. A few
+items remain not-yet-in-the-notes, so they stay as clearly-marked placeholders rather than invented content.</p>
 
 <div class="pending">
-<span class="pbadge">Notes pending · Syllabus 12–13</span>
-<h3>Model quantum systems &amp; the laser</h3>
-<p>The 1D potential well, how its discrete levels connect to real atoms and molecules, ground vs excited states,
-and how the laser works.</p>
-<p class="syl">Syllabus 12–13: "1D potential well; well systems; ground and excited states; laser."</p>
+<span class="pbadge">Notes pending · Syllabus 11–13</span>
+<h3>Entanglement, real atoms &amp; the laser</h3>
+<p>Quantum entanglement (topic 11), how the box/well levels map onto real <b>atoms and molecules</b>, ground vs
+excited states, and how stimulated emission makes a <b>laser</b> work.</p>
+<p class="syl">Syllabus 11–13: "…quantum entanglement; … reference to real systems (atom, systems of atoms); ground and excited states; laser."</p>
 </div>
 
 <div class="pending">
@@ -216,8 +340,16 @@ course.)</p>
 <p class="syl">Syllabus 14–15: "Band structure; semiconductors; p–n junction; diode, transistor, LED, semiconductor laser, detector."</p>
 </div>
 
-<div class="callout idea"><b class="tag">When you get the notes</b> Send them over and these placeholders become
-full pages — same plain-language style, diagrams, derivations and quiz questions as the rest of the guide.</div>
+<div class="pending">
+<span class="pbadge">Notes pending · Syllabus 9</span>
+<h3>Photoelectric effect</h3>
+<p>Einstein's photon explanation of the photoelectric effect (the particle nature of light) — reserved on the
+<a href="quantum-light.html#photoelectric">Light &amp; Atoms</a> page.</p>
+<p class="syl">Syllabus 9: "External photoelectric effect."</p>
+</div>
+
+<div class="callout idea"><b class="tag">When you get the notes</b> Send them over and these become full sections —
+same plain-language style, diagrams, derivations and quiz questions as the rest of the guide.</div>
 </section>
 
 <section class="topic">
