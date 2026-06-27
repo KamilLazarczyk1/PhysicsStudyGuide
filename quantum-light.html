@@ -39,13 +39,14 @@
 <ul class="toc">
 <li><input data-sec="duality" title="Mark as studied" type="checkbox"/><a href="#duality">1. What is light?</a></li>
 <li><input data-sec="blackbody" title="Mark as studied" type="checkbox"/><a href="#blackbody">2. Black-body radiation</a></li>
-<li><input data-sec="bohr" title="Mark as studied" type="checkbox"/><a href="#bohr">3. The Bohr atom</a></li>
-<li><input data-sec="spectra" title="Mark as studied" type="checkbox"/><a href="#spectra">4. Spectral lines</a></li>
-<li><input data-sec="debroglie" title="Mark as studied" type="checkbox"/><a href="#debroglie">5. Matter waves</a></li>
-<li><input data-sec="doubleslit" title="Mark as studied" type="checkbox"/><a href="#doubleslit">6. Double slit &amp; uncertainty</a></li>
+<li><input data-sec="photoelectric" title="Mark as studied" type="checkbox"/><a href="#photoelectric">3. Photoelectric effect</a></li>
+<li><input data-sec="bohr" title="Mark as studied" type="checkbox"/><a href="#bohr">4. The Bohr atom</a></li>
+<li><input data-sec="spectra" title="Mark as studied" type="checkbox"/><a href="#spectra">5. Spectral lines</a></li>
+<li><input data-sec="debroglie" title="Mark as studied" type="checkbox"/><a href="#debroglie">6. Matter waves</a></li>
+<li><input data-sec="doubleslit" title="Mark as studied" type="checkbox"/><a href="#doubleslit">7. Double slit &amp; uncertainty</a></li>
 </ul>
 <div class="progress-wrap">
-<div class="progress-label">Studied: <b>0 / 6</b></div>
+<div class="progress-label">Studied: <b>0 / 7</b></div>
 <div class="pbar"><span></span></div>
 </div>
 </aside>
@@ -71,14 +72,6 @@ reflection and refraction.</li>
 <li><b>Maxwell:</b> showed light <i>is</i> an electromagnetic wave, and the wave theory won the day.</li>
 </ul>
 <p>The wave picture seemed complete — until one glowing problem refused to fit: <b>black-body radiation</b>.</p>
-<div class="pending" id="photoelectric">
-<span class="pbadge">Notes pending</span>
-<h3>Photoelectric effect</h3>
-<p>The syllabus (topic 9) also lists the <b>external photoelectric effect</b> — Einstein's evidence that light
-arrives in particle-like packets (photons) — but it isn't in your transcribed notes yet. This section is reserved
-and will be filled in once you have those pages. Nothing has been invented here.</p>
-<p class="syl">Syllabus 9: "External photoelectric effect; wave–particle duality of light."</p>
-</div>
 </section>
 
 <!-- 2 -->
@@ -105,9 +98,27 @@ peak emission is inversely proportional to temperature: hotter bodies peak at sh
 <div class="fml ktxd">\lambda_{max} = \frac{b}{T}, \qquad b = 2.898\times10^{-3}\,\text{m·K}</div>
 <ul class="vars"><li><b>λ_max</b> – peak wavelength</li><li><b>T</b> – absolute temperature (K)</li><li><b>b</b> – Wien's constant</li></ul>
 </div>
-<div class="callout idea"><b class="tag">Why it broke physics</b> Classical wave theory predicted the curve should
-shoot up to infinity at short wavelengths (the "ultraviolet catastrophe"). Fixing it forced Planck to assume light
-energy comes in discrete chunks — the birth of the quantum.</div>
+<h3>Why classical physics failed: the ultraviolet catastrophe</h3>
+<p>Classical wave theory (the <span class="term">Rayleigh–Jeans law<span class="tip">The classical prediction for
+black-body intensity; correct only at long wavelengths, it diverges at short ones.</span></span>) predicted the
+intensity per wavelength as:</p>
+<div class="fbox">
+<div class="fml ktxd">I_{RJ}(\lambda,T) = \frac{2\pi c}{\lambda^4}\,k_B T</div>
+<ul class="vars"><li><b>k_B</b> – Boltzmann constant</li><li>Matches experiment only at long λ.</li></ul>
+</div>
+<p>It works at long wavelengths but <b>blows up as λ → 0</b> (<span class="ktx">I_{RJ}\to\infty</span>) — the absurd
+<b>"ultraviolet catastrophe."</b> Real bodies instead emit a finite total power that rises as
+<span class="ktx">T^4</span> (the Stefan–Boltzmann law). The classical wave picture of light had failed.</p>
+<h3>Planck's fix: quantized energy</h3>
+<p>Planck reproduced the real curve by assuming the cavity's oscillators can only carry energy in discrete packets
+<span class="ktx">E = hf</span>. That one quantum assumption gives <span class="term">Planck's law<span class="tip">The
+correct black-body spectrum, derived by assuming energy comes in quanta E = hf.</span></span>:</p>
+<div class="fbox">
+<div class="fml ktxd">I(\lambda,T) = \frac{2\pi h c^2}{\lambda^5}\,\frac{1}{e^{hc/\lambda k_B T}-1}</div>
+<ul class="vars"><li><b>h</b> = 6.626×10⁻³⁴ J·s (Planck's constant)</li><li>Reduces to Rayleigh–Jeans at long λ; no catastrophe.</li></ul>
+</div>
+<div class="callout idea"><b class="tag">The birth of the quantum</b> Fixing the catastrophe forced energy to come
+in discrete chunks (quanta). This single step — energy is <i>quantized</i> — launched all of quantum physics.</div>
 <p class="ref">Your notes, pp. 67–69. Cross-checked with OpenStax, <i>University Physics Vol. 3</i> (Wien constant b = 2.898×10⁻³ m·K).</p>
 
 <div class="checkpoint">
@@ -118,9 +129,65 @@ energy comes in discrete chunks — the birth of the quantum.</div>
 </div>
 </section>
 
+<!-- 3 PHOTOELECTRIC -->
+<section class="topic" id="photoelectric">
+<h2><span class="nr">3</span> The photoelectric effect</h2>
+<p>Black-body radiation hinted that light's energy is lumpy. In 1905 Einstein took it literally: a beam of light
+is a stream of particles called <span class="term">photons<span class="tip">A quantum (particle) of light. Its
+energy is E = hf and it is massless, moving at the speed of light.</span></span>, each carrying a fixed energy and
+momentum:</p>
+<div class="fbox">
+<div class="fml ktxd">E = hf = \hbar\omega, \qquad p = \frac{E}{c} = \frac{h}{\lambda}</div>
+<ul class="vars"><li><b>h</b> – Planck's constant; <b>ℏ</b> = h/2π</li><li>A photon is massless but still carries momentum.</li></ul>
+</div>
+<p>The evidence: shine light on a metal and electrons are knocked out. Einstein said each photon is absorbed
+<b>whole</b> by a single electron. Part of the energy pays the
+<span class="term">work function<span class="tip">φ — the minimum energy needed to free an electron from the metal
+surface.</span></span> <span class="ktx">\phi</span> (the cost of escaping the surface); the rest becomes the
+electron's kinetic energy:</p>
+<div class="fbox">
+<div class="fml ktxd">KE_{max} = hf - \phi</div>
+<ul class="vars"><li><b>KE<sub>max</sub></b> – fastest ejected electron's energy</li><li><b>φ</b> – work function of the metal</li></ul>
+</div>
+<figure class="fig">
+<img src="assets/diagrams/photoelectric.svg" alt="Photons striking a metal surface ejecting electrons, and a graph of maximum kinetic energy rising linearly with frequency above a threshold">
+<figcaption><b>The photoelectric effect.</b> Above a threshold frequency, each photon ejects an electron; the maximum kinetic energy rises linearly with frequency (slope h), not with brightness. <span class="src-note">— from your notes (Einstein, 1905)</span></figcaption>
+</figure>
+<p>Because an electron needs at least <span class="ktx">\phi</span> to escape, there is a
+<span class="term">threshold frequency<span class="tip">f₀ = φ/h — the lowest light frequency that can eject any
+electron at all. Below it, nothing happens however bright the light.</span></span> below which <i>nothing</i> is
+emitted, no matter how bright:</p>
+<div class="fbox">
+<div class="fml ktxd">f_0 = \frac{\phi}{h}</div>
+<ul class="vars"><li>Below f₀: no electrons. Above f₀: emission.</li></ul>
+</div>
+<p>This neatly explains three facts the wave theory could not:</p>
+<table class="data">
+<tr><th>Observation</th><th>Photon explanation</th></tr>
+<tr><td>There is a minimum frequency for emission</td><td>A photon needs energy hf ≥ φ to free an electron</td></tr>
+<tr><td>Brighter light ejects <i>more</i> electrons, not faster ones</td><td>More photons = more electrons; each photon's energy (hf) is unchanged</td></tr>
+<tr><td>Emission starts instantly, with no delay</td><td>One photon delivers all its energy to one electron at once</td></tr>
+</table>
+<div class="callout exam"><b class="tag">Exam focus</b> The photoelectric effect is the <b>particle</b> evidence for
+light, the partner to the double slit's <b>wave</b> evidence. Remember: frequency sets the electrons' <i>energy</i>;
+intensity sets their <i>number</i>.</div>
+<div class="checkpoint">
+<div class="cp-head">✏️ Check your understanding</div>
+<p class="cp-task">Light delivering photons of energy <span class="ktx">hf = 5.0\,\text{eV}</span> strikes a metal whose
+work function is <span class="ktx">\phi = 2.0\,\text{eV}</span>. What is the maximum kinetic energy of the ejected
+electrons?</p>
+<details><summary>Show solution</summary>
+<div class="cp-sol"><p>Use Einstein's photoelectric equation:</p>
+<div class="fml ktxd">KE_{max} = hf - \phi = 5.0 - 2.0 = 3.0\,\text{eV}</div>
+<p>(If hf were below 2.0 eV, no electrons would be emitted at all.)</p>
+<p class="cp-ans">3.0 eV.</p></div></details>
+</div>
+<p class="ref">From your notes (Physics.pdf, photoelectric effect &amp; Planck's law). Cross-checked with OpenStax <i>University Physics Vol. 3</i> &amp; Lumen Learning (Einstein's photoelectric equation KE_max = hf − φ).</p>
+</section>
+
 <!-- 3 -->
 <section class="topic" id="bohr">
-<h2><span class="nr">3</span> The Bohr model of the atom</h2>
+<h2><span class="nr">4</span> The Bohr model of the atom</h2>
 <p>Bohr proposed that an electron orbits the nucleus only at <b>certain allowed radii</b> — exactly the "only some
 values fit" idea from standing waves. The allowed radii grow as <span class="ktx">n^2</span>:</p>
 <div class="fbox">
@@ -155,7 +222,7 @@ a favourite conceptual point.</div>
 
 <!-- 4 -->
 <section class="topic" id="spectra">
-<h2><span class="nr">4</span> Spectral lines</h2>
+<h2><span class="nr">5</span> Spectral lines</h2>
 <p>When an electron drops from a higher level <span class="ktx">n_i</span> to a lower one
 <span class="ktx">n_f</span>, the lost energy leaves as a photon of a precise frequency:</p>
 <div class="fbox">
@@ -187,7 +254,7 @@ lines. Bohr's model derives it from more basic constants.</span></span>:</p>
 
 <!-- 5 -->
 <section class="topic" id="debroglie">
-<h2><span class="nr">5</span> Matter waves: de Broglie</h2>
+<h2><span class="nr">6</span> Matter waves: de Broglie</h2>
 <p>If waves (light) can act like particles, de Broglie asked: can particles act like waves? He proposed that
 <b>any</b> particle has a wavelength, set by its momentum:</p>
 <div class="fbox">
@@ -214,7 +281,7 @@ do.</div>
 
 <!-- 6 -->
 <section class="topic" id="doubleslit">
-<h2><span class="nr">6</span> The double slit &amp; uncertainty</h2>
+<h2><span class="nr">7</span> The double slit &amp; uncertainty</h2>
 <p>Fire electrons one at a time at two slits. Each lands as a single dot (a particle), but over many electrons an
 <b>interference pattern</b> builds up (a wave). The bright fringes sit where waves arrive in step:</p>
 <div class="fbox">
@@ -253,6 +320,9 @@ comes from non-commuting operators — is on the <a href="quantum-mechanics.html
 <section class="topic">
 <h2><span class="nr">★</span> Key terms on this page</h2>
 <dl class="glossary">
+<dt>Photon</dt><dd>A particle (quantum) of light; energy E = hf, momentum p = h/λ, massless.</dd>
+<dt>Photoelectric effect</dt><dd>Light ejecting electrons from a metal; KE_max = hf − φ. Evidence for photons.</dd>
+<dt>Work function (φ)</dt><dd>Minimum energy to free an electron from a surface; sets the threshold frequency f₀ = φ/h.</dd>
 <dt>Black body</dt><dd>Ideal absorber/emitter; its glow shifts bluer as it heats up.</dd>
 <dt>Wien's law</dt><dd>Peak wavelength λ_max = b/T; hotter → shorter wavelength.</dd>
 <dt>Bohr model</dt><dd>Electrons in discrete orbits rₙ = a₀n², energies Eₙ = −13.6/n² eV.</dd>

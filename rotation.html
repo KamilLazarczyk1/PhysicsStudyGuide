@@ -71,6 +71,25 @@ act on it.</span></span> is a solid object that keeps its shape. To describe it 
 <tr><td>force <span class="ktx">\vec F = d\vec p/dt</span></td><td>torque <span class="ktx">\vec\tau = d\vec L/dt = \vec r\times\vec F</span></td></tr>
 <tr><td>kinetic energy <span class="ktx">\tfrac12 m v^2</span></td><td>rotational energy <span class="ktx">\tfrac12 I\omega^2</span></td></tr>
 </table>
+<h3>What the symbols mean</h3>
+<p>The rotational formulas reuse a handful of Greek letters. Here is exactly what each one stands for:</p>
+<table class="data">
+<tr><th>Symbol</th><th>Name</th><th>What it means (and units)</th></tr>
+<tr><td><span class="ktx">\theta</span></td><td>angle</td><td>How far the body has turned, in <b>radians</b> (rad). One full turn = 2π rad.</td></tr>
+<tr><td><span class="ktx">\omega</span></td><td>angular velocity</td><td>How fast the angle changes, <span class="ktx">\omega = d\theta/dt</span> (rad/s) — the spin rate.</td></tr>
+<tr><td><span class="ktx">\alpha</span></td><td>angular acceleration</td><td>How fast the spin rate changes, <span class="ktx">\alpha = d\omega/dt</span> (rad/s²).</td></tr>
+<tr><td><span class="ktx">r</span></td><td>radius / position</td><td>Distance from the axis to the point (m); as a vector, <span class="ktx">\vec r</span> points from the axis outward.</td></tr>
+<tr><td><span class="ktx">I</span></td><td>moment of inertia</td><td>Rotational "mass" (kg·m²); for a point mass <span class="ktx">I = mr^2</span>.</td></tr>
+<tr><td><span class="ktx">\vec L</span></td><td>angular momentum</td><td><span class="ktx">\vec L = \vec r\times\vec p</span> (kg·m²/s); for a rigid body <span class="ktx">|\vec L| = I\omega</span>.</td></tr>
+<tr><td><span class="ktx">\vec\tau</span></td><td>torque</td><td>The twisting effect of a force, <span class="ktx">\vec\tau = \vec r\times\vec F</span> (N·m).</td></tr>
+<tr><td><span class="ktx">\times</span></td><td>cross product</td><td><span class="ktx">\vec r\times\vec F</span> has size <span class="ktx">|\vec r||\vec F|\sin\phi</span> and points perpendicular to both (right-hand rule).</td></tr>
+</table>
+<div class="callout warn"><b class="tag">Watch the symbol clash</b> The letter <span class="ktx">\alpha</span> is used for
+<b>two different things</b>. In the table it is the <b>angular acceleration</b> (<span class="ktx">d\omega/dt</span>).
+But in a magnitude like <span class="ktx">|\vec L| = |\vec r|\,|\vec p|\sin\alpha</span>, that same
+<span class="ktx">\alpha</span> instead means the <b>angle between the two vectors</b> <span class="ktx">\vec r</span>
+and <span class="ktx">\vec p</span> — not an acceleration. Always read it from context (here we write that angle as
+<span class="ktx">\phi</span> to keep them apart).</div>
 <figure class="fig">
 <img src="assets/diagrams/rigid-rotation.svg" alt="A disk rotating through angle theta, with radius r, tangential velocity v = omega r, and angular velocity omega">
 <figcaption><b>Rotational quantities.</b> A point at radius r sweeps through angle θ; its straight-line speed is v = ωr. <span class="src-note">— from your notes, pp. 40–41</span></figcaption>
@@ -102,6 +121,12 @@ sits from the axis. For a single point mass:</p>
 <div class="fbox">
 <div class="fml ktxd">I = m r^2</div>
 <ul class="vars"><li>Mass far from the axis ⇒ large I, hard to spin up.</li></ul>
+</div>
+<p>Just as a force produces linear acceleration (<span class="ktx">F = ma</span>), a <b>net torque produces angular
+acceleration</b>. This is Newton's second law written for rotation:</p>
+<div class="fbox">
+<div class="fml ktxd">\vec\tau = I\vec\alpha</div>
+<ul class="vars"><li><b>τ</b> – net torque (N·m)</li><li><b>I</b> – moment of inertia (kg·m²)</li><li><b>α</b> – angular acceleration (rad/s²)</li></ul>
 </div>
 <p><span class="term">Torque<span class="tip">The rotational version of force — a twist. τ = r × F: bigger with a
 longer lever arm.</span></span> is the rotational version of force (a twist), and rotational kinetic energy mirrors

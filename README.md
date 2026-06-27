@@ -12,7 +12,7 @@ everything works offline (no internet needed); KaTeX is bundled locally.
 - **Formula cheat sheet** (`formulas.html`) — searchable, filterable, printable.
 - **Self-test quiz** (`quiz.html`) — 108 questions with instant feedback and explanations.
 - **Video playlist** (`videos.html`) — 92 Organic Chemistry Tutor videos matched to topics.
-- **35 custom diagrams** drawn for this guide (`assets/diagrams/`).
+- **38 custom diagrams** drawn for this guide (`assets/diagrams/`).
 
 ## Features
 
@@ -49,7 +49,7 @@ PY
 
 ## Notes pending (not yet in your notes)
 
-Placeholders are ready for the remaining gaps: the laser & real atoms, band structure, semiconductors, the p–n junction and devices (**syllabus 13–15**), plus the photoelectric effect and entanglement. Send those notes and they drop straight in.
+Placeholders are ready for the remaining gaps: the laser & real atoms, band structure, semiconductors, the p–n junction and devices (**syllabus 13–15**), plus entanglement. Send those notes and they drop straight in.
 
 ## Accuracy
 
